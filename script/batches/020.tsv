@@ -1,0 +1,282 @@
+id	kind	label	speaker	voice	japanese
+A04421	msg	scr_ra_cos	\1		なあレイ。この服を着てみないか？
+A04422	msg	scr_ra_cos			今、着ています。
+A04423	msg	scr_ra_cos	綾波	7204	そうね…
+A04424	msg	scr_ra_cos	\1		どうした？レイ
+A04425	msg	scr_ra_cos	綾波	7193	……わかったわ
+A04426	msg	scr_ra_cos	\1		カワイイじゃないか。似合ってるよ
+A04427	msg	scr_ra_cos	\1		似合ってるよ
+A04428	msg	scr_ra_cos	\1		清楚なお嬢様って感じだな
+A04429	msg	scr_ra_cos	\1		涼しげでいい感じじゃないか
+A04430	msg	scr_ra_cos	\1		とても似合ってるよ
+A04431	msg	scr_ra_cos	\1		よく似合ってるよ。君にぴったりだ
+A04432	msg	scr_ra_cos	\1		でも…暑くないかい？
+A04433	msg	scr_ra_cos	綾波	7242	新素材だから大丈夫
+A04434	msg	scr_ra_cos	\1		へぇー…
+A04435	msg	scr_ra_cos	\1		ボーイッシュな感じも似合うね
+A04436	msg	scr_ra_cos	綾波	7243	そうでしょ？
+A04437	msg	scr_ra_cos	\1		うん、似合ってるよ
+A04438	msg	scr_ra_cos	\1		バンダナのアクセントがいい感じだ
+A04439	msg	scr_ra_cos	綾波	7244	…そう思う？
+A04440	msg	scr_ra_cos	\1		…頼んどいて言うのもなんだけど…
+A04441	msg	scr_ra_cos	\1		露出部分の多い服だなあ
+A04442	msg	scr_ra_cos	綾波	1321	そうかしら？結構気に入ったわよ
+A04443	msg	scr_ra_cos	綾波	1322	ちょっと、ハズかしいです
+A04444	msg	scr_ra_cos	綾波	1323	そうかしら？結構気に入ったわ
+A04445	msg	scr_ra_cos	綾波	7246	でも三尉が喜ぶなら…
+A04446	msg	scr_ra_cos	綾波	7247	そう？わたしは気に入ったけど…
+A04447	msg	scr_ra_cos	\1		すごいなぁ
+A04448	msg	scr_ra_cos	\1		りんりんちゃんにそっくりだ
+A04449	msg	scr_ra_cos	\1		うん、かわいいね
+A04450	msg	scr_ra_cos	\1		コミケなんかにいったらカメラ小僧が群がってきそうだ
+A04451	msg	scr_ra_cos	\1		すごく似合ってる
+A04452	msg	scr_ra_cos	\1		その、もこもこした感じが何ともかわいいね
+A04453	msg	scr_ra_cos	綾波	7234	いいわ…着てみる
+A04454	msg	scr_ra_cos	綾波	1315	ええ、着てみるわ
+A04455	msg	scr_ra_cos	綾波	1316	う～ん、ちょっと着てみる
+A04456	msg	scr_ra_cos	綾波	1317	似合うかしら
+A04457	msg	scr_ra_cos	綾波	7237	三尉がそう言うなら…♪
+A04458	msg	scr_ra_cos	綾波	7235	…着ればいいんでしょ
+A04459	msg	scr_ra_cos	綾波	7236	…前から着てみたかったの…
+A04460	msg	scr_ra_cos			\dを脱いで、
+A04461	msg	scr_ra_cos			\dに着替えた。
+A04462	msg	scr_ra_cos	\1		…いやなら無理に着なくてもいいよ
+A04463	msg	scr_ra_cos	綾波	7238	…そんな服いやだ
+A04464	msg	scr_ra_cos	\1		わかったわかった
+A04465	msg	scr_ra_cos	綾波	1318	そんな服はいや
+A04466	msg	scr_ra_cos	綾波	1319	ちょっと着れないですね
+A04467	msg	scr_ra_cos	綾波	7240	…三尉の頼みでもその服は…
+A04468	msg	scr_ra_cos	\1		…わかったよ
+A04469	msg	scr_ra_cos	綾波	7239	…何でわたしがそんな服を着なきゃいけないの？
+A04470	msg	scr_ra_cos	\1		い、いやならいいんだ…
+A04471	msg	scr_ra_gds			「\iです」
+A04472	msg	scr_ra_gds			「壁にポスターを飾ろう」
+A04473	msg	scr_ra_gds			「壁のポスターを外しておこう」
+A04474	msg	scr_ra_gds			「ぬいぐるみを飾ろう」
+A04475	msg	scr_ra_gds			「ぬいぐるみを片づけよう」
+A04476	msg	scr_ra_gds			「こっちの壁紙に変えてみよう」
+A04477	msg	scr_ra_gds			「この壁紙を張ろう」
+A04478	msg	scr_ra_gds			「壁を元に戻そう」
+A04479	msg	scr_ra_gds			「こっちのカーテンに変えてみよう」
+A04480	msg	scr_ra_gds			「このカーテンに変えてみよう」
+A04481	msg	scr_ra_gds			「元のカーテンに戻そう」
+A04482	msg	scr_ra_gds			「こっちのシーツに変えてみよう」
+A04483	msg	scr_ra_gds			「このシーツに変えてみよう」
+A04484	msg	scr_ra_gds			「元のシーツに戻そう」
+A04485	msg	scr_ra_gds			「こっちのカーペットに変えてみよう」
+A04486	msg	scr_ra_gds			「このカーペットを敷いてみよう」
+A04487	msg	scr_ra_gds			「床を元に戻そう」
+A04488	msg	scr_ra_gds			「観葉植物を飾ろう」
+A04489	msg	scr_ra_gds			「観葉植物を片づけよう」
+A04490	msg	scr_ra_gds			「花を飾ろう」
+A04491	msg	scr_ra_gds			「花を片づけよう」
+A04492	msg	room_end			タイトルに戻ります。よろしいですか？
+A04493	msg	todaysch	綾波ではないはずの		スカッシュ
+A04494	msg	todaysch	綾波ではないはずの		合気道
+A04495	msg	scr_eanon	\1		今日はスケジュールを決めた後で、話があるんだ。覚えておいてくれよな
+A04496	msg	scr_eanon	\1		もう今年も最後か…
+A04497	msg	scr_eanon	\1		よし、明日の元日は初詣に行こう
+A04498	msg	scr_eanon	\1		それと今日はスケジュールを決めた後で、一緒に年越しそばでも食べようか？
+A04499	msg	scr_eanon	綾波	5480	年越しそば？
+A04500	msg	scr_eanon	\1		大晦日にはみんなでそばを食べながら新年を迎えるんだ。君はそういうことしたことないのかい？
+A04501	msg	scr_eanon	\1		そうか。じゃあ今年は初体験ってことだ。期待して待っててくれよな
+A04502	msg	scr_eanon			ネルフ総務部から弐萬円支給されました。只今の所持金は\3円です。
+A04503	msg	eventcheck01			レイは制服に着替えてしまった。
+A04504	word	ra_talk			俳優の
+A04505	word	ra_talk			歌手の
+A04506	word	ra_talk			タレントの
+A04507	word	ra_talk			お笑いの
+A04508	word	ra_talk			いろいろやっている
+A04509	msg	ra_talk	綾波	7249	私、会いたい…$4$0
+A04510	msg	ra_talk	\1		うーん、ＴＶ局でも行けば会えるかなあ？
+A04511	msg	ra_talk	綾波	7249	私、会いたい…$0
+A04512	msg	ra_talk	\1		うーん、実在しないからなあ…
+A04513	msg	ra_talk	\1		今度見かけたら、買ってあげるよ、ビデオを…
+A04514	msg	ra_talk	\1		今度見かけたら、買ってあげるよ、本を…
+A04515	msg	ra_talk	\1		今度見かけたら、買ってあげるよ、グッズを…
+A04516	msg	ra_talk	\1		今度見かけたら、買ってあげるよ、ゲームを…
+A04517	word	ra_talk			正統派
+A04518	word	ra_talk			技巧派
+A04519	word	ra_talk			個性派
+A04520	msg	ra_talk	綾波	7250	私、試合をしたい…$5の$0
+A04521	msg	ra_talk	\1		…レイじゃ、まだ勝てないと思うよ
+A04522	word	ra_talk			お金がもうかるし…
+A04523	word	ra_talk			格好いいし…
+A04524	word	ra_talk			有名になれるし…
+A04525	word	ra_talk			危険だけれど…
+A04526	word	ra_talk			社会の役に立つし…
+A04527	msg	ra_talk	綾波	7251	私、なりたい…$0。$3
+A04528	msg	ra_talk	\1		うーん、ちょっと向いてないかも…
+A04529	msg	ra_talk	\1		レイにはピッタリかもね
+A04530	msg	ra_talk	綾波	7252	私、観たい…$0
+A04531	msg	ra_talk	綾波	7253	私、読みたい…$0
+A04532	msg	ra_talk	綾波	7254	私、聴きたい…$0
+A04533	msg	ra_talk	綾波	7255	私、やりたい…$0
+A04534	msg	ra_talk	\1		ぼくは笑えたけどね
+A04535	msg	ra_talk	\1		ぼくは泣けたけどね
+A04536	msg	ra_talk	\1		ぼくは楽しめたけどね
+A04537	msg	ra_talk	\1		ぼくは恐かったけどね
+A04538	msg	ra_talk	\1		レイにはまだ早いと思う
+A04539	msg	ra_talk	\1		ぼくは腹が立ったけどね
+A04540	msg	ra_talk	\1		最近調子はどうだい？
+A04541	msg	ra_talk	綾波	7256	…良好です
+A04542	msg	ra_talk	綾波	7257	問題ありません
+A04543	msg	ra_talk	綾波	7258	はい、好調です
+A04544	msg	ra_talk	綾波	7259	見ての通り元気です
+A04545	msg	ra_talk	綾波	7263	最近調子がいいの
+A04546	msg	ra_talk	綾波	7264	…三尉のおかげかな？
+A04547	msg	ra_talk	綾波	7265	最近食欲がない…
+A04548	msg	ra_talk	\1		…どうして？
+A04549	msg	ra_talk	綾波	7266	…三尉のせい
+A04550	msg	ra_talk	\1		…？
+A04551	msg	ra_talk	\1		どこか具合が悪いのかい？
+A04552	msg	ra_talk	綾波	7261	…三尉には関係ないわ
+A04553	msg	ra_talk	綾波	7262	わたしにかまわないで…
+A04554	msg	ra_talk	綾波	7267	…問題ありません
+A04555	msg	ra_talk	綾波		$0
+A04556	msg	ra_talk	\1		$1
+A04557	msg	sa_bsim	綾波	6802	今日は戦闘シミュレーションの日です
+A04558	msg	sa_bsim	リツコ	6806	ただエヴァを動かせる、と言うだけでは戦闘時には不充分よ
+A04559	msg	sa_bsim	リツコ	6807	今後考えられる使徒の侵攻に備えて十分に戦闘技術を磨いておかなくてはね
+A04560	msg	sa_bsim	リツコ	6811	来たわね。ではスタンバイして頂戴
+A04561	msg	sa_bsim			綾波は戦闘シミュレーションを受けています。
+A04562	msg	sa_bsim			ただいま特訓中……
+A04563	msg	sa_bsim	綾波	6813	今日は訓練に集中できたわ
+A04564	msg	sa_bsim	綾波	6814	今日は訓練に身が入らなかったわ
+A04565	msg	sa_bsim	綾波	6815	なぜかしら。あの人のことを思うと集中できない…
+A04566	msg	sa_bsim	リツコ	6816	レイは来ていないの？
+A04567	msg	sa_bsim	リツコ	6817	仕様のない娘ね…
+A04568	msg	sa_bsim			綾波はネルフでの訓練をサボったようだ……
+A04569	msg	sa_bsim			シンクロ率がR0になりました。
+ＡＴフィールドがR1になりました。
+A04570	msg	sa_inputsch	\1		さて、来週のスケジュールを決めなきゃ
+A04571	msg	sa_inputsch			学校からの行事予定のプリントがある…。
+A04572	msg	sa_inputsch			「４月１０日は一学期の始業式です」
+A04573	msg	sa_inputsch	\1		この日は学校に行かせないとな…
+A04574	msg	sa_inputsch			「４月２５日は遠足です」
+A04575	msg	sa_inputsch			「７月１０、１１、１２日は一学期末テストです」
+A04576	msg	sa_inputsch			「７月１４日は水泳大会です」
+A04577	msg	sa_inputsch			「７月１９日は一学期終業式です」
+A04578	msg	sa_inputsch			「７月２４日から２９日まで補習です」
+A04579	msg	sa_inputsch			「９月１日は二学期の始業式です」
+A04580	msg	sa_inputsch			「９月１４、１５、１６日は沖縄に修学旅行です」
+A04581	msg	sa_inputsch	\1		葛城一尉から行かない様にって言われてるからなあ
+A04582	msg	sa_inputsch	\1		修学旅行は無理か…
+A04583	msg	sa_inputsch			「１０月７日は体育祭です」
+A04584	msg	sa_inputsch			「１１月３日は文化祭です」
+A04585	msg	sa_inputsch			「１２月７、８、９日は二学期末テストです」
+A04586	msg	sa_inputsch			\1（本部から通達が来ている…）
+A04587	msg	sa_inputsch			「１２月、２１、２２、２３日、極秘の訓練を行なうので本部に出頭を命ずる」
+A04588	msg	sa_inputsch			「１２月２３日は二学期終業式です」
+A04589	msg	sa_inputsch	\1		確か１２月の２１，２２，２３日は本部に出頭するようにって通達が来ていたな…
+A04590	msg	sa_inputsch	\1		仕方ない。そっちが優先だな…
+A04591	msg	sa_inputsch			「１２月２５日から２７日まで補習です」
+A04592	msg	sa_inputsch			「１月１日は全てのスケジュールがお休みです」
+A04593	msg	sa_inputsch			「１月９日は三学期の始業式です」
+A04594	msg	sa_inputsch			「２月２７、２８、２９日は三学期末テストです」
+A04595	msg	sa_inputsch			「３月２３日は三学期終業式です」
+A04596	msg	sa_inputsch	リツコ	6751	今、来週のレイのスケジュールを見せてもらったんだけど、
+A04597	msg	sa_inputsch	リツコ	6752	こんなに訓練を受けないままだと、もし今使徒が現れたら苦戦するのは避けられないわね
+A04598	msg	sa_inputsch	リツコ	6753	もっとエヴァに乗る訓練を受けて頂戴
+A04599	msg	sa_inputsch	リツコ	6749	今日、レイのシンクロ率の数値をチェックしてたんだけど、今のままだと今後予想される使徒との戦いで苦戦するのは必至だわ
+A04600	msg	sa_inputsch	リツコ	6750	もっとネルフに来てシンクロテストや戦闘シミュレーションを受けてちょうだい！
+A04601	msg	sa_inputsch	\1		これで問題ないかな？
+A04602	msg	sa_inputsch	\1		…やっぱり考え直そう
+A04603	msg	sa_inputsch	\1		よし、来週はこのスケジュールでいこう！
+A04604	msg	sa_inputsch	\1		レイ、これが来週のスケジュールだ。よく憶えといてくれ
+A04605	msg	sa_inputsch	\1		ん、なんだい？『６月１９日は三者面談です』？
+A04606	msg	sa_inputsch	\1		もう、そんな時期か。進路の相談だね。そういえばレイの夢はなんだい？
+A04607	msg	sa_inputsch	綾波	4823	夢は見ない
+A04608	msg	sa_inputsch	\1		じゃなくって、将来なりたいものだよ
+A04609	msg	sa_inputsch	綾波	4824	なりたいもの？
+A04610	msg	sa_inputsch	\1		職業…かな？人は手に入れたい物やなりたいものの為に努力するんだよ
+A04611	msg	sa_inputsch	\1		…あ、６月１９日は確か会議が…
+A04612	choice	sa_inputsch			面談に行く　
+A04613	choice	sa_inputsch			会議に行く　
+A04614	msg	sa_inputsch	\1		う～ん。でも、まあ、なんとかなるかな
+A04615	msg	sa_inputsch	綾波	4825	会議は？
+A04616	msg	sa_inputsch	\1		大丈夫、レイの大事な日だからね、そっちの方がはずせないだろ
+A04617	msg	sa_inputsch	\1		ごめん。ちょうどはずせない会議があるんだよ
+A04618	msg	sa_inputsch	\1		この時間じゃたぶん間に合わないな。誰か代わりに行けないか頼んでみるよ
+A04619	msg	sa_inputsch	綾波	4827	平気。一人で大丈夫だから
+A04620	msg	sa_hosp	\1		…今日は病院で治療に専念しろ
+A04621	msg	sa_hosp	\1		早く治してまた元気な顔を見せてくれよ
+A04622	msg	sa_hosp	\1		病院の先生を信じて、治す事だけ考えろ
+A04623	msg	sa_hosp			綾波は病院で治療中です……
+A04624	msg	sa_hosp	\1		レイ、どうしたんだい？急に起き上がって…
+A04625	msg	sa_hosp	綾波	7113	着替える…
+A04626	msg	sa_hosp	\1		着替えるって…ちょっと待って！まだ脱がないで！
+A04627	msg	sa_hosp	\1		ぼくの前で着替える気かい？ちょっと席を外してるから着替えるならその間にしてくれよ
+A04628	msg	sa_hosp	\1		レイ。ほらメロンを買ってきたよ
+A04629	msg	sa_hosp	\1		今切ってあげるから。これを食べて元気を出すんだよ
+A04630	msg	sa_hosp	\1		ほら、食べてご覧
+A04631	msg	sa_hosp	綾波	7091	…おいしい
+A04632	msg	sa_hosp	\1		気に入ったのならまた買ってくるよ
+A04633	msg	sa_hosp	綾波	7116	…\1三尉
+A04634	msg	sa_hosp	\1		どうした？
+A04635	msg	sa_hosp	綾波	7117	…外に出たい…
+A04636	msg	sa_hosp	\1		まだだめだよ。あともう少しの辛抱だから
+A04637	msg	sa_hosp	\1		体が良くなればいくらでも外へ出ていいけれど…
+A04638	msg	sa_hosp	\1		今は窓からの眺めでガマンしなさい
+A04639	msg	sa_hosp	綾波	7118	…しら
+A04640	msg	sa_hosp	\1		えっ？…何だって？
+A04641	msg	sa_hosp	綾波	7096	熱くてたまらない…
+A04642	msg	sa_hosp	綾波	7097	痛くてたまらない…
+A04643	msg	sa_hosp	綾波	7098	痒くてたまらない…
+A04644	msg	sa_hosp	綾波	7099	苦しくてたまらない…
+A04645	msg	sa_hosp	綾波	7100	気持ち悪くてたまらない…
+A04646	msg	sa_hosp	綾波	7101	寒くてたまらない…
+A04647	msg	sa_hosp	綾波	7102	私…死ぬのかしら？…$0で
+A04648	msg	sa_hosp	\1		…何気弱になってるんだ。そんな事ある訳ないだろ
+A04649	msg	sa_hosp	\1		主治医の先生もすぐに治るって太鼓判を押してた。もうちょっとの辛抱だよ
+A04650	msg	sa_hosp	綾波	7104	……い
+A04651	msg	sa_hosp	\1		レイ？どうした
+A04652	msg	sa_hosp	綾波	7105	…\1…三尉…
+A04653	msg	sa_hosp	\1		かわいそうに。うなされているのか…
+A04654	msg	sa_hosp	綾波	7105	……\1…三尉…
+A04655	msg	sa_hosp	\1		…レイ。ぼくならここにいるよ
+A04656	msg	sa_hosp	\1		落ち着いたみたいだな…
+A04657	msg	sa_hosp	綾波	7107	……ん
+A04658	msg	sa_hosp	綾波	7108	…碇…君…
+A04659	msg	sa_hosp	綾波	7109	……碇…
+A04660	msg	sa_hosp	\1		…レイ、…レイ
+A04661	msg	sa_hosp	綾波	7111	…碇…司令…
+A04662	msg	sa_hosp	綾波	7112	……司令…
+A04663	msg	sa_hosp	\1		何か食べたい物はあるかい？
+A04664	msg	sa_hosp	綾波		……わたし…食べたい…$0
+A04665	msg	sa_hosp	\1		わかった…今度来る時に買ってきてあげるよ
+A04666	msg	sa_hosp	\1		何か飲みたい物はあるかい？
+A04667	msg	sa_hosp	綾波		…わたし…飲みたい…$0
+A04668	msg	sa_hosp	綾波	6827	…だいぶ楽になった…
+A04669	msg	sa_hosp	綾波	7120	包帯を変えなきゃ…
+A04670	msg	sa_hosp	\1		おいおい、そんな事ぐらいやってあげるよ
+A04671	msg	sa_hosp	綾波	7121	だいじょうぶ、いつもやってるから…
+A04672	msg	sa_hosp	\1		そう言うなよ。こんな時に頼ってもらえないと保護者代理をしている甲斐が無いじゃないか
+A04673	msg	sa_hosp	綾波	7122	…じゃあ…お願いします
+A04674	msg	sa_hosp	\1		素直でよろしい
+A04675	msg	sa_int	綾波	1277	今日は知力トレーニングの日です
+A04676	msg	sa_int	\1		エヴァに乗って戦うにも知性は重要だ。戦略や戦術を理解するためにも知性に磨きをかけるんだ
+A04677	msg	sa_int	\1		今日も沢山勉強して知性に磨きをかけよう
+A04678	msg	sa_int			綾波は知力トレーニングを受けています。
+A04679	msg	sa_int			ただいま勉強中……
+A04680	msg	sa_int	\1		今日はどれぐらい授業で教えた事が身についたか小テストをしようと思う
+A04681	msg	sa_int	\1		それじゃあ……始め！
+A04682	msg	sa_int			綾波は小テストを受けています……
+A04683	msg	sa_int	\1		はい！そこまで！
+A04684	msg	sa_int	\1		レイの得点は…
+A04685	msg	sa_int	\1		R1点だ
+A04686	msg	sa_int	\1		もうちょっとがんばろうな。俺ももっとわかりやすく教えられるように努力するよ
+A04687	msg	sa_int	\1		がんばったね。教えた事を着実に自分の物にしているよ
+A04688	msg	sa_int	\1		すごいじゃないか。俺も教えている甲斐があるというものさ
+A04689	msg	sa_int	\1		１００点だ
+A04690	msg	sa_int	\1		すばらしい！非の打ち所がないよ
+A04691	msg	sa_int	\1		そこはこの方程式を使えばいいんだ
+A04692	msg	sa_int	\1		これを憶えておくと応用が利いて便利だよ
+A04693	msg	sa_int	綾波	7006	ここはなんと訳せばいいの？
+A04694	msg	sa_int	\1		その場合は……と、こう訳すればいいんだ
+A04695	msg	sa_int	\1		このあたりは試験にも良く出るところだから憶えておいて損はないよ
+A04696	msg	sa_int	綾波	1281	今日はトレーニングに集中できたわ
+A04697	msg	sa_int	綾波	1282	今日はトレーニングに身が入らなかったわ
+A04698	msg	sa_int	\1		あれ？レイはどこへいったんだ？
+A04699	msg	sa_int			綾波はトレーニングをサボったようだ……
+A04700	msg	sa_int	\1		ホントにしょうがないなあ…

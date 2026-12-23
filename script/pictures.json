@@ -1,0 +1,7721 @@
+{
+ "M_STAT.ACS": [
+  {
+   "pic": "stat.acs/m_stat.tex",
+   "size": 15,
+   "boxes": [
+    [
+     8,
+     6,
+     79,
+     28,
+     "Knowledge"
+    ],
+    [
+     88,
+     6,
+     159,
+     28,
+     "Intellect"
+    ],
+    [
+     168,
+     6,
+     239,
+     28,
+     "Physical"
+    ],
+    [
+     8,
+     38,
+     79,
+     60,
+     "Reflexes"
+    ],
+    [
+     88,
+     38,
+     159,
+     60,
+     "Mental Wall"
+    ],
+    [
+     168,
+     38,
+     239,
+     60,
+     "Sensitivity"
+    ],
+    [
+     8,
+     70,
+     79,
+     92,
+     "Curiosity"
+    ],
+    [
+     88,
+     70,
+     159,
+     92,
+     "Responsibility"
+    ],
+    [
+     168,
+     70,
+     239,
+     92,
+     "Cooperation"
+    ],
+    [
+     8,
+     102,
+     79,
+     124,
+     "Self-Image"
+    ],
+    [
+     88,
+     102,
+     159,
+     124,
+     "Morals"
+    ],
+    [
+     8,
+     261,
+     79,
+     284,
+     "Pheromones"
+    ],
+    [
+     88,
+     261,
+     159,
+     284,
+     "Fatigue"
+    ]
+   ],
+   "color": [
+    158,
+    166,
+    170
+   ]
+  },
+  {
+   "pic": "tri.acs/m_tri.tex",
+   "size": 13,
+   "pad": 1,
+   "erase": "inpaint",
+   "yellow": 40,
+   "inkdist": 120,
+   "boxes": [
+    [
+     96,
+     18,
+     130,
+     42,
+     "Spirit"
+    ],
+    [
+     25,
+     138,
+     59,
+     162,
+     "Mind"
+    ],
+    [
+     165,
+     138,
+     199,
+     162,
+     "Body"
+    ]
+   ],
+   "edge": [
+    0,
+    0,
+    40,
+    150
+   ],
+   "color": [
+    175,
+    176,
+    120
+   ]
+  }
+ ],
+ "M_DATE.ACS": [
+  {
+   "pic": "m_date.tex",
+   "rowink": true,
+   "size": 20,
+   "font": "Bold",
+   "boxes": [
+    [
+     49,
+     18,
+     68,
+     46,
+     "/",
+     {
+      "rowink": true
+     }
+    ],
+    [
+     110,
+     18,
+     130,
+     46,
+     ""
+    ],
+    [
+     4,
+     115,
+     62,
+     141,
+     "MON"
+    ],
+    [
+     68,
+     115,
+     126,
+     141,
+     "TUE"
+    ],
+    [
+     132,
+     115,
+     190,
+     141,
+     "WED"
+    ],
+    [
+     4,
+     150,
+     62,
+     176,
+     "THU"
+    ],
+    [
+     68,
+     150,
+     126,
+     176,
+     "FRI"
+    ],
+    [
+     132,
+     150,
+     190,
+     176,
+     "SAT"
+    ],
+    [
+     4,
+     185,
+     62,
+     211,
+     "SUN"
+    ]
+   ],
+   "dy": 1
+  }
+ ],
+ "SCD.DPF": [
+  {
+   "pic": "SCD_HLP.ACS/scd_hlp.tex",
+   "erase": "clear",
+   "rowink": true,
+   "edge": [
+    43,
+    43,
+    43,
+    255
+   ],
+   "edgew": 1,
+   "align": "l",
+   "pad": 2,
+   "size": 21,
+   "boxes": [
+    [
+     306,
+     11,
+     456,
+     40,
+     "School"
+    ],
+    [
+     2,
+     40,
+     152,
+     69,
+     "Mind: Mental Care"
+    ],
+    [
+     154,
+     40,
+     304,
+     69,
+     "Mind: Tutoring"
+    ],
+    [
+     306,
+     40,
+     456,
+     69,
+     "Mind: Study"
+    ],
+    [
+     2,
+     69,
+     152,
+     98,
+     "Body: Weights"
+    ],
+    [
+     154,
+     69,
+     304,
+     98,
+     "Body: Squash"
+    ],
+    [
+     306,
+     69,
+     456,
+     98,
+     "Body: Dance"
+    ],
+    [
+     2,
+     98,
+     152,
+     127,
+     "Spirit: Archery"
+    ],
+    [
+     154,
+     98,
+     304,
+     127,
+     "Spirit: Zen"
+    ],
+    [
+     306,
+     98,
+     456,
+     127,
+     "Spirit: Aikido"
+    ],
+    [
+     2,
+     127,
+     152,
+     156,
+     "Sensitivity: Art & Music"
+    ],
+    [
+     154,
+     127,
+     304,
+     156,
+     "Sensitivity: Art Viewing"
+    ],
+    [
+     306,
+     127,
+     456,
+     156,
+     "Sync Test"
+    ],
+    [
+     2,
+     156,
+     152,
+     185,
+     "Battle Simulation"
+    ],
+    [
+     154,
+     156,
+     234,
+     185,
+     "Outing"
+    ],
+    [
+     235,
+     156,
+     315,
+     185,
+     "Hospital"
+    ],
+    [
+     316,
+     156,
+     396,
+     185,
+     "Exam"
+    ],
+    [
+     2,
+     185,
+     152,
+     214,
+     "Cinema"
+    ],
+    [
+     154,
+     185,
+     304,
+     214,
+     "Amusement Park"
+    ],
+    [
+     306,
+     185,
+     456,
+     214,
+     "Beach"
+    ],
+    [
+     3,
+     214,
+     83,
+     243,
+     "Nursing"
+    ],
+    [
+     154,
+     214,
+     234,
+     243,
+     "Rest"
+    ],
+    [
+     306,
+     214,
+     386,
+     243,
+     "Extra Class"
+    ]
+   ]
+  },
+  {
+   "pic": "M_SCD0.ACS/m_scd0.tex",
+   "erase": "inpaint",
+   "inkdist": 200,
+   "bright": 450,
+   "size": 12,
+   "pad": 0,
+   "edge": [
+    0,
+    0,
+    60,
+    140
+   ],
+   "boxes": [
+    [
+     42,
+     6,
+     62,
+     23,
+     "Mo"
+    ],
+    [
+     98,
+     6,
+     118,
+     23,
+     "Tu"
+    ],
+    [
+     154,
+     6,
+     174,
+     23,
+     "We"
+    ],
+    [
+     210,
+     6,
+     230,
+     23,
+     "Th"
+    ],
+    [
+     266,
+     6,
+     286,
+     23,
+     "Fr"
+    ],
+    [
+     322,
+     6,
+     342,
+     23,
+     "Sa"
+    ]
+   ]
+  }
+ ],
+ "KB.DPF": [
+  {
+   "pic": "HIRA.ACS/win_hira.tex",
+   "erase": "rows",
+   "bright": 300,
+   "size": 13,
+   "pad": 0,
+   "boxes": [
+    [
+     25,
+     21,
+     60,
+     38,
+     "Hira",
+     {
+      "color": [
+       181,
+       184,
+       103
+      ],
+      "dark": true
+     }
+    ],
+    [
+     22,
+     57,
+     62,
+     77,
+     "Kata",
+     {
+      "erase": "clear",
+      "ground": [
+       10,
+       15,
+       24,
+       128
+      ],
+      "color": [
+       123,
+       116,
+       185
+      ],
+      "edge": [
+       0,
+       0,
+       0,
+       170
+      ]
+     }
+    ],
+    [
+     22,
+     93,
+     62,
+     113,
+     "Kanji",
+     {
+      "erase": "clear",
+      "ground": [
+       10,
+       15,
+       24,
+       128
+      ],
+      "color": [
+       123,
+       116,
+       185
+      ],
+      "edge": [
+       0,
+       0,
+       0,
+       170
+      ]
+     }
+    ],
+    [
+     22,
+     129,
+     62,
+     149,
+     "ABC",
+     {
+      "erase": "clear",
+      "ground": [
+       10,
+       15,
+       24,
+       128
+      ],
+      "color": [
+       123,
+       116,
+       185
+      ],
+      "edge": [
+       0,
+       0,
+       0,
+       170
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "pic": "HIRA.ACS/win_hira.tex",
+   "erase": "rows",
+   "bright": 300,
+   "size": 13,
+   "pad": 0,
+   "boxes": [
+    [
+     369,
+     17,
+     408,
+     34,
+     "Del"
+    ],
+    [
+     410,
+     17,
+     449,
+     34,
+     "OK"
+    ],
+    [
+     451,
+     17,
+     489,
+     34,
+     "End"
+    ]
+   ]
+  },
+  {
+   "pic": "KANA.ACS/win_kana.tex",
+   "erase": "rows",
+   "bright": 300,
+   "size": 13,
+   "pad": 0,
+   "boxes": [
+    [
+     22,
+     21,
+     62,
+     41,
+     "Hira",
+     {
+      "erase": "clear",
+      "ground": [
+       10,
+       15,
+       24,
+       128
+      ],
+      "color": [
+       123,
+       116,
+       185
+      ],
+      "edge": [
+       0,
+       0,
+       0,
+       170
+      ]
+     }
+    ],
+    [
+     24,
+     58,
+     60,
+     75,
+     "Kata",
+     {
+      "color": [
+       181,
+       184,
+       103
+      ],
+      "dark": true
+     }
+    ],
+    [
+     22,
+     93,
+     62,
+     113,
+     "Kanji",
+     {
+      "erase": "clear",
+      "ground": [
+       10,
+       15,
+       24,
+       128
+      ],
+      "color": [
+       123,
+       116,
+       185
+      ],
+      "edge": [
+       0,
+       0,
+       0,
+       170
+      ]
+     }
+    ],
+    [
+     22,
+     129,
+     62,
+     149,
+     "ABC",
+     {
+      "erase": "clear",
+      "ground": [
+       10,
+       15,
+       24,
+       128
+      ],
+      "color": [
+       123,
+       116,
+       185
+      ],
+      "edge": [
+       0,
+       0,
+       0,
+       170
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "pic": "KANA.ACS/win_kana.tex",
+   "erase": "rows",
+   "bright": 300,
+   "size": 13,
+   "pad": 0,
+   "boxes": [
+    [
+     369,
+     17,
+     408,
+     34,
+     "Del"
+    ],
+    [
+     410,
+     17,
+     449,
+     34,
+     "OK"
+    ],
+    [
+     451,
+     17,
+     489,
+     34,
+     "End"
+    ]
+   ]
+  },
+  {
+   "pic": "KANJ.ACS/win_kanj.tex",
+   "erase": "rows",
+   "bright": 300,
+   "size": 13,
+   "pad": 0,
+   "boxes": [
+    [
+     22,
+     21,
+     62,
+     41,
+     "Hira",
+     {
+      "erase": "clear",
+      "ground": [
+       10,
+       15,
+       24,
+       128
+      ],
+      "color": [
+       123,
+       116,
+       185
+      ],
+      "edge": [
+       0,
+       0,
+       0,
+       170
+      ]
+     }
+    ],
+    [
+     22,
+     57,
+     62,
+     77,
+     "Kata",
+     {
+      "erase": "clear",
+      "ground": [
+       10,
+       15,
+       24,
+       128
+      ],
+      "color": [
+       123,
+       116,
+       185
+      ],
+      "edge": [
+       0,
+       0,
+       0,
+       170
+      ]
+     }
+    ],
+    [
+     22,
+     94,
+     62,
+     112,
+     "Kanji",
+     {
+      "color": [
+       181,
+       184,
+       103
+      ],
+      "dark": true
+     }
+    ],
+    [
+     22,
+     129,
+     62,
+     149,
+     "ABC",
+     {
+      "erase": "clear",
+      "ground": [
+       10,
+       15,
+       24,
+       128
+      ],
+      "color": [
+       123,
+       116,
+       185
+      ],
+      "edge": [
+       0,
+       0,
+       0,
+       170
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "pic": "KANJ.ACS/win_kanj.tex",
+   "erase": "rows",
+   "bright": 300,
+   "size": 13,
+   "pad": 0,
+   "boxes": [
+    [
+     369,
+     17,
+     408,
+     34,
+     "Del"
+    ],
+    [
+     410,
+     17,
+     449,
+     34,
+     "OK"
+    ],
+    [
+     451,
+     17,
+     489,
+     34,
+     "End"
+    ]
+   ]
+  },
+  {
+   "pic": "KIGO.ACS/win_kigo.tex",
+   "erase": "rows",
+   "bright": 300,
+   "size": 13,
+   "pad": 0,
+   "boxes": [
+    [
+     22,
+     21,
+     62,
+     41,
+     "Hira",
+     {
+      "erase": "clear",
+      "ground": [
+       10,
+       15,
+       24,
+       128
+      ],
+      "color": [
+       123,
+       116,
+       185
+      ],
+      "edge": [
+       0,
+       0,
+       0,
+       170
+      ]
+     }
+    ],
+    [
+     22,
+     57,
+     62,
+     77,
+     "Kata",
+     {
+      "erase": "clear",
+      "ground": [
+       10,
+       15,
+       24,
+       128
+      ],
+      "color": [
+       123,
+       116,
+       185
+      ],
+      "edge": [
+       0,
+       0,
+       0,
+       170
+      ]
+     }
+    ],
+    [
+     22,
+     93,
+     62,
+     113,
+     "Kanji",
+     {
+      "erase": "clear",
+      "ground": [
+       10,
+       15,
+       24,
+       128
+      ],
+      "color": [
+       123,
+       116,
+       185
+      ],
+      "edge": [
+       0,
+       0,
+       0,
+       170
+      ]
+     }
+    ],
+    [
+     22,
+     132,
+     62,
+     149,
+     "ABC",
+     {
+      "color": [
+       181,
+       184,
+       103
+      ],
+      "dark": true
+     }
+    ]
+   ]
+  },
+  {
+   "pic": "KIGO.ACS/win_kigo.tex",
+   "erase": "rows",
+   "bright": 300,
+   "size": 13,
+   "pad": 0,
+   "boxes": [
+    [
+     369,
+     17,
+     408,
+     34,
+     "Del"
+    ],
+    [
+     410,
+     17,
+     449,
+     34,
+     "OK"
+    ],
+    [
+     451,
+     17,
+     489,
+     34,
+     "End"
+    ]
+   ]
+  }
+ ],
+ "OPTION.ACS": [
+  {
+   "pic": "opt0.acs/opt0.tex",
+   "erase": "clear",
+   "ground": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "edge": [
+    0,
+    0,
+    0,
+    200
+   ],
+   "size": 18,
+   "pad": 1,
+   "boxes": [
+    [
+     0,
+     68,
+     102,
+     96,
+     "Output"
+    ],
+    [
+     204,
+     68,
+     306,
+     96,
+     "Sound FX"
+    ],
+    [
+     306,
+     68,
+     330,
+     96,
+     "Lo"
+    ],
+    [
+     0,
+     96,
+     102,
+     124,
+     "Voices"
+    ],
+    [
+     291,
+     96,
+     315,
+     124,
+     "Mid"
+    ],
+    [
+     315,
+     96,
+     339,
+     124,
+     "Hi"
+    ]
+   ]
+  }
+ ],
+ "ITEM.ACS": [
+  {
+   "pic": "it_win00.tex",
+   "erase": "inpaint",
+   "yellow": 5,
+   "inkdist": 0,
+   "shadow": 75,
+   "grow": 1,
+   "rowink": true,
+   "rowinkmin": 120,
+   "edge": [
+    0,
+    0,
+    22,
+    200
+   ],
+   "size": 16,
+   "pad": 1,
+   "align": "l",
+   "boxes": [
+    [
+     61,
+     370,
+     128,
+     390,
+     "Money"
+    ]
+   ]
+  }
+ ],
+ "SHOP0.ACS": [
+  {
+   "pic": "sp_win00.tex",
+   "erase": "inpaint",
+   "yellow": 5,
+   "inkdist": 0,
+   "shadow": 75,
+   "grow": 1,
+   "rowink": true,
+   "rowinkmin": 120,
+   "edge": [
+    0,
+    0,
+    22,
+    200
+   ],
+   "size": 16,
+   "pad": 1,
+   "align": "l",
+   "boxes": [
+    [
+     61,
+     370,
+     128,
+     390,
+     "Money"
+    ]
+   ]
+  }
+ ],
+ "SHOP1.ACS": [
+  {
+   "pic": "sp_win01.tex",
+   "erase": "inpaint",
+   "yellow": 5,
+   "inkdist": 0,
+   "shadow": 75,
+   "grow": 1,
+   "rowink": true,
+   "rowinkmin": 120,
+   "edge": [
+    0,
+    0,
+    22,
+    200
+   ],
+   "size": 16,
+   "pad": 1,
+   "align": "l",
+   "boxes": [
+    [
+     61,
+     370,
+     128,
+     390,
+     "Money"
+    ]
+   ]
+  }
+ ],
+ "SHOP2.ACS": [
+  {
+   "pic": "sp_win02.tex",
+   "erase": "inpaint",
+   "yellow": 5,
+   "inkdist": 0,
+   "shadow": 75,
+   "grow": 1,
+   "rowink": true,
+   "rowinkmin": 120,
+   "edge": [
+    0,
+    0,
+    22,
+    200
+   ],
+   "size": 16,
+   "pad": 1,
+   "align": "l",
+   "boxes": [
+    [
+     61,
+     370,
+     128,
+     390,
+     "Money"
+    ]
+   ]
+  }
+ ],
+ "SHOP3.ACS": [
+  {
+   "pic": "sp_win03.tex",
+   "erase": "inpaint",
+   "yellow": 5,
+   "inkdist": 0,
+   "shadow": 75,
+   "grow": 1,
+   "rowink": true,
+   "rowinkmin": 120,
+   "edge": [
+    0,
+    0,
+    22,
+    200
+   ],
+   "size": 16,
+   "pad": 1,
+   "align": "l",
+   "boxes": [
+    [
+     61,
+     370,
+     128,
+     390,
+     "Money"
+    ]
+   ]
+  }
+ ],
+ "SHOP4.ACS": [
+  {
+   "pic": "sp_win04.tex",
+   "erase": "inpaint",
+   "yellow": 5,
+   "inkdist": 0,
+   "shadow": 75,
+   "grow": 1,
+   "rowink": true,
+   "rowinkmin": 120,
+   "edge": [
+    0,
+    0,
+    22,
+    200
+   ],
+   "size": 16,
+   "pad": 1,
+   "align": "l",
+   "boxes": [
+    [
+     61,
+     370,
+     128,
+     390,
+     "Money"
+    ]
+   ]
+  }
+ ],
+ "SHOP5.ACS": [
+  {
+   "pic": "sp_win05.tex",
+   "erase": "inpaint",
+   "yellow": 5,
+   "inkdist": 0,
+   "shadow": 75,
+   "grow": 1,
+   "rowink": true,
+   "rowinkmin": 120,
+   "edge": [
+    0,
+    0,
+    22,
+    200
+   ],
+   "size": 16,
+   "pad": 1,
+   "align": "l",
+   "boxes": [
+    [
+     61,
+     370,
+     128,
+     390,
+     "Money"
+    ]
+   ]
+  }
+ ],
+ "SHOP6.ACS": [
+  {
+   "pic": "sp_win06.tex",
+   "erase": "inpaint",
+   "yellow": 5,
+   "inkdist": 0,
+   "shadow": 75,
+   "grow": 1,
+   "rowink": true,
+   "rowinkmin": 120,
+   "edge": [
+    0,
+    0,
+    22,
+    200
+   ],
+   "size": 16,
+   "pad": 1,
+   "align": "l",
+   "boxes": [
+    [
+     61,
+     370,
+     128,
+     390,
+     "Money"
+    ]
+   ]
+  }
+ ],
+ "SHOP7.ACS": [
+  {
+   "pic": "sp_win07.tex",
+   "erase": "inpaint",
+   "yellow": 5,
+   "inkdist": 0,
+   "shadow": 75,
+   "grow": 1,
+   "rowink": true,
+   "rowinkmin": 120,
+   "edge": [
+    0,
+    0,
+    22,
+    200
+   ],
+   "size": 16,
+   "pad": 1,
+   "align": "l",
+   "boxes": [
+    [
+     61,
+     370,
+     128,
+     390,
+     "Money"
+    ]
+   ]
+  }
+ ],
+ "SL_0.ACS": [
+  {
+   "pic": "sl_0.tex",
+   "erase": "col",
+   "col": 118,
+   "rowink": true,
+   "size": 17,
+   "pad": 1,
+   "boxes": [
+    [
+     53,
+     4,
+     102,
+     27,
+     "Rei",
+     {
+      "edge": [
+       0,
+       156,
+       255,
+       255
+      ]
+     }
+    ],
+    [
+     133,
+     4,
+     151,
+     27,
+     "/",
+     {
+      "edge": [
+       40,
+       40,
+       40,
+       255
+      ]
+     }
+    ],
+    [
+     183,
+     4,
+     201,
+     27,
+     ""
+    ],
+    [
+     53,
+     34,
+     102,
+     57,
+     "Rei",
+     {
+      "edge": [
+       70,
+       70,
+       70,
+       255
+      ]
+     }
+    ],
+    [
+     133,
+     34,
+     151,
+     57,
+     "/",
+     {
+      "edge": [
+       40,
+       40,
+       40,
+       255
+      ]
+     }
+    ],
+    [
+     183,
+     34,
+     201,
+     57,
+     ""
+    ],
+    [
+     53,
+     64,
+     102,
+     87,
+     "Asuka",
+     {
+      "edge": [
+       255,
+       110,
+       40,
+       255
+      ]
+     }
+    ],
+    [
+     133,
+     64,
+     151,
+     87,
+     "/",
+     {
+      "edge": [
+       40,
+       40,
+       40,
+       255
+      ]
+     }
+    ],
+    [
+     183,
+     64,
+     201,
+     87,
+     ""
+    ],
+    [
+     53,
+     94,
+     102,
+     117,
+     "Asuka",
+     {
+      "edge": [
+       70,
+       70,
+       70,
+       255
+      ]
+     }
+    ],
+    [
+     133,
+     94,
+     151,
+     117,
+     "/",
+     {
+      "edge": [
+       40,
+       40,
+       40,
+       255
+      ]
+     }
+    ],
+    [
+     183,
+     94,
+     201,
+     117,
+     ""
+    ]
+   ]
+  }
+ ],
+ "MAP.ACS": [
+  {
+   "pic": "map2.acs/map2.tex",
+   "erase": "lerp",
+   "color": [
+    231,
+    231,
+    231
+   ],
+   "edge": [
+    60,
+    130,
+    145,
+    255
+   ],
+   "size": 20,
+   "pad": 1,
+   "boxes": [
+    [
+     42,
+     288,
+     122,
+     313,
+     "Park"
+    ],
+    [
+     198,
+     373,
+     270,
+     398,
+     "Park"
+    ],
+    [
+     36,
+     325,
+     124,
+     353,
+     "COMIC MARKET",
+     {
+      "rowink": true,
+      "edge": [
+       90,
+       0,
+       0,
+       255
+      ],
+      "font": "Bold Condensed",
+      "size": 18
+     }
+    ],
+    [
+     195,
+     408,
+     270,
+     435,
+     "COMIC MARKET",
+     {
+      "rowink": true,
+      "edge": [
+       60,
+       20,
+       0,
+       255
+      ],
+      "font": "Bold Condensed",
+      "size": 16
+     }
+    ],
+    [
+     44,
+     375,
+     123,
+     393,
+     "Sphere Valley",
+     {
+      "color": [
+       240,
+       235,
+       240
+      ],
+      "edge": [
+       40,
+       10,
+       30,
+       200
+      ],
+      "font": "C:/Windows/Fonts/georgia.ttf",
+      "size": 14,
+      "erase": "lerp",
+      "unline": 60
+     }
+    ],
+    [
+     200,
+     454,
+     279,
+     471,
+     "Sphere Valley",
+     {
+      "color": [
+       220,
+       215,
+       220
+      ],
+      "edge": [
+       40,
+       10,
+       30,
+       200
+      ],
+      "font": "C:/Windows/Fonts/georgia.ttf",
+      "size": 13,
+      "erase": "lerp",
+      "unline": 60
+     }
+    ],
+    [
+     32,
+     253,
+     134,
+     275,
+     "Matsumoto Kiyoshi",
+     {
+      "color": [
+       0,
+       0,
+       0
+      ],
+      "font": "Bold Condensed",
+      "size": 17,
+      "edge": null
+     }
+    ],
+    [
+     189,
+     343,
+     280,
+     365,
+     "Matsumoto Kiyoshi",
+     {
+      "color": [
+       30,
+       25,
+       10
+      ],
+      "font": "Bold Condensed",
+      "size": 16,
+      "edge": null
+     }
+    ]
+   ]
+  }
+ ],
+ "B_STTS00.ACS": [
+  {
+   "pic": "b_stts00.tex",
+   "erase": "clear",
+   "ground": [
+    0,
+    0,
+    0,
+    128
+   ],
+   "color": [
+    184,
+    142,
+    30
+   ],
+   "pad": 0,
+   "boxes": [
+    [
+     5,
+     4,
+     67,
+     20,
+     "UNIT",
+     {
+      "size": 12,
+      "font": "Bold"
+     }
+    ],
+    [
+     5,
+     20,
+     67,
+     53,
+     "00",
+     {
+      "size": 30,
+      "font": "Bold"
+     }
+    ]
+   ]
+  }
+ ],
+ "B_STTS01.ACS": [
+  {
+   "pic": "b_stts01.tex",
+   "erase": "clear",
+   "ground": [
+    0,
+    0,
+    0,
+    128
+   ],
+   "color": [
+    184,
+    142,
+    30
+   ],
+   "pad": 0,
+   "boxes": [
+    [
+     5,
+     4,
+     67,
+     20,
+     "UNIT",
+     {
+      "size": 12,
+      "font": "Bold"
+     }
+    ],
+    [
+     5,
+     20,
+     67,
+     53,
+     "01",
+     {
+      "size": 30,
+      "font": "Bold"
+     }
+    ]
+   ]
+  }
+ ],
+ "B_STTS02.ACS": [
+  {
+   "pic": "b_stts02.tex",
+   "erase": "clear",
+   "ground": [
+    0,
+    0,
+    0,
+    128
+   ],
+   "color": [
+    184,
+    142,
+    30
+   ],
+   "pad": 0,
+   "boxes": [
+    [
+     5,
+     4,
+     67,
+     20,
+     "UNIT",
+     {
+      "size": 12,
+      "font": "Bold"
+     }
+    ],
+    [
+     5,
+     20,
+     67,
+     53,
+     "02",
+     {
+      "size": 30,
+      "font": "Bold"
+     }
+    ]
+   ]
+  }
+ ],
+ "SHP_OBJ.ACS": [
+  {
+   "pic": "win_base.tex",
+   "erase": "clear",
+   "ground": [
+    12,
+    17,
+    34,
+    0
+   ],
+   "rowink": true,
+   "edge": [
+    0,
+    0,
+    0,
+    128
+   ],
+   "font": "Bold Condensed",
+   "size": 13,
+   "pad": 1,
+   "boxes": [
+    [
+     24,
+     0,
+     96,
+     16,
+     "Intellect"
+    ],
+    [
+     96,
+     0,
+     168,
+     16,
+     "Reflexes"
+    ],
+    [
+     168,
+     0,
+     240,
+     16,
+     "Sensitivity"
+    ],
+    [
+     24,
+     16,
+     96,
+     32,
+     "Curiosity"
+    ],
+    [
+     96,
+     16,
+     168,
+     32,
+     "Responsibility"
+    ],
+    [
+     168,
+     16,
+     240,
+     32,
+     "Cooperation"
+    ],
+    [
+     24,
+     32,
+     96,
+     48,
+     "Self-Image"
+    ],
+    [
+     96,
+     32,
+     168,
+     48,
+     "Fatigue"
+    ],
+    [
+     168,
+     32,
+     240,
+     48,
+     "Morals"
+    ],
+    [
+     168,
+     48,
+     240,
+     64,
+     "Pheromones"
+    ],
+    [
+     0,
+     336,
+     72,
+     352,
+     "Knowledge"
+    ],
+    [
+     72,
+     336,
+     144,
+     352,
+     "Physical"
+    ],
+    [
+     144,
+     336,
+     216,
+     352,
+     "Mental Wall"
+    ]
+   ]
+  }
+ ],
+ "H034.TEX": [
+  {
+   "erase": "clear",
+   "ground": [
+    0,
+    0,
+    0,
+    128
+   ],
+   "color": [
+    185,
+    185,
+    185
+   ],
+   "font": "C:/Windows/Fonts/timesbd.ttf",
+   "sx": 0.72,
+   "pad": 0,
+   "pic": "",
+   "boxes": [
+    [
+     0,
+     0,
+     640,
+     448,
+     ""
+    ],
+    [
+     36,
+     30,
+     330,
+     100,
+     "THE THIRD ANGEL",
+     {
+      "align": "l"
+     }
+    ],
+    [
+     36,
+     110,
+     610,
+     225,
+     "SACHIEL"
+    ],
+    [
+     250,
+     250,
+     610,
+     400,
+     "ATTACKS",
+     {
+      "align": "r"
+     }
+    ]
+   ]
+  }
+ ],
+ "H035.TEX": [
+  {
+   "erase": "clear",
+   "ground": [
+    0,
+    0,
+    0,
+    128
+   ],
+   "color": [
+    185,
+    185,
+    185
+   ],
+   "font": "C:/Windows/Fonts/timesbd.ttf",
+   "sx": 0.72,
+   "pad": 0,
+   "pic": "",
+   "boxes": [
+    [
+     0,
+     0,
+     640,
+     448,
+     ""
+    ],
+    [
+     36,
+     30,
+     330,
+     100,
+     "THE FOURTH ANGEL",
+     {
+      "align": "l"
+     }
+    ],
+    [
+     36,
+     110,
+     610,
+     225,
+     "SHAMSHEL"
+    ],
+    [
+     250,
+     250,
+     610,
+     400,
+     "ATTACKS",
+     {
+      "align": "r"
+     }
+    ]
+   ]
+  }
+ ],
+ "H036.TEX": [
+  {
+   "erase": "clear",
+   "ground": [
+    0,
+    0,
+    0,
+    128
+   ],
+   "color": [
+    185,
+    185,
+    185
+   ],
+   "font": "C:/Windows/Fonts/timesbd.ttf",
+   "sx": 0.72,
+   "pad": 0,
+   "pic": "",
+   "boxes": [
+    [
+     0,
+     0,
+     640,
+     448,
+     ""
+    ],
+    [
+     36,
+     30,
+     330,
+     100,
+     "THE FIFTH ANGEL",
+     {
+      "align": "l"
+     }
+    ],
+    [
+     36,
+     110,
+     610,
+     225,
+     "RAMIEL"
+    ],
+    [
+     250,
+     250,
+     610,
+     400,
+     "ATTACKS",
+     {
+      "align": "r"
+     }
+    ]
+   ]
+  }
+ ],
+ "H037.TEX": [
+  {
+   "erase": "clear",
+   "ground": [
+    0,
+    0,
+    0,
+    128
+   ],
+   "color": [
+    185,
+    185,
+    185
+   ],
+   "font": "C:/Windows/Fonts/timesbd.ttf",
+   "sx": 0.72,
+   "pad": 0,
+   "pic": "",
+   "boxes": [
+    [
+     0,
+     0,
+     640,
+     448,
+     ""
+    ],
+    [
+     36,
+     30,
+     330,
+     100,
+     "THE SIXTH ANGEL",
+     {
+      "align": "l"
+     }
+    ],
+    [
+     36,
+     110,
+     610,
+     225,
+     "GAGHIEL"
+    ],
+    [
+     250,
+     250,
+     610,
+     400,
+     "ATTACKS",
+     {
+      "align": "r"
+     }
+    ]
+   ]
+  }
+ ],
+ "H038.TEX": [
+  {
+   "erase": "clear",
+   "ground": [
+    0,
+    0,
+    0,
+    128
+   ],
+   "color": [
+    185,
+    185,
+    185
+   ],
+   "font": "C:/Windows/Fonts/timesbd.ttf",
+   "sx": 0.72,
+   "pad": 0,
+   "pic": "",
+   "boxes": [
+    [
+     0,
+     0,
+     640,
+     448,
+     ""
+    ],
+    [
+     36,
+     30,
+     330,
+     100,
+     "THE SEVENTH ANGEL",
+     {
+      "align": "l"
+     }
+    ],
+    [
+     36,
+     110,
+     610,
+     225,
+     "ISRAFEL"
+    ],
+    [
+     250,
+     250,
+     610,
+     400,
+     "ATTACKS",
+     {
+      "align": "r"
+     }
+    ]
+   ]
+  }
+ ],
+ "H039.TEX": [
+  {
+   "erase": "clear",
+   "ground": [
+    0,
+    0,
+    0,
+    128
+   ],
+   "color": [
+    185,
+    185,
+    185
+   ],
+   "font": "C:/Windows/Fonts/timesbd.ttf",
+   "sx": 0.72,
+   "pad": 0,
+   "pic": "",
+   "boxes": [
+    [
+     0,
+     0,
+     640,
+     448,
+     ""
+    ],
+    [
+     36,
+     30,
+     330,
+     100,
+     "THE SEVENTH ANGEL",
+     {
+      "align": "l"
+     }
+    ],
+    [
+     36,
+     110,
+     610,
+     225,
+     "ISRAFEL"
+    ],
+    [
+     250,
+     250,
+     610,
+     400,
+     "STRIKES BACK",
+     {
+      "align": "r"
+     }
+    ]
+   ]
+  }
+ ],
+ "H040.TEX": [
+  {
+   "erase": "clear",
+   "ground": [
+    0,
+    0,
+    0,
+    128
+   ],
+   "color": [
+    185,
+    185,
+    185
+   ],
+   "font": "C:/Windows/Fonts/timesbd.ttf",
+   "sx": 0.72,
+   "pad": 0,
+   "pic": "",
+   "boxes": [
+    [
+     0,
+     0,
+     640,
+     448,
+     ""
+    ],
+    [
+     36,
+     30,
+     330,
+     100,
+     "THE EIGHTH ANGEL",
+     {
+      "align": "l"
+     }
+    ],
+    [
+     36,
+     110,
+     610,
+     225,
+     "SANDALPHON"
+    ],
+    [
+     250,
+     250,
+     610,
+     400,
+     "DISCOVERED",
+     {
+      "align": "r"
+     }
+    ]
+   ]
+  }
+ ],
+ "H041.TEX": [
+  {
+   "erase": "clear",
+   "ground": [
+    0,
+    0,
+    0,
+    128
+   ],
+   "color": [
+    185,
+    185,
+    185
+   ],
+   "font": "C:/Windows/Fonts/timesbd.ttf",
+   "sx": 0.72,
+   "pad": 0,
+   "pic": "",
+   "boxes": [
+    [
+     0,
+     0,
+     640,
+     448,
+     ""
+    ],
+    [
+     36,
+     30,
+     330,
+     100,
+     "THE NINTH ANGEL",
+     {
+      "align": "l"
+     }
+    ],
+    [
+     36,
+     110,
+     610,
+     225,
+     "MATARAEL"
+    ],
+    [
+     250,
+     250,
+     610,
+     400,
+     "ATTACKS",
+     {
+      "align": "r"
+     }
+    ]
+   ]
+  }
+ ],
+ "H042.TEX": [
+  {
+   "erase": "clear",
+   "ground": [
+    0,
+    0,
+    0,
+    128
+   ],
+   "color": [
+    185,
+    185,
+    185
+   ],
+   "font": "C:/Windows/Fonts/timesbd.ttf",
+   "sx": 0.72,
+   "pad": 0,
+   "pic": "",
+   "boxes": [
+    [
+     0,
+     0,
+     640,
+     448,
+     ""
+    ],
+    [
+     36,
+     30,
+     330,
+     100,
+     "THE TENTH ANGEL",
+     {
+      "align": "l"
+     }
+    ],
+    [
+     36,
+     110,
+     610,
+     225,
+     "SAHAQUIEL"
+    ],
+    [
+     250,
+     250,
+     610,
+     400,
+     "ATTACKS",
+     {
+      "align": "r"
+     }
+    ]
+   ]
+  }
+ ],
+ "H043.TEX": [
+  {
+   "erase": "clear",
+   "ground": [
+    0,
+    0,
+    0,
+    128
+   ],
+   "color": [
+    185,
+    185,
+    185
+   ],
+   "font": "C:/Windows/Fonts/timesbd.ttf",
+   "sx": 0.72,
+   "pad": 0,
+   "pic": "",
+   "boxes": [
+    [
+     0,
+     0,
+     640,
+     448,
+     ""
+    ],
+    [
+     36,
+     30,
+     330,
+     100,
+     "THE ELEVENTH ANGEL",
+     {
+      "align": "l"
+     }
+    ],
+    [
+     36,
+     110,
+     610,
+     225,
+     "IREUL"
+    ],
+    [
+     250,
+     250,
+     610,
+     400,
+     "ATTACKS",
+     {
+      "align": "r"
+     }
+    ]
+   ]
+  }
+ ],
+ "H044.TEX": [
+  {
+   "erase": "clear",
+   "ground": [
+    0,
+    0,
+    0,
+    128
+   ],
+   "color": [
+    185,
+    185,
+    185
+   ],
+   "font": "C:/Windows/Fonts/timesbd.ttf",
+   "sx": 0.72,
+   "pad": 0,
+   "pic": "",
+   "boxes": [
+    [
+     0,
+     0,
+     640,
+     448,
+     ""
+    ],
+    [
+     36,
+     30,
+     330,
+     100,
+     "THE TWELFTH ANGEL",
+     {
+      "align": "l"
+     }
+    ],
+    [
+     36,
+     110,
+     610,
+     225,
+     "LELIEL"
+    ],
+    [
+     250,
+     250,
+     610,
+     400,
+     "ATTACKS",
+     {
+      "align": "r"
+     }
+    ]
+   ]
+  }
+ ],
+ "H045.TEX": [
+  {
+   "erase": "clear",
+   "ground": [
+    0,
+    0,
+    0,
+    128
+   ],
+   "color": [
+    185,
+    185,
+    185
+   ],
+   "font": "C:/Windows/Fonts/timesbd.ttf",
+   "sx": 0.72,
+   "pad": 0,
+   "pic": "",
+   "boxes": [
+    [
+     0,
+     0,
+     640,
+     448,
+     ""
+    ],
+    [
+     36,
+     30,
+     330,
+     100,
+     "THE THIRTEENTH ANGEL",
+     {
+      "align": "l"
+     }
+    ],
+    [
+     36,
+     110,
+     610,
+     225,
+     "BARDIEL"
+    ],
+    [
+     250,
+     250,
+     610,
+     400,
+     "ATTACKS",
+     {
+      "align": "r"
+     }
+    ]
+   ]
+  }
+ ],
+ "H046.TEX": [
+  {
+   "erase": "clear",
+   "ground": [
+    0,
+    0,
+    0,
+    128
+   ],
+   "color": [
+    185,
+    185,
+    185
+   ],
+   "font": "C:/Windows/Fonts/timesbd.ttf",
+   "sx": 0.72,
+   "pad": 0,
+   "pic": "",
+   "boxes": [
+    [
+     0,
+     0,
+     640,
+     448,
+     ""
+    ],
+    [
+     36,
+     30,
+     330,
+     100,
+     "THE FOURTEENTH ANGEL",
+     {
+      "align": "l"
+     }
+    ],
+    [
+     36,
+     110,
+     610,
+     225,
+     "ZERUEL"
+    ],
+    [
+     250,
+     250,
+     610,
+     400,
+     "ATTACKS",
+     {
+      "align": "r"
+     }
+    ]
+   ]
+  }
+ ],
+ "H047.TEX": [
+  {
+   "erase": "clear",
+   "ground": [
+    0,
+    0,
+    0,
+    128
+   ],
+   "color": [
+    185,
+    185,
+    185
+   ],
+   "font": "C:/Windows/Fonts/timesbd.ttf",
+   "sx": 0.72,
+   "pad": 0,
+   "pic": "",
+   "boxes": [
+    [
+     0,
+     0,
+     640,
+     448,
+     ""
+    ],
+    [
+     36,
+     30,
+     330,
+     100,
+     "THE FIFTEENTH ANGEL",
+     {
+      "align": "l"
+     }
+    ],
+    [
+     36,
+     110,
+     610,
+     225,
+     "ARAEL"
+    ],
+    [
+     250,
+     250,
+     610,
+     400,
+     "ATTACKS",
+     {
+      "align": "r"
+     }
+    ]
+   ]
+  }
+ ],
+ "H048.TEX": [
+  {
+   "erase": "clear",
+   "ground": [
+    0,
+    0,
+    0,
+    128
+   ],
+   "color": [
+    185,
+    185,
+    185
+   ],
+   "font": "C:/Windows/Fonts/timesbd.ttf",
+   "sx": 0.72,
+   "pad": 0,
+   "pic": "",
+   "boxes": [
+    [
+     0,
+     0,
+     640,
+     448,
+     ""
+    ],
+    [
+     36,
+     30,
+     330,
+     100,
+     "THE SIXTEENTH ANGEL",
+     {
+      "align": "l"
+     }
+    ],
+    [
+     36,
+     110,
+     610,
+     225,
+     "ARMISAEL"
+    ],
+    [
+     250,
+     250,
+     610,
+     400,
+     "ATTACKS",
+     {
+      "align": "r"
+     }
+    ]
+   ]
+  }
+ ],
+ "H049.TEX": [
+  {
+   "erase": "clear",
+   "ground": [
+    0,
+    0,
+    0,
+    128
+   ],
+   "color": [
+    185,
+    185,
+    185
+   ],
+   "font": "C:/Windows/Fonts/timesbd.ttf",
+   "sx": 0.72,
+   "pad": 0,
+   "pic": "",
+   "boxes": [
+    [
+     0,
+     0,
+     640,
+     448,
+     ""
+    ],
+    [
+     36,
+     30,
+     330,
+     100,
+     "THE SEVENTEENTH ANGEL",
+     {
+      "align": "l"
+     }
+    ],
+    [
+     36,
+     110,
+     610,
+     225,
+     "KAWORU"
+    ],
+    [
+     250,
+     250,
+     610,
+     400,
+     "ATTACKS",
+     {
+      "align": "r"
+     }
+    ]
+   ]
+  }
+ ],
+ "TITLE0.ACS": [
+  {
+   "pic": "title0.tex",
+   "erase": "none",
+   "color": [
+    160,
+    160,
+    162
+   ],
+   "edge": [
+    0,
+    0,
+    0,
+    160
+   ],
+   "size": 15,
+   "pad": 0,
+   "boxes": [
+    [
+     170,
+     348,
+     470,
+     368,
+     "Translation by shadwolf-labs"
+    ]
+   ],
+   "logo": [
+    142,
+    36
+   ]
+  }
+ ],
+ "TITLE1.ACS": [
+  {
+   "pic": "title1.tex",
+   "erase": "none",
+   "color": [
+    160,
+    160,
+    162
+   ],
+   "edge": [
+    0,
+    0,
+    0,
+    160
+   ],
+   "size": 15,
+   "pad": 0,
+   "boxes": [
+    [
+     170,
+     348,
+     470,
+     368,
+     "Translation by shadwolf-labs"
+    ]
+   ],
+   "logo": [
+    142,
+    36
+   ]
+  }
+ ],
+ "TITLE2.ACS": [
+  {
+   "pic": "title2.tex",
+   "erase": "none",
+   "color": [
+    160,
+    160,
+    162
+   ],
+   "edge": [
+    0,
+    0,
+    0,
+    160
+   ],
+   "size": 15,
+   "pad": 0,
+   "boxes": [
+    [
+     170,
+     348,
+     470,
+     368,
+     "Translation by shadwolf-labs"
+    ]
+   ],
+   "logo": [
+    142,
+    36
+   ]
+  }
+ ],
+ "LOGO.ACS": [
+  {
+   "pic": "logo.tex",
+   "logo": [
+    0,
+    0
+   ],
+   "boxes": []
+  }
+ ],
+ "STAFF00.TEX": [
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 60,
+   "tint": 30,
+   "halo": 5,
+   "grow": 2,
+   "border": 3,
+   "boxes": [
+    [
+     280,
+     214,
+     362,
+     236,
+     ""
+    ]
+   ]
+  },
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 110,
+   "tint": 20,
+   "shadow": 230,
+   "grow": 1,
+   "border": 2,
+   "boxes": []
+  },
+  {
+   "pic": "",
+   "erase": "none",
+   "font": "C:/Windows/Fonts/times.ttf",
+   "pad": 0,
+   "size": 17,
+   "boxes": [
+    [
+     70,
+     215,
+     570,
+     235,
+     "Cast",
+     {
+      "align": "c",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ]
+   ]
+  }
+ ],
+ "STAFF01.TEX": [
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 60,
+   "tint": 30,
+   "halo": 5,
+   "grow": 2,
+   "border": 3,
+   "boxes": [
+    [
+     238,
+     133,
+     316,
+     161,
+     ""
+    ],
+    [
+     325,
+     133,
+     439,
+     161,
+     ""
+    ],
+    [
+     118,
+     184,
+     315,
+     211,
+     ""
+    ],
+    [
+     325,
+     184,
+     418,
+     211,
+     ""
+    ],
+    [
+     237,
+     234,
+     316,
+     261,
+     ""
+    ],
+    [
+     325,
+     234,
+     418,
+     261,
+     ""
+    ]
+   ]
+  },
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 110,
+   "tint": 20,
+   "shadow": 230,
+   "grow": 1,
+   "border": 2,
+   "boxes": []
+  },
+  {
+   "pic": "",
+   "erase": "none",
+   "font": "C:/Windows/Fonts/times.ttf",
+   "pad": 0,
+   "size": 17,
+   "boxes": [
+    [
+     20,
+     136,
+     311,
+     158,
+     "Rei Ayanami",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     331,
+     136,
+     620,
+     158,
+     "Megumi Hayashibara",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     20,
+     187,
+     310,
+     208,
+     "Asuka Langley Soryu",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     331,
+     187,
+     620,
+     208,
+     "Yuko Miyamura",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     20,
+     237,
+     311,
+     258,
+     "Shinji Ikari",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     331,
+     237,
+     620,
+     258,
+     "Megumi Ogata",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ]
+   ]
+  }
+ ],
+ "STAFF02.TEX": [
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 60,
+   "tint": 30,
+   "halo": 5,
+   "grow": 2,
+   "border": 3,
+   "boxes": [
+    [
+     88,
+     110,
+     176,
+     137,
+     ""
+    ],
+    [
+     186,
+     110,
+     277,
+     137,
+     ""
+    ],
+    [
+     86,
+     135,
+     175,
+     162,
+     ""
+    ],
+    [
+     187,
+     135,
+     299,
+     162,
+     ""
+    ],
+    [
+     85,
+     160,
+     176,
+     187,
+     ""
+    ],
+    [
+     186,
+     160,
+     257,
+     187,
+     ""
+    ],
+    [
+     63,
+     185,
+     176,
+     212,
+     ""
+    ],
+    [
+     185,
+     185,
+     278,
+     212,
+     ""
+    ],
+    [
+     88,
+     210,
+     175,
+     237,
+     ""
+    ],
+    [
+     185,
+     210,
+     278,
+     237,
+     ""
+    ],
+    [
+     85,
+     235,
+     176,
+     262,
+     ""
+    ],
+    [
+     185,
+     235,
+     278,
+     262,
+     ""
+    ],
+    [
+     68,
+     260,
+     176,
+     287,
+     ""
+    ],
+    [
+     185,
+     260,
+     278,
+     287,
+     ""
+    ],
+    [
+     73,
+     285,
+     176,
+     312,
+     ""
+    ],
+    [
+     187,
+     285,
+     278,
+     312,
+     ""
+    ],
+    [
+     93,
+     310,
+     176,
+     337,
+     ""
+    ],
+    [
+     186,
+     310,
+     278,
+     337,
+     ""
+    ]
+   ]
+  },
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 110,
+   "tint": 20,
+   "shadow": 230,
+   "grow": 1,
+   "border": 2,
+   "boxes": []
+  },
+  {
+   "pic": "",
+   "erase": "none",
+   "font": "C:/Windows/Fonts/times.ttf",
+   "pad": 0,
+   "size": 17,
+   "boxes": [
+    [
+     20,
+     113,
+     171,
+     134,
+     "Misato Katsuragi",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     192,
+     113,
+     367,
+     134,
+     "Kotono Mitsuishi",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     20,
+     138,
+     170,
+     159,
+     "Ritsuko Akagi",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     193,
+     138,
+     367,
+     159,
+     "Yuriko Yamaguchi",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     20,
+     163,
+     171,
+     184,
+     "Toji Suzuhara",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     192,
+     163,
+     367,
+     184,
+     "Tomokazu Seki",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     20,
+     188,
+     171,
+     209,
+     "Kensuke Aida",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     191,
+     188,
+     367,
+     209,
+     "Tetsuya Iwanaga",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     20,
+     213,
+     170,
+     234,
+     "Hikari Horaki",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     191,
+     213,
+     367,
+     234,
+     "Junko Iwao",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     20,
+     238,
+     171,
+     259,
+     "Gendo Ikari",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     191,
+     238,
+     367,
+     259,
+     "Fumihiko Tachiki",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     20,
+     263,
+     171,
+     284,
+     "Kozo Fuyutsuki",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     191,
+     263,
+     367,
+     284,
+     "Motomu Kiyokawa",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     20,
+     288,
+     171,
+     309,
+     "Ryoji Kaji",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     193,
+     288,
+     367,
+     309,
+     "Koichi Yamadera",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     20,
+     313,
+     171,
+     334,
+     "Maya Ibuki",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     192,
+     313,
+     367,
+     334,
+     "Miki Nagasawa",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ]
+   ]
+  }
+ ],
+ "STAFF03.TEX": [
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 60,
+   "tint": 30,
+   "halo": 5,
+   "grow": 2,
+   "border": 3,
+   "boxes": [
+    [
+     220,
+     93,
+     320,
+     120,
+     ""
+    ],
+    [
+     329,
+     93,
+     421,
+     120,
+     ""
+    ],
+    [
+     233,
+     118,
+     320,
+     145,
+     ""
+    ],
+    [
+     329,
+     118,
+     421,
+     145,
+     ""
+    ],
+    [
+     242,
+     143,
+     320,
+     170,
+     ""
+    ],
+    [
+     329,
+     143,
+     401,
+     170,
+     ""
+    ],
+    [
+     330,
+     193,
+     422,
+     220,
+     ""
+    ],
+    [
+     330,
+     218,
+     422,
+     245,
+     ""
+    ],
+    [
+     331,
+     243,
+     422,
+     270,
+     ""
+    ],
+    [
+     329,
+     268,
+     443,
+     295,
+     ""
+    ],
+    [
+     185,
+     318,
+     320,
+     345,
+     ""
+    ],
+    [
+     329,
+     318,
+     439,
+     345,
+     ""
+    ]
+   ]
+  },
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 110,
+   "tint": 20,
+   "shadow": 230,
+   "grow": 1,
+   "border": 2,
+   "boxes": []
+  },
+  {
+   "pic": "",
+   "erase": "none",
+   "font": "C:/Windows/Fonts/times.ttf",
+   "pad": 0,
+   "size": 17,
+   "boxes": [
+    [
+     20,
+     96,
+     315,
+     117,
+     "Shigeru Aoba",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     335,
+     96,
+     620,
+     117,
+     "Takehito Koyasu",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     20,
+     121,
+     315,
+     142,
+     "Makoto Hyuga",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     335,
+     121,
+     620,
+     142,
+     "Hiro Yuki",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     20,
+     146,
+     315,
+     167,
+     "Kaworu Nagisa",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     335,
+     146,
+     620,
+     167,
+     "Akira Ishida",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     336,
+     196,
+     620,
+     217,
+     "Eiji Maruyama",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     336,
+     221,
+     620,
+     242,
+     "Tomomichi Nishimura",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     337,
+     246,
+     620,
+     267,
+     "Jin Yamanoi",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     335,
+     271,
+     620,
+     292,
+     "Kumi Sakuma",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     20,
+     321,
+     315,
+     342,
+     "Di Gi Charat",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     335,
+     321,
+     620,
+     342,
+     "Asami Sanada",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ]
+   ]
+  }
+ ],
+ "STAFF04.TEX": [
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 60,
+   "tint": 30,
+   "halo": 5,
+   "grow": 2,
+   "border": 3,
+   "boxes": [
+    [
+     252,
+     213,
+     396,
+     236,
+     ""
+    ]
+   ]
+  },
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 110,
+   "tint": 20,
+   "shadow": 230,
+   "grow": 1,
+   "border": 2,
+   "boxes": []
+  },
+  {
+   "pic": "",
+   "erase": "none",
+   "font": "C:/Windows/Fonts/times.ttf",
+   "pad": 0,
+   "size": 17,
+   "boxes": [
+    [
+     73,
+     214,
+     573,
+     235,
+     "PC Version Staff",
+     {
+      "align": "c",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ]
+   ]
+  }
+ ],
+ "STAFF05.TEX": [
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 60,
+   "tint": 30,
+   "halo": 5,
+   "grow": 2,
+   "border": 3,
+   "boxes": [
+    [
+     260,
+     67,
+     320,
+     94,
+     ""
+    ],
+    [
+     330,
+     67,
+     422,
+     94,
+     ""
+    ],
+    [
+     329,
+     92,
+     421,
+     119,
+     ""
+    ],
+    [
+     330,
+     117,
+     422,
+     144,
+     ""
+    ],
+    [
+     329,
+     142,
+     421,
+     169,
+     ""
+    ],
+    [
+     264,
+     192,
+     320,
+     219,
+     ""
+    ],
+    [
+     329,
+     192,
+     555,
+     219,
+     ""
+    ],
+    [
+     330,
+     217,
+     422,
+     244,
+     ""
+    ],
+    [
+     329,
+     242,
+     421,
+     269,
+     ""
+    ],
+    [
+     329,
+     267,
+     422,
+     294,
+     ""
+    ],
+    [
+     330,
+     292,
+     422,
+     319,
+     ""
+    ],
+    [
+     329,
+     317,
+     422,
+     344,
+     ""
+    ],
+    [
+     329,
+     342,
+     422,
+     369,
+     ""
+    ],
+    [
+     329,
+     367,
+     422,
+     394,
+     ""
+    ]
+   ]
+  },
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 110,
+   "tint": 20,
+   "shadow": 230,
+   "grow": 1,
+   "border": 2,
+   "boxes": []
+  },
+  {
+   "pic": "",
+   "erase": "none",
+   "font": "C:/Windows/Fonts/times.ttf",
+   "pad": 0,
+   "size": 17,
+   "boxes": [
+    [
+     335,
+     48,
+     620,
+     68,
+     "Key Animation",
+     {
+      "align": "l",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     336,
+     70,
+     620,
+     91,
+     "Shuji Ono",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     335,
+     95,
+     620,
+     116,
+     "Ikuo Kuwana",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     336,
+     120,
+     620,
+     141,
+     "Shinichi Nishimura",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     335,
+     145,
+     620,
+     166,
+     "Tatsuro Motoki",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     243,
+     195,
+     315,
+     216,
+     "CG",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     335,
+     195,
+     620,
+     216,
+     "Emiko Kubota (St/Revo)",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     336,
+     220,
+     620,
+     241,
+     "Shinichi Nishimura",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     335,
+     245,
+     620,
+     266,
+     "Tatsuro Motoki",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     335,
+     270,
+     620,
+     291,
+     "Kohei Eyama",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     336,
+     295,
+     620,
+     316,
+     "Masahiko Konishi",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     335,
+     320,
+     620,
+     341,
+     "Sesshu Kagawa",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     335,
+     345,
+     620,
+     366,
+     "Yoshimi Sato",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     335,
+     370,
+     620,
+     391,
+     "Shinichi Hamaya",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ]
+   ]
+  }
+ ],
+ "STAFF06.TEX": [
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 60,
+   "tint": 30,
+   "halo": 5,
+   "grow": 2,
+   "border": 3,
+   "boxes": [
+    [
+     93,
+     151,
+     140,
+     178,
+     ""
+    ],
+    [
+     149,
+     151,
+     242,
+     178,
+     ""
+    ],
+    [
+     150,
+     176,
+     242,
+     203,
+     ""
+    ],
+    [
+     60,
+     226,
+     140,
+     253,
+     ""
+    ],
+    [
+     150,
+     226,
+     242,
+     253,
+     ""
+    ],
+    [
+     149,
+     251,
+     242,
+     278,
+     ""
+    ],
+    [
+     149,
+     276,
+     241,
+     303,
+     ""
+    ]
+   ]
+  },
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 110,
+   "tint": 20,
+   "shadow": 230,
+   "grow": 1,
+   "border": 2,
+   "boxes": []
+  },
+  {
+   "pic": "",
+   "erase": "none",
+   "font": "C:/Windows/Fonts/times.ttf",
+   "pad": 0,
+   "size": 17,
+   "boxes": [
+    [
+     20,
+     154,
+     135,
+     175,
+     "Scenario",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     155,
+     154,
+     366,
+     175,
+     "Miho Sakai",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     156,
+     179,
+     366,
+     200,
+     "Jun Tamaya",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     20,
+     229,
+     135,
+     250,
+     "Script",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     156,
+     229,
+     366,
+     250,
+     "Nobuhiko Kobayashi",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     155,
+     254,
+     366,
+     275,
+     "Nobutaka Takeda",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     155,
+     279,
+     366,
+     300,
+     "Daisuke Hirose",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ]
+   ]
+  }
+ ],
+ "STAFF07.TEX": [
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 60,
+   "tint": 30,
+   "halo": 5,
+   "grow": 2,
+   "border": 3,
+   "boxes": [
+    [
+     125,
+     40,
+     206,
+     65,
+     ""
+    ],
+    [
+     215,
+     64,
+     465,
+     91,
+     ""
+    ],
+    [
+     125,
+     114,
+     206,
+     141,
+     ""
+    ],
+    [
+     217,
+     114,
+     475,
+     141,
+     ""
+    ],
+    [
+     215,
+     139,
+     444,
+     166,
+     ""
+    ],
+    [
+     49,
+     189,
+     205,
+     216,
+     ""
+    ],
+    [
+     215,
+     189,
+     451,
+     216,
+     ""
+    ],
+    [
+     93,
+     264,
+     206,
+     291,
+     ""
+    ],
+    [
+     216,
+     264,
+     305,
+     291,
+     ""
+    ],
+    [
+     215,
+     290,
+     420,
+     315,
+     ""
+    ],
+    [
+     96,
+     339,
+     206,
+     366,
+     ""
+    ],
+    [
+     217,
+     339,
+     308,
+     366,
+     ""
+    ],
+    [
+     215,
+     364,
+     307,
+     391,
+     ""
+    ],
+    [
+     215,
+     389,
+     308,
+     416,
+     ""
+    ]
+   ]
+  },
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 110,
+   "tint": 20,
+   "shadow": 230,
+   "grow": 1,
+   "border": 2,
+   "boxes": []
+  },
+  {
+   "pic": "",
+   "erase": "none",
+   "font": "C:/Windows/Fonts/times.ttf",
+   "pad": 0,
+   "size": 17,
+   "boxes": [
+    [
+     20,
+     43,
+     201,
+     62,
+     "Sound Production",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     221,
+     67,
+     620,
+     88,
+     "Hiroshi Horiguchi (TWOFIVE)",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     20,
+     117,
+     201,
+     138,
+     "Sound Director",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     223,
+     117,
+     620,
+     138,
+     "Hideyuki Tanaka (Audio Tanaka)",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     221,
+     142,
+     620,
+     163,
+     "Hitomi Matsumoto (TWOFIVE)",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     20,
+     192,
+     200,
+     213,
+     "Casting",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     221,
+     192,
+     620,
+     213,
+     "Nobue Yoshinaga (Arts Vision)",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     20,
+     267,
+     201,
+     288,
+     "Recording Studio",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     222,
+     267,
+     620,
+     288,
+     "Tavac",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     221,
+     293,
+     620,
+     312,
+     "TWOFIVE Studio",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     20,
+     342,
+     201,
+     363,
+     "Voice & Sound Effects",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     223,
+     342,
+     620,
+     363,
+     "Masayuki Naohara",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     221,
+     367,
+     620,
+     388,
+     "Jun Tsukahara",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     221,
+     392,
+     620,
+     413,
+     "Ryoichi Sato",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ]
+   ]
+  }
+ ],
+ "STAFF08.TEX": [
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 60,
+   "tint": 30,
+   "halo": 5,
+   "grow": 2,
+   "border": 3,
+   "boxes": [
+    [
+     125,
+     64,
+     312,
+     91,
+     ""
+    ],
+    [
+     324,
+     64,
+     417,
+     91,
+     ""
+    ],
+    [
+     182,
+     139,
+     315,
+     166,
+     ""
+    ],
+    [
+     326,
+     139,
+     585,
+     166,
+     ""
+    ],
+    [
+     153,
+     189,
+     315,
+     216,
+     ""
+    ],
+    [
+     324,
+     189,
+     438,
+     216,
+     ""
+    ],
+    [
+     324,
+     214,
+     417,
+     241,
+     ""
+    ],
+    [
+     198,
+     264,
+     315,
+     291,
+     ""
+    ],
+    [
+     324,
+     264,
+     417,
+     291,
+     ""
+    ],
+    [
+     324,
+     289,
+     416,
+     316,
+     ""
+    ],
+    [
+     325,
+     314,
+     417,
+     341,
+     ""
+    ],
+    [
+     325,
+     339,
+     417,
+     366,
+     ""
+    ]
+   ]
+  },
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 110,
+   "tint": 20,
+   "shadow": 230,
+   "grow": 1,
+   "border": 2,
+   "boxes": []
+  },
+  {
+   "pic": "",
+   "erase": "none",
+   "font": "C:/Windows/Fonts/times.ttf",
+   "pad": 0,
+   "size": 17,
+   "boxes": [
+    [
+     20,
+     67,
+     307,
+     88,
+     "Publishing Design",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     330,
+     67,
+     620,
+     88,
+     "Neiji Sugimoto",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     20,
+     142,
+     310,
+     163,
+     "Package Art",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     332,
+     142,
+     620,
+     163,
+     "Light Artist Kira",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     20,
+     192,
+     310,
+     213,
+     "Promotional Art",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     330,
+     192,
+     620,
+     213,
+     "Masayuki",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     330,
+     217,
+     620,
+     238,
+     "Shunji Suzuki",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     20,
+     267,
+     310,
+     288,
+     "Internet",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     330,
+     267,
+     620,
+     288,
+     "Noriko Kamimura",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     330,
+     292,
+     620,
+     313,
+     "Yoshiro Manabe",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     331,
+     317,
+     620,
+     338,
+     "Hideo Seki",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     331,
+     342,
+     620,
+     363,
+     "Toru Tamagawa",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ]
+   ]
+  }
+ ],
+ "STAFF09.TEX": [
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 60,
+   "tint": 30,
+   "halo": 5,
+   "grow": 2,
+   "border": 3,
+   "boxes": [
+    [
+     109,
+     69,
+     155,
+     99,
+     ""
+    ],
+    [
+     108,
+     122,
+     155,
+     149,
+     ""
+    ],
+    [
+     166,
+     122,
+     257,
+     149,
+     ""
+    ],
+    [
+     70,
+     172,
+     155,
+     199,
+     ""
+    ],
+    [
+     165,
+     172,
+     257,
+     199,
+     ""
+    ],
+    [
+     164,
+     197,
+     257,
+     224,
+     ""
+    ],
+    [
+     81,
+     247,
+     155,
+     274,
+     ""
+    ],
+    [
+     164,
+     247,
+     436,
+     274,
+     ""
+    ],
+    [
+     164,
+     271,
+     397,
+     299,
+     ""
+    ],
+    [
+     65,
+     322,
+     155,
+     349,
+     ""
+    ],
+    [
+     164,
+     322,
+     256,
+     349,
+     ""
+    ]
+   ]
+  },
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 110,
+   "tint": 20,
+   "shadow": 230,
+   "grow": 1,
+   "border": 2,
+   "boxes": [
+    [
+     426,
+     248,
+     515,
+     272,
+     ""
+    ]
+   ]
+  },
+  {
+   "pic": "",
+   "erase": "none",
+   "font": "C:/Windows/Fonts/times.ttf",
+   "pad": 0,
+   "size": 17,
+   "boxes": [
+    [
+     20,
+     72,
+     150,
+     96,
+     "Publicity",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     20,
+     125,
+     150,
+     146,
+     "Production",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     172,
+     125,
+     428,
+     146,
+     "Tomomi Nakamaru",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     20,
+     175,
+     150,
+     196,
+     "Production Assistants",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     171,
+     175,
+     428,
+     196,
+     "Masakatsu Ono",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     170,
+     200,
+     428,
+     221,
+     "Kazutaka Soekawa",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     20,
+     250,
+     150,
+     271,
+     "Debugging",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     170,
+     250,
+     428,
+     271,
+     "Koichi Iwase (Prova Works)",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     170,
+     274,
+     428,
+     296,
+     "GAINAX Debug Team",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     20,
+     325,
+     150,
+     346,
+     "Program",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     170,
+     325,
+     428,
+     346,
+     "Tatsuro Hashimoto",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ]
+   ]
+  }
+ ],
+ "STAFF10.TEX": [
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 60,
+   "tint": 30,
+   "halo": 5,
+   "grow": 2,
+   "border": 3,
+   "boxes": [
+    [
+     159,
+     66,
+     203,
+     93,
+     ""
+    ],
+    [
+     213,
+     66,
+     408,
+     93,
+     ""
+    ],
+    [
+     213,
+     91,
+     591,
+     118,
+     ""
+    ],
+    [
+     213,
+     116,
+     408,
+     143,
+     ""
+    ],
+    [
+     232,
+     143,
+     581,
+     168,
+     ""
+    ],
+    [
+     232,
+     168,
+     402,
+     193,
+     ""
+    ],
+    [
+     213,
+     191,
+     411,
+     218,
+     ""
+    ],
+    [
+     216,
+     215,
+     473,
+     243,
+     ""
+    ],
+    [
+     213,
+     241,
+     453,
+     268,
+     ""
+    ],
+    [
+     423,
+     268,
+     500,
+     293,
+     ""
+    ],
+    [
+     212,
+     293,
+     546,
+     318,
+     ""
+    ],
+    [
+     213,
+     318,
+     391,
+     343,
+     ""
+    ]
+   ]
+  },
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 110,
+   "tint": 20,
+   "shadow": 230,
+   "grow": 1,
+   "border": 2,
+   "boxes": [
+    [
+     150,
+     66,
+     200,
+     92,
+     ""
+    ]
+   ]
+  },
+  {
+   "pic": "",
+   "erase": "none",
+   "font": "C:/Windows/Fonts/times.ttf",
+   "pad": 0,
+   "size": 17,
+   "boxes": [
+    [
+     219,
+     44,
+     480,
+     64,
+     "Cooperation",
+     {
+      "align": "l",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     219,
+     69,
+     620,
+     90,
+     "Animate Ltd.",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     219,
+     94,
+     620,
+     115,
+     "Culture Convenience Club Co., Ltd.",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     219,
+     119,
+     620,
+     140,
+     "Comiket Inc.",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     238,
+     146,
+     620,
+     165,
+     "Comic Market is a trademark or",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     238,
+     171,
+     620,
+     190,
+     "registered trademark of Comiket Inc.",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     219,
+     194,
+     620,
+     215,
+     "Tokyu Hands Inc.",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     222,
+     218,
+     620,
+     240,
+     "Big Apple Diner",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     219,
+     244,
+     620,
+     265,
+     "Matsumotokiyoshi Co., Ltd.",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     429,
+     271,
+     620,
+     290,
+     "(in Japanese syllabary order)",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     218,
+     296,
+     620,
+     315,
+     "Products shown may differ from",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     219,
+     321,
+     620,
+     340,
+     "those actually sold.",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ]
+   ]
+  }
+ ],
+ "STAFF11.TEX": [
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 60,
+   "tint": 30,
+   "halo": 5,
+   "grow": 2,
+   "border": 3,
+   "boxes": [
+    [
+     233,
+     115,
+     292,
+     142,
+     ""
+    ],
+    [
+     301,
+     115,
+     394,
+     142,
+     ""
+    ],
+    [
+     301,
+     140,
+     534,
+     167,
+     ""
+    ],
+    [
+     173,
+     215,
+     292,
+     242,
+     ""
+    ],
+    [
+     301,
+     215,
+     394,
+     242,
+     ""
+    ],
+    [
+     246,
+     290,
+     292,
+     317,
+     ""
+    ],
+    [
+     302,
+     290,
+     394,
+     317,
+     ""
+    ]
+   ]
+  },
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 110,
+   "tint": 20,
+   "shadow": 230,
+   "grow": 1,
+   "border": 2,
+   "boxes": []
+  },
+  {
+   "pic": "",
+   "erase": "none",
+   "font": "C:/Windows/Fonts/times.ttf",
+   "pad": 0,
+   "size": 17,
+   "boxes": [
+    [
+     20,
+     118,
+     287,
+     139,
+     "Supervisors",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     307,
+     118,
+     620,
+     139,
+     "Hiroki Sato",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     307,
+     143,
+     620,
+     164,
+     "Takami Akai (Nine Lives)",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     20,
+     218,
+     287,
+     239,
+     "Assistant Game Director",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     307,
+     218,
+     620,
+     239,
+     "Miyuki Ito",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     20,
+     293,
+     287,
+     314,
+     "Director",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     308,
+     293,
+     620,
+     314,
+     "Jun Tamaya",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ]
+   ]
+  }
+ ],
+ "STAFF12.TEX": [
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 60,
+   "tint": 30,
+   "halo": 5,
+   "grow": 2,
+   "border": 3,
+   "boxes": [
+    [
+     193,
+     213,
+     460,
+     236,
+     ""
+    ]
+   ]
+  },
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 110,
+   "tint": 20,
+   "shadow": 230,
+   "grow": 1,
+   "border": 2,
+   "boxes": []
+  },
+  {
+   "pic": "",
+   "erase": "none",
+   "font": "C:/Windows/Fonts/times.ttf",
+   "pad": 0,
+   "size": 17,
+   "boxes": [
+    [
+     76,
+     214,
+     576,
+     235,
+     "\"PlayStation 2\" Version Staff",
+     {
+      "align": "c",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ]
+   ]
+  }
+ ],
+ "STAFF13.TEX": [
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 60,
+   "tint": 30,
+   "halo": 5,
+   "grow": 2,
+   "border": 3,
+   "boxes": [
+    [
+     127,
+     86,
+     316,
+     113,
+     ""
+    ],
+    [
+     327,
+     86,
+     419,
+     113,
+     ""
+    ],
+    [
+     213,
+     161,
+     316,
+     188,
+     ""
+    ],
+    [
+     326,
+     161,
+     419,
+     188,
+     ""
+    ],
+    [
+     270,
+     236,
+     317,
+     263,
+     ""
+    ],
+    [
+     328,
+     236,
+     429,
+     263,
+     ""
+    ],
+    [
+     326,
+     261,
+     419,
+     288,
+     ""
+    ],
+    [
+     237,
+     311,
+     317,
+     338,
+     ""
+    ],
+    [
+     326,
+     311,
+     419,
+     338,
+     ""
+    ],
+    [
+     327,
+     336,
+     419,
+     363,
+     ""
+    ]
+   ]
+  },
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 110,
+   "tint": 20,
+   "shadow": 230,
+   "grow": 1,
+   "border": 2,
+   "boxes": []
+  },
+  {
+   "pic": "",
+   "erase": "none",
+   "font": "C:/Windows/Fonts/times.ttf",
+   "pad": 0,
+   "size": 17,
+   "boxes": [
+    [
+     20,
+     89,
+     311,
+     110,
+     "Product Manager",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     333,
+     89,
+     620,
+     110,
+     "Ryuichi Nishizawa",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     20,
+     164,
+     311,
+     185,
+     "Director",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     332,
+     164,
+     620,
+     185,
+     "Shinichi Sakamoto",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     20,
+     239,
+     312,
+     260,
+     "Scenario",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     334,
+     239,
+     620,
+     260,
+     "Eitei Yamauchi",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     332,
+     264,
+     620,
+     285,
+     "Shigehisa Hayashi",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     20,
+     314,
+     312,
+     335,
+     "Script",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     332,
+     314,
+     620,
+     335,
+     "Hiromitsu Fukushima",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     333,
+     339,
+     620,
+     360,
+     "Tsutomu Uchiyama",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ]
+   ]
+  }
+ ],
+ "STAFF14.TEX": [
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 60,
+   "tint": 30,
+   "halo": 5,
+   "grow": 2,
+   "border": 3,
+   "boxes": [
+    [
+     61,
+     214,
+     151,
+     241,
+     ""
+    ],
+    [
+     160,
+     214,
+     252,
+     241,
+     ""
+    ],
+    [
+     161,
+     239,
+     253,
+     266,
+     ""
+    ],
+    [
+     160,
+     264,
+     253,
+     291,
+     ""
+    ],
+    [
+     54,
+     314,
+     151,
+     341,
+     ""
+    ],
+    [
+     160,
+     314,
+     253,
+     341,
+     ""
+    ],
+    [
+     160,
+     339,
+     253,
+     366,
+     ""
+    ],
+    [
+     160,
+     364,
+     253,
+     391,
+     ""
+    ]
+   ]
+  },
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 110,
+   "tint": 20,
+   "shadow": 230,
+   "grow": 1,
+   "border": 2,
+   "boxes": []
+  },
+  {
+   "pic": "",
+   "erase": "none",
+   "font": "C:/Windows/Fonts/times.ttf",
+   "pad": 0,
+   "size": 17,
+   "boxes": [
+    [
+     20,
+     217,
+     146,
+     238,
+     "Program",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     166,
+     217,
+     318,
+     238,
+     "Tsukasa Namba",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     167,
+     242,
+     318,
+     263,
+     "Takeyuki Koso",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     166,
+     267,
+     318,
+     288,
+     "Takanori Kurihara",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     20,
+     317,
+     146,
+     338,
+     "Graphics",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     166,
+     317,
+     318,
+     338,
+     "Maki Ozora",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     166,
+     342,
+     318,
+     363,
+     "Kensaku Ozawa",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     166,
+     367,
+     318,
+     388,
+     "Mina Morioka",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ]
+   ]
+  }
+ ],
+ "STAFF15.TEX": [
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 60,
+   "tint": 30,
+   "halo": 5,
+   "grow": 2,
+   "border": 3,
+   "boxes": [
+    [
+     334,
+     85,
+     374,
+     107,
+     ""
+    ],
+    [
+     392,
+     85,
+     475,
+     107,
+     ""
+    ],
+    [
+     342,
+     135,
+     374,
+     157,
+     ""
+    ],
+    [
+     392,
+     135,
+     475,
+     157,
+     ""
+    ],
+    [
+     390,
+     160,
+     475,
+     182,
+     ""
+    ],
+    [
+     391,
+     235,
+     496,
+     257,
+     ""
+    ],
+    [
+     390,
+     260,
+     433,
+     282,
+     ""
+    ],
+    [
+     391,
+     285,
+     475,
+     307,
+     ""
+    ],
+    [
+     390,
+     310,
+     538,
+     335,
+     ""
+    ],
+    [
+     390,
+     360,
+     599,
+     385,
+     ""
+    ],
+    [
+     38,
+     310,
+     288,
+     335,
+     ""
+    ],
+    [
+     140,
+     360,
+     306,
+     385,
+     ""
+    ]
+   ]
+  },
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 110,
+   "tint": 20,
+   "shadow": 230,
+   "grow": 1,
+   "border": 2,
+   "boxes": []
+  },
+  {
+   "pic": "",
+   "erase": "none",
+   "font": "C:/Windows/Fonts/times.ttf",
+   "pad": 0,
+   "size": 17,
+   "boxes": [
+    [
+     268,
+     86,
+     372,
+     107,
+     "Key Animation",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     392,
+     86,
+     620,
+     107,
+     "Yasushi Yamaguchi",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     268,
+     136,
+     372,
+     157,
+     "CG",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     392,
+     136,
+     620,
+     157,
+     "Yasushi Yamaguchi",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     390,
+     161,
+     620,
+     182,
+     "Yutaka Arima",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     390,
+     236,
+     620,
+     257,
+     "Hikaru Yagami",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     390,
+     261,
+     620,
+     282,
+     "Shinmi",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     390,
+     286,
+     620,
+     307,
+     "Eri Nishimura",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     390,
+     313,
+     620,
+     334,
+     "Tsukiboshigumi Inc.",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     390,
+     363,
+     620,
+     384,
+     "Matrix Inc.",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     10,
+     313,
+     190,
+     334,
+     "Package Illustration",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     196,
+     313,
+     330,
+     334,
+     "Yasushi Yamaguchi",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     60,
+     363,
+     190,
+     384,
+     "Backgrounds",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     196,
+     363,
+     330,
+     384,
+     "Taizaburo Abe",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ]
+   ]
+  }
+ ],
+ "STAFF16.TEX": [
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 60,
+   "tint": 30,
+   "halo": 5,
+   "grow": 2,
+   "border": 3,
+   "boxes": [
+    [
+     113,
+     257,
+     519,
+     279,
+     ""
+    ],
+    [
+     255,
+     284,
+     380,
+     304,
+     ""
+    ],
+    [
+     255,
+     309,
+     380,
+     329,
+     ""
+    ],
+    [
+     255,
+     333,
+     380,
+     354,
+     ""
+    ],
+    [
+     255,
+     358,
+     380,
+     379,
+     ""
+    ]
+   ]
+  },
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 110,
+   "tint": 20,
+   "shadow": 230,
+   "grow": 1,
+   "border": 2,
+   "boxes": []
+  },
+  {
+   "pic": "",
+   "erase": "none",
+   "font": "C:/Windows/Fonts/times.ttf",
+   "pad": 0,
+   "size": 17,
+   "boxes": [
+    [
+     60,
+     257,
+     600,
+     279,
+     "Opening Theme \"A Cruel Angel's Thesis\"",
+     {
+      "align": "c",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     150,
+     284,
+     315,
+     304,
+     "Vocals",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     324,
+     284,
+     560,
+     304,
+     "Yoko Takahashi",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     150,
+     309,
+     315,
+     329,
+     "Lyrics",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     324,
+     309,
+     560,
+     329,
+     "Neko Oikawa",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     150,
+     333,
+     315,
+     354,
+     "Music",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     324,
+     333,
+     560,
+     354,
+     "Hidetoshi Sato",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     150,
+     358,
+     315,
+     379,
+     "Arrangement",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     324,
+     358,
+     560,
+     379,
+     "Toshiyuki Omori",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ]
+   ]
+  }
+ ],
+ "STAFF17.TEX": [
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 60,
+   "tint": 30,
+   "halo": 5,
+   "grow": 2,
+   "border": 3,
+   "boxes": [
+    [
+     70,
+     90,
+     180,
+     117,
+     ""
+    ],
+    [
+     189,
+     90,
+     463,
+     117,
+     ""
+    ],
+    [
+     189,
+     115,
+     282,
+     142,
+     ""
+    ],
+    [
+     33,
+     165,
+     180,
+     192,
+     ""
+    ],
+    [
+     190,
+     165,
+     464,
+     192,
+     ""
+    ],
+    [
+     189,
+     190,
+     282,
+     217,
+     ""
+    ],
+    [
+     99,
+     240,
+     180,
+     267,
+     ""
+    ],
+    [
+     191,
+     240,
+     384,
+     267,
+     ""
+    ],
+    [
+     99,
+     290,
+     180,
+     317,
+     ""
+    ],
+    [
+     189,
+     290,
+     384,
+     317,
+     ""
+    ],
+    [
+     67,
+     340,
+     180,
+     366,
+     ""
+    ],
+    [
+     190,
+     340,
+     345,
+     366,
+     ""
+    ]
+   ]
+  },
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 110,
+   "tint": 20,
+   "shadow": 230,
+   "grow": 1,
+   "border": 2,
+   "boxes": [
+    [
+     370,
+     92,
+     485,
+     114,
+     ""
+    ],
+    [
+     370,
+     167,
+     465,
+     189,
+     ""
+    ],
+    [
+     370,
+     242,
+     435,
+     264,
+     ""
+    ],
+    [
+     370,
+     292,
+     435,
+     314,
+     ""
+    ]
+   ]
+  },
+  {
+   "pic": "",
+   "erase": "none",
+   "font": "C:/Windows/Fonts/times.ttf",
+   "pad": 0,
+   "size": 17,
+   "boxes": [
+    [
+     20,
+     93,
+     175,
+     114,
+     "BGM Data",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     195,
+     93,
+     620,
+     114,
+     "Shinichiro Sato (T's Music)",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     195,
+     118,
+     376,
+     139,
+     "Shinichi Sakamoto",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     20,
+     168,
+     175,
+     189,
+     "Sound Effects",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     196,
+     168,
+     620,
+     189,
+     "Yoshiyuki Kadooka (T's Music)",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     195,
+     193,
+     376,
+     214,
+     "Shinichi Sakamoto",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     20,
+     243,
+     175,
+     264,
+     "Sound Director",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     197,
+     243,
+     620,
+     264,
+     "Hideyuki Tanaka (Audio Tanaka)",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     20,
+     293,
+     175,
+     314,
+     "Sound Production",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     195,
+     293,
+     620,
+     314,
+     "Naofumi Jimbo (Audio Tanaka)",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     20,
+     343,
+     175,
+     363,
+     "Recording Studio",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     196,
+     343,
+     376,
+     363,
+     "DOA Studio",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ]
+   ]
+  }
+ ],
+ "STAFF18.TEX": [
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 60,
+   "tint": 30,
+   "halo": 5,
+   "grow": 2,
+   "border": 3,
+   "boxes": [
+    [
+     187,
+     68,
+     264,
+     95,
+     ""
+    ],
+    [
+     273,
+     68,
+     365,
+     95,
+     ""
+    ],
+    [
+     275,
+     93,
+     345,
+     120,
+     ""
+    ],
+    [
+     273,
+     118,
+     469,
+     145,
+     ""
+    ],
+    [
+     170,
+     193,
+     264,
+     220,
+     ""
+    ],
+    [
+     275,
+     193,
+     365,
+     220,
+     ""
+    ],
+    [
+     108,
+     293,
+     264,
+     320,
+     ""
+    ],
+    [
+     273,
+     293,
+     480,
+     320,
+     ""
+    ],
+    [
+     273,
+     318,
+     583,
+     345,
+     ""
+    ],
+    [
+     273,
+     343,
+     449,
+     370,
+     ""
+    ]
+   ]
+  },
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 110,
+   "tint": 20,
+   "shadow": 230,
+   "grow": 1,
+   "border": 2,
+   "boxes": []
+  },
+  {
+   "pic": "",
+   "erase": "none",
+   "font": "C:/Windows/Fonts/times.ttf",
+   "pad": 0,
+   "size": 17,
+   "boxes": [
+    [
+     20,
+     71,
+     259,
+     92,
+     "Debugging",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     279,
+     71,
+     620,
+     92,
+     "Takuro Matsuda",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     281,
+     96,
+     620,
+     117,
+     "Tsukasa Tadokoro",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     279,
+     121,
+     620,
+     142,
+     "Dreams Inc.",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     20,
+     196,
+     259,
+     217,
+     "Publicity",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     281,
+     196,
+     620,
+     217,
+     "Tomohiro Nakata",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     20,
+     296,
+     259,
+     317,
+     "Special Thanks",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     279,
+     296,
+     620,
+     317,
+     "Yasuhiro Kamimura (GAINAX)",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     279,
+     321,
+     620,
+     342,
+     "Atsushi Moriyama (King Records)",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     279,
+     346,
+     620,
+     367,
+     "M2 Co., Ltd.",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ]
+   ]
+  }
+ ],
+ "STAFF19.TEX": [
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 60,
+   "tint": 30,
+   "halo": 5,
+   "grow": 2,
+   "border": 3,
+   "boxes": [
+    [
+     272,
+     215,
+     476,
+     242,
+     ""
+    ],
+    [
+     487,
+     215,
+     599,
+     242,
+     ""
+    ]
+   ]
+  },
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 110,
+   "tint": 20,
+   "shadow": 230,
+   "grow": 1,
+   "border": 2,
+   "boxes": []
+  },
+  {
+   "pic": "",
+   "erase": "none",
+   "font": "C:/Windows/Fonts/times.ttf",
+   "pad": 0,
+   "size": 17,
+   "boxes": [
+    [
+     266,
+     218,
+     471,
+     239,
+     "Di Gi Charat Design",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     493,
+     218,
+     620,
+     239,
+     "Koge-Donbo",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ]
+   ]
+  }
+ ],
+ "STAFF20.TEX": [
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 60,
+   "tint": 30,
+   "halo": 5,
+   "grow": 2,
+   "border": 3,
+   "boxes": [
+    [
+     338,
+     168,
+     469,
+     195,
+     ""
+    ],
+    [
+     479,
+     168,
+     572,
+     195,
+     ""
+    ],
+    [
+     223,
+     268,
+     469,
+     295,
+     ""
+    ],
+    [
+     479,
+     268,
+     571,
+     295,
+     ""
+    ]
+   ]
+  },
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 110,
+   "tint": 20,
+   "shadow": 230,
+   "grow": 1,
+   "border": 2,
+   "boxes": []
+  },
+  {
+   "pic": "",
+   "erase": "none",
+   "font": "C:/Windows/Fonts/times.ttf",
+   "pad": 0,
+   "size": 17,
+   "boxes": [
+    [
+     20,
+     171,
+     464,
+     192,
+     "Producer",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     485,
+     171,
+     620,
+     192,
+     "Hiroyuki Otaka",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ],
+    [
+     20,
+     271,
+     464,
+     292,
+     "Executive Producer",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     485,
+     271,
+     620,
+     292,
+     "Takaaki Kidani",
+     {
+      "align": "l",
+      "color": [
+       188,
+       188,
+       190
+      ]
+     }
+    ]
+   ]
+  }
+ ],
+ "STAFF21.TEX": [
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 60,
+   "tint": 30,
+   "halo": 5,
+   "grow": 2,
+   "border": 3,
+   "boxes": [
+    [
+     200,
+     186,
+     289,
+     208,
+     ""
+    ],
+    [
+     200,
+     236,
+     289,
+     258,
+     ""
+    ]
+   ]
+  },
+  {
+   "pic": "",
+   "erase": "inpaint",
+   "neutral": 110,
+   "tint": 20,
+   "shadow": 230,
+   "grow": 1,
+   "border": 2,
+   "boxes": []
+  },
+  {
+   "pic": "",
+   "erase": "none",
+   "font": "C:/Windows/Fonts/times.ttf",
+   "pad": 0,
+   "size": 17,
+   "boxes": [
+    [
+     20,
+     186,
+     288,
+     208,
+     "Planning & Production",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ],
+    [
+     20,
+     236,
+     288,
+     258,
+     "Production & Sales",
+     {
+      "align": "r",
+      "color": [
+       176,
+       170,
+       170
+      ]
+     }
+    ]
+   ]
+  }
+ ]
+}

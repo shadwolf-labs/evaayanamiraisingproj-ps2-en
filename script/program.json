@@ -1,0 +1,9770 @@
+{
+"P0001": {
+"addr": "24cb68",
+"room": 7,
+"jp": "知識",
+"group": "words-stats",
+"refs": [
+"216980"
+]
+},
+"P0002": {
+"addr": "24cb70",
+"room": 7,
+"jp": "知能",
+"group": "words-stats",
+"refs": [
+"216984"
+]
+},
+"P0003": {
+"addr": "24cb78",
+"room": 15,
+"jp": "身体能力",
+"group": "words-stats",
+"refs": [
+"216988"
+]
+},
+"P0004": {
+"addr": "24cb88",
+"room": 15,
+"jp": "反射能力",
+"group": "words-stats",
+"refs": [
+"21698c"
+]
+},
+"P0005": {
+"addr": "24cb98",
+"room": 15,
+"jp": "精神防壁",
+"group": "words-stats",
+"refs": [
+"216990"
+]
+},
+"P0006": {
+"addr": "24cba8",
+"room": 15,
+"jp": "感受能力",
+"group": "words-stats",
+"refs": [
+"216994"
+]
+},
+"P0007": {
+"addr": "24cbb8",
+"room": 7,
+"jp": "好奇心",
+"group": "words-stats",
+"refs": [
+"216998"
+]
+},
+"P0008": {
+"addr": "24cbc0",
+"room": 7,
+"jp": "責任感",
+"group": "words-stats",
+"refs": [
+"21699c"
+]
+},
+"P0009": {
+"addr": "24cbc8",
+"room": 7,
+"jp": "協調性",
+"group": "words-stats",
+"refs": [
+"2169a0"
+]
+},
+"P0010": {
+"addr": "24cbd0",
+"room": 7,
+"jp": "自意識",
+"group": "words-stats",
+"refs": [
+"2169a4"
+]
+},
+"P0011": {
+"addr": "24cbd8",
+"room": 7,
+"jp": "モラル",
+"group": "words-stats",
+"refs": [
+"2169a8"
+]
+},
+"P0012": {
+"addr": "24cbe0",
+"room": 15,
+"jp": "フェロモン",
+"group": "words-stats",
+"refs": [
+"2169ac"
+]
+},
+"P0013": {
+"addr": "24cbf0",
+"room": 7,
+"jp": "疲労",
+"group": "words-stats",
+"refs": [
+"2169b0"
+]
+},
+"P0014": {
+"addr": "24cbf8",
+"room": 15,
+"jp": "綾波　レイ",
+"group": "table3",
+"refs": [
+"217b04"
+]
+},
+"P0015": {
+"addr": "24cc08",
+"room": 15,
+"jp": "綾波レイ",
+"group": "table3",
+"refs": [
+"217b0c"
+]
+},
+"P0016": {
+"addr": "24cc18",
+"room": 7,
+"jp": "綾波",
+"group": "table3",
+"refs": [
+"217b14"
+]
+},
+"P0017": {
+"addr": "24cc20",
+"room": 7,
+"jp": "レイ",
+"group": "table3",
+"refs": [
+"217b1c"
+]
+},
+"P0018": {
+"addr": "24cc28",
+"room": 15,
+"jp": "碇　シンジ",
+"group": "table3",
+"refs": [
+"217b24"
+]
+},
+"P0019": {
+"addr": "24cc38",
+"room": 15,
+"jp": "碇シンジ",
+"group": "table3",
+"refs": [
+"217b2c"
+]
+},
+"P0020": {
+"addr": "24cc48",
+"room": 7,
+"jp": "シンジ",
+"group": "table3",
+"refs": [
+"217b34"
+]
+},
+"P0021": {
+"addr": "24cc50",
+"room": 7,
+"jp": "惣流",
+"group": "table3",
+"refs": [
+"217b3c"
+]
+},
+"P0022": {
+"addr": "24cc58",
+"room": 7,
+"jp": "アスカ",
+"group": "table3",
+"refs": [
+"217b44"
+]
+},
+"P0023": {
+"addr": "24cc60",
+"room": 15,
+"jp": "葛城　ミサト",
+"group": "table3",
+"refs": [
+"217b4c"
+]
+},
+"P0024": {
+"addr": "24cc70",
+"room": 15,
+"jp": "葛城ミサト",
+"group": "table3",
+"refs": [
+"217b54"
+]
+},
+"P0025": {
+"addr": "24cc80",
+"room": 7,
+"jp": "葛城",
+"group": "table3",
+"refs": [
+"217b5c"
+]
+},
+"P0026": {
+"addr": "24cc88",
+"room": 7,
+"jp": "ミサト",
+"group": "table3",
+"refs": [
+"217b64"
+]
+},
+"P0027": {
+"addr": "24cc90",
+"room": 15,
+"jp": "赤木　リツコ",
+"group": "table3",
+"refs": [
+"217b6c"
+]
+},
+"P0028": {
+"addr": "24cca0",
+"room": 15,
+"jp": "赤木リツコ",
+"group": "table3",
+"refs": [
+"217b74"
+]
+},
+"P0029": {
+"addr": "24ccb0",
+"room": 7,
+"jp": "赤木",
+"group": "table3",
+"refs": [
+"217b7c"
+]
+},
+"P0030": {
+"addr": "24ccb8",
+"room": 7,
+"jp": "リツコ",
+"group": "table3",
+"refs": [
+"217b84"
+]
+},
+"P0031": {
+"addr": "24ccc0",
+"room": 15,
+"jp": "碇　ゲンドウ",
+"group": "table3",
+"refs": [
+"217b8c"
+]
+},
+"P0032": {
+"addr": "24ccd0",
+"room": 15,
+"jp": "碇ゲンドウ",
+"group": "table3",
+"refs": [
+"217b94"
+]
+},
+"P0033": {
+"addr": "24cce0",
+"room": 15,
+"jp": "ゲンドウ",
+"group": "table3",
+"refs": [
+"217b9c"
+]
+},
+"P0034": {
+"addr": "24ccf0",
+"room": 15,
+"jp": "冬月　コウゾウ",
+"group": "table3",
+"refs": [
+"217ba4"
+]
+},
+"P0035": {
+"addr": "24cd00",
+"room": 15,
+"jp": "冬月コウゾウ",
+"group": "table3",
+"refs": [
+"217bac"
+]
+},
+"P0036": {
+"addr": "24cd10",
+"room": 7,
+"jp": "冬月",
+"group": "table3",
+"refs": [
+"217bb4"
+]
+},
+"P0037": {
+"addr": "24cd18",
+"room": 15,
+"jp": "日向　マコト",
+"group": "table3",
+"refs": [
+"217bbc"
+]
+},
+"P0038": {
+"addr": "24cd28",
+"room": 15,
+"jp": "日向マコト",
+"group": "table3",
+"refs": [
+"217bc4"
+]
+},
+"P0039": {
+"addr": "24cd38",
+"room": 7,
+"jp": "日向",
+"group": "table3",
+"refs": [
+"217bcc"
+]
+},
+"P0040": {
+"addr": "24cd40",
+"room": 15,
+"jp": "青葉　シゲル",
+"group": "table3",
+"refs": [
+"217bd4"
+]
+},
+"P0041": {
+"addr": "24cd50",
+"room": 15,
+"jp": "青葉シゲル",
+"group": "table3",
+"refs": [
+"217bdc"
+]
+},
+"P0042": {
+"addr": "24cd60",
+"room": 7,
+"jp": "青葉",
+"group": "table3",
+"refs": [
+"217be4"
+]
+},
+"P0043": {
+"addr": "24cd68",
+"room": 15,
+"jp": "伊吹　マヤ",
+"group": "table3",
+"refs": [
+"217bec"
+]
+},
+"P0044": {
+"addr": "24cd78",
+"room": 15,
+"jp": "伊吹マヤ",
+"group": "table3",
+"refs": [
+"217bf4"
+]
+},
+"P0045": {
+"addr": "24cd88",
+"room": 7,
+"jp": "伊吹",
+"group": "table3",
+"refs": [
+"217bfc"
+]
+},
+"P0046": {
+"addr": "24cd90",
+"room": 15,
+"jp": "加持　リョウジ",
+"group": "table3",
+"refs": [
+"217c04"
+]
+},
+"P0047": {
+"addr": "24cda0",
+"room": 15,
+"jp": "加持リョウジ",
+"group": "table3",
+"refs": [
+"217c0c"
+]
+},
+"P0048": {
+"addr": "24cdb0",
+"room": 7,
+"jp": "加持",
+"group": "table3",
+"refs": [
+"217c14"
+]
+},
+"P0049": {
+"addr": "24cdb8",
+"room": 15,
+"jp": "洞木　ヒカリ",
+"group": "table3",
+"refs": [
+"217c1c"
+]
+},
+"P0050": {
+"addr": "24cdc8",
+"room": 15,
+"jp": "洞木ヒカリ",
+"group": "table3",
+"refs": [
+"217c24"
+]
+},
+"P0051": {
+"addr": "24cdd8",
+"room": 7,
+"jp": "洞木",
+"group": "table3",
+"refs": [
+"217c2c"
+]
+},
+"P0052": {
+"addr": "24cde0",
+"room": 7,
+"jp": "ヒカリ",
+"group": "table3",
+"refs": [
+"217c34"
+]
+},
+"P0053": {
+"addr": "24cde8",
+"room": 15,
+"jp": "鈴原　トウジ",
+"group": "table3",
+"refs": [
+"217c3c"
+]
+},
+"P0054": {
+"addr": "24cdf8",
+"room": 15,
+"jp": "鈴原トウジ",
+"group": "table3",
+"refs": [
+"217c44"
+]
+},
+"P0055": {
+"addr": "24ce08",
+"room": 7,
+"jp": "鈴原",
+"group": "table3",
+"refs": [
+"217c4c"
+]
+},
+"P0056": {
+"addr": "24ce10",
+"room": 7,
+"jp": "トウジ",
+"group": "table3",
+"refs": [
+"217c54"
+]
+},
+"P0057": {
+"addr": "24ce18",
+"room": 15,
+"jp": "相田　ケンスケ",
+"group": "table3",
+"refs": [
+"217c5c"
+]
+},
+"P0058": {
+"addr": "24ce28",
+"room": 15,
+"jp": "相田ケンスケ",
+"group": "table3",
+"refs": [
+"217c64"
+]
+},
+"P0059": {
+"addr": "24ce38",
+"room": 7,
+"jp": "相田",
+"group": "table3",
+"refs": [
+"217c6c"
+]
+},
+"P0060": {
+"addr": "24ce40",
+"room": 15,
+"jp": "ケンスケ",
+"group": "table3",
+"refs": [
+"217c74"
+]
+},
+"P0061": {
+"addr": "24ce50",
+"room": 15,
+"jp": "碇　ユイ",
+"group": "table3",
+"refs": [
+"217c7c"
+]
+},
+"P0062": {
+"addr": "24ce60",
+"room": 7,
+"jp": "碇ユイ",
+"group": "table3",
+"refs": [
+"217c84"
+]
+},
+"P0063": {
+"addr": "24ce68",
+"room": 7,
+"jp": "ユイ",
+"group": "table3",
+"refs": [
+"217c8c"
+]
+},
+"P0064": {
+"addr": "24ce70",
+"room": 15,
+"jp": "ペンペン",
+"group": "table3",
+"refs": [
+"217c94"
+]
+},
+"P0065": {
+"addr": "24ce80",
+"room": 23,
+"jp": "エヴァンゲリオン",
+"group": "table3",
+"refs": [
+"217c9c"
+]
+},
+"P0066": {
+"addr": "24ce98",
+"room": 7,
+"jp": "エヴァ",
+"group": "table3",
+"refs": [
+"217ca4"
+]
+},
+"P0067": {
+"addr": "24cea0",
+"room": 7,
+"jp": "ＥＶＡ",
+"group": "table3",
+"refs": [
+"217cac"
+]
+},
+"P0068": {
+"addr": "24cea8",
+"room": 15,
+"jp": "プロトタイプ",
+"group": "table3",
+"refs": [
+"217cb4"
+]
+},
+"P0069": {
+"addr": "24ceb8",
+"room": 7,
+"jp": "ネルフ",
+"group": "table3",
+"refs": [
+"217cbc"
+]
+},
+"P0070": {
+"addr": "24cec0",
+"room": 15,
+"jp": "ＮＥＲＶ",
+"group": "table3",
+"refs": [
+"217cc4"
+]
+},
+"P0071": {
+"addr": "24ced0",
+"room": 7,
+"jp": "初号機",
+"group": "table3",
+"refs": [
+"217ccc"
+]
+},
+"P0072": {
+"addr": "24ced8",
+"room": 7,
+"jp": "零号機",
+"group": "table3",
+"refs": [
+"217cd4"
+]
+},
+"P0073": {
+"addr": "24cee0",
+"room": 7,
+"jp": "弐号機",
+"group": "table3",
+"refs": [
+"217cdc"
+]
+},
+"P0074": {
+"addr": "24cee8",
+"room": 7,
+"jp": "参号機",
+"group": "table3",
+"refs": [
+"217ce4"
+]
+},
+"P0075": {
+"addr": "24cef0",
+"room": 7,
+"jp": "使徒",
+"group": "table3",
+"refs": [
+"217cec"
+]
+},
+"P0076": {
+"addr": "24cef8",
+"room": 7,
+"jp": "マギ",
+"group": "table3",
+"refs": [
+"217cf4"
+]
+},
+"P0077": {
+"addr": "24cf00",
+"room": 15,
+"jp": "ロンギヌス",
+"group": "table3",
+"refs": [
+"217cfc"
+]
+},
+"P0078": {
+"addr": "24cf10",
+"room": 15,
+"jp": "ロンギヌスの槍",
+"group": "table3",
+"refs": [
+"217d04"
+]
+},
+"P0079": {
+"addr": "24cf20",
+"room": 31,
+"jp": "エントリ－プラグ",
+"group": "table3",
+"refs": [
+"217d0c"
+]
+},
+"P0080": {
+"addr": "24cf40",
+"room": 23,
+"jp": "タ－ミナルドグマ",
+"group": "table3",
+"refs": [
+"217d14"
+]
+},
+"P0081": {
+"addr": "24cf58",
+"room": 15,
+"jp": "人類補完計画",
+"group": "table3",
+"refs": [
+"217d1c"
+]
+},
+"P0082": {
+"addr": "24cf68",
+"room": 15,
+"jp": "精神汚染",
+"group": "table3",
+"refs": [
+"217d24"
+]
+},
+"P0083": {
+"addr": "24cf78",
+"room": 15,
+"jp": "新箱根湯本駅",
+"group": "table3",
+"refs": [
+"217d2c"
+]
+},
+"P0084": {
+"addr": "24cf88",
+"room": 23,
+"jp": "第３新東京",
+"group": "table3",
+"refs": [
+"217d34"
+]
+},
+"P0085": {
+"addr": "24cfa0",
+"room": 23,
+"jp": "アンビリカルケ－ブル",
+"group": "table3",
+"refs": [
+"217d3c"
+]
+},
+"P0086": {
+"addr": "24cfb8",
+"room": 15,
+"jp": "ユニゾン",
+"group": "table3",
+"refs": [
+"217d44"
+]
+},
+"P0087": {
+"addr": "24cfc8",
+"room": 15,
+"jp": "ラ－メン",
+"group": "table3",
+"refs": [
+"217d4c"
+]
+},
+"P0088": {
+"addr": "24cfd8",
+"room": 7,
+"jp": "肉",
+"group": "table3",
+"refs": [
+"217d54"
+]
+},
+"P0089": {
+"addr": "24cfe0",
+"room": 15,
+"jp": "ゼ－レ",
+"group": "table3",
+"refs": [
+"217d5c"
+]
+},
+"P0090": {
+"addr": "24cff0",
+"room": 31,
+"jp": "セカンドインパクト",
+"group": "table3",
+"refs": [
+"217d64"
+]
+},
+"P0091": {
+"addr": "24d010",
+"room": 23,
+"jp": "サ－ドインパクト",
+"group": "table3",
+"refs": [
+"217d6c"
+]
+},
+"P0092": {
+"addr": "24d028",
+"room": 15,
+"jp": "シンクロテスト",
+"group": "table3",
+"refs": [
+"217d74"
+]
+},
+"P0093": {
+"addr": "24d038",
+"room": 7,
+"jp": "暴走",
+"group": "table3",
+"refs": [
+"217d7c"
+]
+},
+"P0094": {
+"addr": "24d040",
+"room": 15,
+"jp": "プラグス－ツ",
+"group": "table3",
+"refs": [
+"217d84"
+]
+},
+"P0095": {
+"addr": "24d050",
+"room": 15,
+"jp": "ＡＴフィ－ルド",
+"group": "table3",
+"refs": [
+"217d8c"
+]
+},
+"P0096": {
+"addr": "24d060",
+"room": 7,
+"jp": "ＡＴ",
+"group": "table3",
+"refs": [
+"217d94"
+]
+},
+"P0097": {
+"addr": "24d068",
+"room": 15,
+"jp": "Ｓ２機関",
+"group": "table3",
+"refs": [
+"217d9c"
+]
+},
+"P0098": {
+"addr": "24d078",
+"room": 7,
+"jp": "Ｓ２",
+"group": "table3",
+"refs": [
+"217da4"
+]
+},
+"P0099": {
+"addr": "24d080",
+"room": 7,
+"jp": "ＬＣＬ",
+"group": "table3",
+"refs": [
+"217dac"
+]
+},
+"P0100": {
+"addr": "24d088",
+"room": 15,
+"jp": "Ｌ．Ｃ．Ｌ．",
+"group": "table3",
+"refs": [
+"217db4"
+]
+},
+"P0101": {
+"addr": "24d098",
+"room": 15,
+"jp": "Ｌ．Ｃ．Ｌ",
+"group": "table3",
+"refs": [
+"217dbc"
+]
+},
+"P0102": {
+"addr": "24d0a8",
+"room": 15,
+"jp": "ジオフロント",
+"group": "table3",
+"refs": [
+"217dc4"
+]
+},
+"P0103": {
+"addr": "24d0b8",
+"room": 15,
+"jp": "Ａ－１７",
+"group": "table3",
+"refs": [
+"217dcc"
+]
+},
+"P0104": {
+"addr": "24d0c8",
+"room": 15,
+"jp": "Ｄ型装備",
+"group": "table3",
+"refs": [
+"217dd4"
+]
+},
+"P0105": {
+"addr": "24d0d8",
+"room": 7,
+"jp": "Ｄ型",
+"group": "table3",
+"refs": [
+"217ddc"
+]
+},
+"P0106": {
+"addr": "24d0e0",
+"room": 15,
+"jp": "ＩＤカ－ド",
+"group": "table3",
+"refs": [
+"217de4"
+]
+},
+"P0116": {
+"addr": "24d440",
+"room": 31,
+"jp": "その言葉は嫌い・・・",
+"group": "mental",
+"refs": [
+"219ee0"
+]
+},
+"P0117": {
+"addr": "24d460",
+"room": 47,
+"jp": "私に家族はいない・・・私はひとりぼっち・・・",
+"group": "mental",
+"refs": [
+"219eec"
+]
+},
+"P0118": {
+"addr": "24d498",
+"room": 7,
+"jp": "親子",
+"group": "mental",
+"refs": [
+"219f10"
+]
+},
+"P0119": {
+"addr": "24d4a0",
+"room": 15,
+"jp": "そう・・・",
+"group": "mental",
+"refs": [
+"219f14",
+"219f20",
+"219f2c"
+]
+},
+"P0120": {
+"addr": "24d4b0",
+"room": 7,
+"jp": "兄妹",
+"group": "mental",
+"refs": [
+"219f1c"
+]
+},
+"P0121": {
+"addr": "24d4b8",
+"room": 7,
+"jp": "姉弟",
+"group": "mental",
+"refs": [
+"219f28"
+]
+},
+"P0122": {
+"addr": "24d4c0",
+"room": 7,
+"jp": "夫婦",
+"group": "mental",
+"refs": [
+"219f34"
+]
+},
+"P0123": {
+"addr": "24d4c8",
+"room": 15,
+"jp": "うれしい・・・",
+"group": "mental",
+"refs": [
+"219f38"
+]
+},
+"P0125": {
+"addr": "24d4e0",
+"room": 39,
+"jp": "もし私たち家族だとしたら、どんな関係？",
+"group": "table9",
+"refs": [
+"264910"
+]
+},
+"P0126": {
+"addr": "24d508",
+"room": 15,
+"jp": "魅力が一番",
+"group": "mental",
+"refs": [
+"219f50"
+]
+},
+"P0127": {
+"addr": "24d518",
+"room": 15,
+"jp": "魅力が一番の",
+"group": "mental",
+"refs": [
+"219f54"
+]
+},
+"P0128": {
+"addr": "24d528",
+"room": 15,
+"jp": "芸術性必須",
+"group": "mental",
+"refs": [
+"219f5c"
+]
+},
+"P0129": {
+"addr": "24d538",
+"room": 15,
+"jp": "芸術性必須の",
+"group": "mental",
+"refs": [
+"219f60"
+]
+},
+"P0130": {
+"addr": "24d548",
+"room": 15,
+"jp": "体力勝負",
+"group": "mental",
+"refs": [
+"219f68"
+]
+},
+"P0131": {
+"addr": "24d558",
+"room": 15,
+"jp": "体力勝負の",
+"group": "mental",
+"refs": [
+"219f6c"
+]
+},
+"P0132": {
+"addr": "24d568",
+"room": 15,
+"jp": "社交性重要",
+"group": "mental",
+"refs": [
+"219f74"
+]
+},
+"P0133": {
+"addr": "24d578",
+"room": 15,
+"jp": "社交性が重要な",
+"group": "mental",
+"refs": [
+"219f78"
+]
+},
+"P0134": {
+"addr": "24d588",
+"room": 15,
+"jp": "資格必須",
+"group": "mental",
+"refs": [
+"219f80"
+]
+},
+"P0135": {
+"addr": "24d598",
+"room": 15,
+"jp": "資格必須の",
+"group": "mental",
+"refs": [
+"219f84"
+]
+},
+"P0136": {
+"addr": "24d5a8",
+"room": 15,
+"jp": "道徳観念重要",
+"group": "mental",
+"refs": [
+"219f8c"
+]
+},
+"P0137": {
+"addr": "24d5b8",
+"room": 23,
+"jp": "道徳観念重要な",
+"group": "mental",
+"refs": [
+"219f90"
+]
+},
+"P0138": {
+"addr": "24d5d0",
+"room": 15,
+"jp": "%s0は%s4%s3仕事",
+"group": "mental",
+"refs": [
+"219f9c"
+]
+},
+"P0139": {
+"addr": "24d5e0",
+"room": 15,
+"jp": "なにが必要？",
+"group": "table9",
+"refs": [
+"264918"
+]
+},
+"P0140": {
+"addr": "24d5f0",
+"room": 15,
+"jp": "お金がもうかる",
+"group": "mental",
+"refs": [
+"219fb0",
+"219fb4"
+]
+},
+"P0141": {
+"addr": "24d600",
+"room": 15,
+"jp": "かっこいい",
+"group": "mental",
+"refs": [
+"219fbc",
+"219fc0",
+"21ac64",
+"21ac68"
+]
+},
+"P0142": {
+"addr": "24d610",
+"room": 15,
+"jp": "有名になる",
+"group": "mental",
+"refs": [
+"219fc8",
+"219fcc"
+]
+},
+"P0143": {
+"addr": "24d620",
+"room": 7,
+"jp": "危険",
+"group": "mental",
+"refs": [
+"219fd4",
+"21a83c",
+"21aff0"
+]
+},
+"P0144": {
+"addr": "24d628",
+"room": 7,
+"jp": "危険な",
+"group": "mental",
+"refs": [
+"219fd8",
+"21a840",
+"21aff4"
+]
+},
+"P0145": {
+"addr": "24d630",
+"room": 15,
+"jp": "縁の下の力持ち",
+"group": "mental",
+"refs": [
+"219fe0"
+]
+},
+"P0146": {
+"addr": "24d640",
+"room": 31,
+"jp": "縁の下の力持ちな",
+"group": "mental",
+"refs": [
+"219fe4"
+]
+},
+"P0147": {
+"addr": "24d660",
+"room": 23,
+"jp": "どんな仕事なの？",
+"group": "table9",
+"refs": [
+"264920"
+]
+},
+"P0148": {
+"addr": "24d678",
+"room": 7,
+"jp": "出会い",
+"group": "mental",
+"refs": [
+"21a000",
+"21a004"
+]
+},
+"P0149": {
+"addr": "24d680",
+"room": 7,
+"jp": "わかれ",
+"group": "mental",
+"refs": [
+"21a00c",
+"21a010"
+]
+},
+"P0150": {
+"addr": "24d688",
+"room": 7,
+"jp": "再開",
+"group": "mental",
+"refs": [
+"21a018",
+"21a01c"
+]
+},
+"P0151": {
+"addr": "24d690",
+"room": 31,
+"jp": "%s0は%s3使える、%s4のあいさつ",
+"group": "mental",
+"refs": [
+"21a028"
+]
+},
+"P0152": {
+"addr": "24d6b0",
+"room": 15,
+"jp": "どうつかうの？",
+"group": "table9",
+"refs": [
+"264928"
+]
+},
+"P0153": {
+"addr": "24d6c0",
+"room": 7,
+"jp": "朝",
+"group": "mental",
+"refs": [
+"21a030",
+"21a034"
+]
+},
+"P0154": {
+"addr": "24d6c8",
+"room": 7,
+"jp": "夜",
+"group": "mental",
+"refs": [
+"21a03c",
+"21a040"
+]
+},
+"P0155": {
+"addr": "24d6d0",
+"room": 7,
+"jp": "昼",
+"group": "mental",
+"refs": [
+"21a048",
+"21a04c"
+]
+},
+"P0156": {
+"addr": "24d6d8",
+"room": 15,
+"jp": "いつでも",
+"group": "mental",
+"refs": [
+"21a054",
+"21a058"
+]
+},
+"P0157": {
+"addr": "24d6e8",
+"room": 15,
+"jp": "いつ使うの？",
+"group": "table9",
+"refs": [
+"264930"
+]
+},
+"P0158": {
+"addr": "24d6f8",
+"room": 15,
+"jp": "あいさつ",
+"group": "mental",
+"refs": [
+"21a070"
+]
+},
+"P0159": {
+"addr": "24d708",
+"room": 7,
+"jp": "職業",
+"group": "mental",
+"refs": [
+"21a07c"
+]
+},
+"P0160": {
+"addr": "24d710",
+"room": 15,
+"jp": "家族",
+"group": "mental",
+"refs": [
+"21a088"
+]
+},
+"P0161": {
+"addr": "24d720",
+"room": 23,
+"jp": "もっとくわしく・・・？",
+"group": "table9",
+"refs": [
+"264938"
+]
+},
+"P0162": {
+"addr": "24d738",
+"room": 7,
+"jp": "熱い",
+"group": "mental",
+"refs": [
+"21a0a0",
+"21a0a4"
+]
+},
+"P0163": {
+"addr": "24d740",
+"room": 7,
+"jp": "痛い",
+"group": "mental",
+"refs": [
+"21a0ac",
+"21a0b0"
+]
+},
+"P0164": {
+"addr": "24d748",
+"room": 7,
+"jp": "痒い",
+"group": "mental",
+"refs": [
+"21a0b8",
+"21a0bc"
+]
+},
+"P0165": {
+"addr": "24d750",
+"room": 7,
+"jp": "苦しい",
+"group": "mental",
+"refs": [
+"21a0c4",
+"21a0c8"
+]
+},
+"P0166": {
+"addr": "24d758",
+"room": 15,
+"jp": "気持ち悪い",
+"group": "mental",
+"refs": [
+"21a0d0",
+"21a0d4"
+]
+},
+"P0167": {
+"addr": "24d768",
+"room": 7,
+"jp": "寒い",
+"group": "mental",
+"refs": [
+"21a0dc",
+"21a0e0"
+]
+},
+"P0168": {
+"addr": "24d770",
+"room": 15,
+"jp": "%s0は%s3病気",
+"group": "mental",
+"refs": [
+"21a0ec"
+]
+},
+"P0169": {
+"addr": "24d780",
+"room": 7,
+"jp": "痛い？",
+"group": "table9",
+"refs": [
+"264940"
+]
+},
+"P0170": {
+"addr": "24d788",
+"room": 7,
+"jp": "大好き",
+"group": "mental",
+"refs": [
+"21a100"
+]
+},
+"P0171": {
+"addr": "24d790",
+"room": 15,
+"jp": "が大好き",
+"group": "mental",
+"refs": [
+"21a104",
+"21af14"
+]
+},
+"P0172": {
+"addr": "24d7a0",
+"room": 15,
+"jp": "わりと好き",
+"group": "mental",
+"refs": [
+"21a10c"
+]
+},
+"P0173": {
+"addr": "24d7b0",
+"room": 15,
+"jp": "がわりと好き",
+"group": "mental",
+"refs": [
+"21a110"
+]
+},
+"P0174": {
+"addr": "24d7c0",
+"room": 7,
+"jp": "嫌い",
+"group": "mental",
+"refs": [
+"21a118",
+"21a42c",
+"21a430",
+"21a4ac",
+"21a4b0",
+"21a5ac",
+"21a5b0",
+"21a5ec",
+"21a5f0",
+"21acfc",
+"21af28"
+]
+},
+"P0175": {
+"addr": "24d7c8",
+"room": 7,
+"jp": "が嫌い",
+"group": "mental",
+"refs": [
+"21a11c",
+"21ad00",
+"21af2c"
+]
+},
+"P0176": {
+"addr": "24d7d0",
+"room": 15,
+"jp": "どうでもいい",
+"group": "mental",
+"refs": [
+"21a124",
+"21ae58"
+]
+},
+"P0177": {
+"addr": "24d7e0",
+"room": 15,
+"jp": "はどうでもいい",
+"group": "mental",
+"refs": [
+"21a128"
+]
+},
+"P0178": {
+"addr": "24d7f0",
+"room": 31,
+"jp": "%sp三尉は%s2な%s0%s3",
+"group": "mental",
+"refs": [
+"21a134"
+]
+},
+"P0179": {
+"addr": "24d810",
+"room": 31,
+"jp": "あなたはそういう人がすきなの？",
+"group": "table9",
+"refs": [
+"264948"
+]
+},
+"P0180": {
+"addr": "24d830",
+"room": 31,
+"jp": "ええ、そのほうがいいと思う",
+"group": "mental",
+"refs": [
+"21a140",
+"21a14c",
+"21a158",
+"21a1a0",
+"21a1c4"
+]
+},
+"P0181": {
+"addr": "24d850",
+"room": 31,
+"jp": "言われなくてもわかってる…",
+"group": "mental",
+"refs": [
+"21a164"
+]
+},
+"P0182": {
+"addr": "24d870",
+"room": 31,
+"jp": "はい、そうします",
+"group": "mental",
+"refs": [
+"21a170"
+]
+},
+"P0183": {
+"addr": "24d890",
+"room": 47,
+"jp": "あなただって知らないくせに・・・",
+"group": "mental",
+"refs": [
+"21a17c"
+]
+},
+"P0184": {
+"addr": "24d8c0",
+"room": 39,
+"jp": "そんなふうにつめたくしないで・・・",
+"group": "mental",
+"refs": [
+"21a188"
+]
+},
+"P0185": {
+"addr": "24d8e8",
+"room": 7,
+"jp": "………",
+"group": "mental",
+"refs": [
+"21a194",
+"21a234",
+"21a2d4"
+]
+},
+"P0186": {
+"addr": "24d8f0",
+"room": 39,
+"jp": "はじめから知りたいなんて思ってない",
+"group": "mental",
+"refs": [
+"21a1ac"
+]
+},
+"P0187": {
+"addr": "24d918",
+"room": 15,
+"jp": "ラジャー",
+"group": "mental",
+"refs": [
+"21a1b8"
+]
+},
+"P0188": {
+"addr": "24d928",
+"room": 23,
+"jp": "へんなひと…",
+"group": "mental",
+"refs": [
+"21a1e0",
+"21a1ec",
+"21a1f8",
+"21a240",
+"21a264"
+]
+},
+"P0189": {
+"addr": "24d940",
+"room": 31,
+"jp": "あなたってお人好し…",
+"group": "mental",
+"refs": [
+"21a204"
+]
+},
+"P0190": {
+"addr": "24d960",
+"room": 31,
+"jp": "ありがとう…あなたはいいひとね",
+"group": "mental",
+"refs": [
+"21a210"
+]
+},
+"P0191": {
+"addr": "24d980",
+"room": 31,
+"jp": "うふ…やさしくしてね",
+"group": "mental",
+"refs": [
+"21a21c"
+]
+},
+"P0192": {
+"addr": "24d9a0",
+"room": 31,
+"jp": "いや…、なんだか恥ずかしい",
+"group": "mental",
+"refs": [
+"21a228"
+]
+},
+"P0193": {
+"addr": "24d9c0",
+"room": 47,
+"jp": "余計なおせわ…私はこのままでいい",
+"group": "mental",
+"refs": [
+"21a24c"
+]
+},
+"P0194": {
+"addr": "24d9f0",
+"room": 47,
+"jp": "またまた～。そんなこと言っちゃって",
+"group": "mental",
+"refs": [
+"21a258"
+]
+},
+"P0195": {
+"addr": "24da20",
+"room": 31,
+"jp": "そうかしら・・・",
+"group": "mental",
+"refs": [
+"21a280",
+"21a28c",
+"21a298",
+"21a2e0",
+"21a304"
+]
+},
+"P0196": {
+"addr": "24da40",
+"room": 31,
+"jp": "そうかもしれないわね",
+"group": "mental",
+"refs": [
+"21a2a4"
+]
+},
+"P0197": {
+"addr": "24da60",
+"room": 31,
+"jp": "そうね、きっとそうだわ",
+"group": "mental",
+"refs": [
+"21a2b0"
+]
+},
+"P0198": {
+"addr": "24da80",
+"room": 31,
+"jp": "うそ・・・うそに決まってる",
+"group": "mental",
+"refs": [
+"21a2bc"
+]
+},
+"P0199": {
+"addr": "24daa0",
+"room": 47,
+"jp": "あなたがそう言うなら・・・信じる",
+"group": "mental",
+"refs": [
+"21a2c8"
+]
+},
+"P0200": {
+"addr": "24dad0",
+"room": 31,
+"jp": "そんな言葉信じられない",
+"group": "mental",
+"refs": [
+"21a2ec"
+]
+},
+"P0201": {
+"addr": "24daf0",
+"room": 31,
+"jp": "ほんと？　ウソは無しだからね",
+"group": "mental",
+"refs": [
+"21a2f8"
+]
+},
+"P0202": {
+"addr": "24db10",
+"room": 15,
+"jp": "いつかわかるよ",
+"group": "mental",
+"refs": [
+"21a330"
+]
+},
+"P0203": {
+"addr": "24db20",
+"room": 15,
+"jp": "ぼくが教えるよ",
+"group": "mental",
+"refs": [
+"21a33c"
+]
+},
+"P0204": {
+"addr": "24db30",
+"room": 15,
+"jp": "知らなくて良し",
+"group": "mental",
+"refs": [
+"21a348"
+]
+},
+"P0205": {
+"addr": "24db40",
+"room": 47,
+"jp": "私にはわからない・・・どれがどんな役に立つのか",
+"group": "table9",
+"refs": [
+"264960"
+]
+},
+"P0206": {
+"addr": "24db70",
+"room": 15,
+"jp": "健康なとき",
+"group": "mental",
+"refs": [
+"21a360",
+"21a364"
+]
+},
+"P0207": {
+"addr": "24db80",
+"room": 15,
+"jp": "調子が悪いとき",
+"group": "mental",
+"refs": [
+"21a36c",
+"21a370"
+]
+},
+"P0208": {
+"addr": "24db90",
+"room": 15,
+"jp": "興奮したとき",
+"group": "mental",
+"refs": [
+"21a378",
+"21a37c"
+]
+},
+"P0209": {
+"addr": "24dba0",
+"room": 15,
+"jp": "%s0は%s3の%s2",
+"group": "mental",
+"refs": [
+"21a388"
+]
+},
+"P0210": {
+"addr": "24dbb0",
+"room": 23,
+"jp": "どんなときそうなるの？",
+"group": "table9",
+"refs": [
+"264968"
+]
+},
+"P0211": {
+"addr": "24dbc8",
+"room": 7,
+"jp": "ひとつ",
+"group": "mental",
+"refs": [
+"21a390"
+]
+},
+"P0212": {
+"addr": "24dbd0",
+"room": 15,
+"jp": "ひとつだけある",
+"group": "mental",
+"refs": [
+"21a394"
+]
+},
+"P0213": {
+"addr": "24dbe0",
+"room": 7,
+"jp": "ふたつ",
+"group": "mental",
+"refs": [
+"21a39c"
+]
+},
+"P0214": {
+"addr": "24dbe8",
+"room": 15,
+"jp": "ふたつある",
+"group": "mental",
+"refs": [
+"21a3a0"
+]
+},
+"P0215": {
+"addr": "24dbf8",
+"room": 15,
+"jp": "たくさん",
+"group": "mental",
+"refs": [
+"21a3a8"
+]
+},
+"P0216": {
+"addr": "24dc08",
+"room": 15,
+"jp": "たくさんある",
+"group": "mental",
+"refs": [
+"21a3ac"
+]
+},
+"P0217": {
+"addr": "24dc18",
+"room": 7,
+"jp": "無い",
+"group": "mental",
+"refs": [
+"21a3b4",
+"21a3b8"
+]
+},
+"P0218": {
+"addr": "24dc20",
+"room": 31,
+"jp": "私の%s2には、%s0が%s3",
+"group": "mental",
+"refs": [
+"21a3c4"
+]
+},
+"P0219": {
+"addr": "24dc40",
+"room": 23,
+"jp": "私にはいくつあるの？",
+"group": "table9",
+"refs": [
+"264970"
+]
+},
+"P0220": {
+"addr": "24dc58",
+"room": 15,
+"jp": "体の部位",
+"group": "mental",
+"refs": [
+"21a3d0"
+]
+},
+"P0221": {
+"addr": "24dc68",
+"room": 7,
+"jp": "体",
+"group": "mental",
+"refs": [
+"21a3d4"
+]
+},
+"P0222": {
+"addr": "24dc70",
+"room": 15,
+"jp": "生理現象",
+"group": "mental",
+"refs": [
+"21a3dc",
+"21a3e0"
+]
+},
+"P0223": {
+"addr": "24dc80",
+"room": 7,
+"jp": "感情",
+"group": "mental",
+"refs": [
+"21a3e8"
+]
+},
+"P0224": {
+"addr": "24dc88",
+"room": 7,
+"jp": "容姿",
+"group": "mental",
+"refs": [
+"21a3f4"
+]
+},
+"P0225": {
+"addr": "24dc90",
+"room": 15,
+"jp": "容姿端麗",
+"group": "mental",
+"refs": [
+"21a3f8"
+]
+},
+"P0226": {
+"addr": "24dca0",
+"room": 15,
+"jp": "病気",
+"group": "mental",
+"refs": [
+"21a400"
+]
+},
+"P0227": {
+"addr": "24dcb0",
+"room": 23,
+"jp": "もっと詳しく・・・",
+"group": "table9",
+"refs": [
+"264978"
+]
+},
+"P0228": {
+"addr": "24dcc8",
+"room": 7,
+"jp": "好き",
+"group": "mental",
+"refs": [
+"21a420",
+"21a424",
+"21a4a0",
+"21a4a4",
+"21a5a0",
+"21a5a4",
+"21a5e0",
+"21a5e4",
+"21acf0",
+"21af10"
+]
+},
+"P0229": {
+"addr": "24dcd0",
+"room": 15,
+"jp": "そうでもない",
+"group": "mental",
+"refs": [
+"21a438",
+"21a4b8",
+"21a5b8",
+"21a5f8",
+"21af1c"
+]
+},
+"P0230": {
+"addr": "24dce0",
+"room": 15,
+"jp": "まあまあ",
+"group": "mental",
+"refs": [
+"21a43c",
+"21a4bc",
+"21a5bc",
+"21a5fc"
+]
+},
+"P0231": {
+"addr": "24dcf0",
+"room": 15,
+"jp": "バイブル",
+"group": "mental",
+"refs": [
+"21a444",
+"21a448",
+"21a4c4",
+"21a4c8",
+"21a5c4",
+"21a5c8",
+"21a604",
+"21a608"
+]
+},
+"P0232": {
+"addr": "24dd00",
+"room": 31,
+"jp": "%sp三尉は、%s2の%s0%s3%s4",
+"group": "mental",
+"refs": [
+"21a454"
+]
+},
+"P0233": {
+"addr": "24dd20",
+"room": 23,
+"jp": "そういうのが好きなの？",
+"group": "table9",
+"refs": [
+"264980",
+"264990",
+"2649b0",
+"2649b8"
+]
+},
+"P0234": {
+"addr": "24dd38",
+"room": 15,
+"jp": "着るもの",
+"group": "mental",
+"refs": [
+"21a460"
+]
+},
+"P0235": {
+"addr": "24dd48",
+"room": 15,
+"jp": "を着るのが",
+"group": "mental",
+"refs": [
+"21a464"
+]
+},
+"P0236": {
+"addr": "24dd58",
+"room": 15,
+"jp": "食べるもの",
+"group": "mental",
+"refs": [
+"21a46c"
+]
+},
+"P0237": {
+"addr": "24dd68",
+"room": 15,
+"jp": "を食べるのが",
+"group": "mental",
+"refs": [
+"21a470"
+]
+},
+"P0238": {
+"addr": "24dd78",
+"room": 15,
+"jp": "使うもの",
+"group": "mental",
+"refs": [
+"21a478"
+]
+},
+"P0239": {
+"addr": "24dd88",
+"room": 15,
+"jp": "を使うのが",
+"group": "mental",
+"refs": [
+"21a47c"
+]
+},
+"P0240": {
+"addr": "24dd98",
+"room": 7,
+"jp": "その他",
+"group": "mental",
+"refs": [
+"21a484",
+"21a65c",
+"21acd8"
+]
+},
+"P0241": {
+"addr": "24dda0",
+"room": 31,
+"jp": "もっとくわしく・・・",
+"group": "table9",
+"refs": [
+"264988",
+"2649c8",
+"2649e0"
+]
+},
+"P0242": {
+"addr": "24ddc0",
+"room": 31,
+"jp": "%sp三尉は、%s3%s2の、%s0が%s4",
+"group": "mental",
+"refs": [
+"21a4d4"
+]
+},
+"P0243": {
+"addr": "24dde0",
+"room": 7,
+"jp": "屋内",
+"group": "mental",
+"refs": [
+"21a4e0"
+]
+},
+"P0244": {
+"addr": "24dde8",
+"room": 7,
+"jp": "屋内の",
+"group": "mental",
+"refs": [
+"21a4e4"
+]
+},
+"P0245": {
+"addr": "24ddf0",
+"room": 7,
+"jp": "屋外",
+"group": "mental",
+"refs": [
+"21a4ec"
+]
+},
+"P0246": {
+"addr": "24ddf8",
+"room": 7,
+"jp": "屋外の",
+"group": "mental",
+"refs": [
+"21a4f0"
+]
+},
+"P0247": {
+"addr": "24de00",
+"room": 15,
+"jp": "どこでも",
+"group": "mental",
+"refs": [
+"21a4f8"
+]
+},
+"P0248": {
+"addr": "24de10",
+"room": 15,
+"jp": "どこでもＯＫの",
+"group": "mental",
+"refs": [
+"21a4fc"
+]
+},
+"P0249": {
+"addr": "24de20",
+"room": 15,
+"jp": "どこでやるの？",
+"group": "table9",
+"refs": [
+"264998"
+]
+},
+"P0250": {
+"addr": "24de30",
+"room": 7,
+"jp": "速さ",
+"group": "mental",
+"refs": [
+"21a510",
+"21a514"
+]
+},
+"P0251": {
+"addr": "24de38",
+"room": 7,
+"jp": "力強さ",
+"group": "mental",
+"refs": [
+"21a51c",
+"21a520"
+]
+},
+"P0252": {
+"addr": "24de40",
+"room": 7,
+"jp": "美しさ",
+"group": "mental",
+"refs": [
+"21a528",
+"21a52c"
+]
+},
+"P0253": {
+"addr": "24de48",
+"room": 7,
+"jp": "団結力",
+"group": "mental",
+"refs": [
+"21a534",
+"21a538"
+]
+},
+"P0254": {
+"addr": "24de50",
+"room": 15,
+"jp": "正確さ",
+"group": "mental",
+"refs": [
+"21a540",
+"21a544"
+]
+},
+"P0255": {
+"addr": "24de60",
+"room": 23,
+"jp": "%s0は%s4が大事な%s3",
+"group": "mental",
+"refs": [
+"21a550"
+]
+},
+"P0256": {
+"addr": "24de78",
+"room": 15,
+"jp": "何が大切？",
+"group": "table9",
+"refs": [
+"2649a0"
+]
+},
+"P0257": {
+"addr": "24de88",
+"room": 7,
+"jp": "球技",
+"group": "mental",
+"refs": [
+"21a560",
+"21a564",
+"21ae00",
+"21ae04"
+]
+},
+"P0258": {
+"addr": "24de90",
+"room": 15,
+"jp": "陸上競技",
+"group": "mental",
+"refs": [
+"21a56c",
+"21a570",
+"21ae10"
+]
+},
+"P0259": {
+"addr": "24dea0",
+"room": 15,
+"jp": "水中競技",
+"group": "mental",
+"refs": [
+"21a578",
+"21a57c",
+"21ae1c"
+]
+},
+"P0260": {
+"addr": "24deb0",
+"room": 15,
+"jp": "格闘",
+"group": "mental",
+"refs": [
+"21a584",
+"21a588",
+"21ae24"
+]
+},
+"P0261": {
+"addr": "24dec0",
+"room": 31,
+"jp": "どんなスポーツ？",
+"group": "table9",
+"refs": [
+"2649a8"
+]
+},
+"P0262": {
+"addr": "24dee0",
+"room": 31,
+"jp": "%sp三尉は、%s2の、%s0が%s4",
+"group": "mental",
+"refs": [
+"21a5d4"
+]
+},
+"P0263": {
+"addr": "24df00",
+"room": 31,
+"jp": "%sp三尉は、%s4%s2の、%s0が%s5",
+"group": "mental",
+"refs": [
+"21a614"
+]
+},
+"P0264": {
+"addr": "24df20",
+"room": 7,
+"jp": "毎日",
+"group": "mental",
+"refs": [
+"21a620"
+]
+},
+"P0265": {
+"addr": "24df28",
+"room": 15,
+"jp": "毎日ＯＫな",
+"group": "mental",
+"refs": [
+"21a624"
+]
+},
+"P0266": {
+"addr": "24df38",
+"room": 7,
+"jp": "たまに",
+"group": "mental",
+"refs": [
+"21a62c"
+]
+},
+"P0267": {
+"addr": "24df40",
+"room": 15,
+"jp": "たまに使う",
+"group": "mental",
+"refs": [
+"21a630"
+]
+},
+"P0268": {
+"addr": "24df50",
+"room": 15,
+"jp": "ぜんぜん",
+"group": "mental",
+"refs": [
+"21a638"
+]
+},
+"P0269": {
+"addr": "24df60",
+"room": 15,
+"jp": "使わない",
+"group": "mental",
+"refs": [
+"21a63c"
+]
+},
+"P0270": {
+"addr": "24df70",
+"room": 23,
+"jp": "あなたはよく使うの？",
+"group": "table9",
+"refs": [
+"2649c0"
+]
+},
+"P0271": {
+"addr": "24df88",
+"room": 7,
+"jp": "道具",
+"group": "mental",
+"refs": [
+"21a650"
+]
+},
+"P0272": {
+"addr": "24df90",
+"room": 7,
+"jp": "笑えた",
+"group": "mental",
+"refs": [
+"21a680",
+"21a6e0"
+]
+},
+"P0273": {
+"addr": "24df98",
+"room": 7,
+"jp": "笑える",
+"group": "mental",
+"refs": [
+"21a684",
+"21a6e4"
+]
+},
+"P0274": {
+"addr": "24dfa0",
+"room": 7,
+"jp": "泣けた",
+"group": "mental",
+"refs": [
+"21a68c",
+"21a6ec"
+]
+},
+"P0275": {
+"addr": "24dfa8",
+"room": 7,
+"jp": "泣ける",
+"group": "mental",
+"refs": [
+"21a690",
+"21a6f0"
+]
+},
+"P0276": {
+"addr": "24dfb0",
+"room": 15,
+"jp": "楽しめた",
+"group": "mental",
+"refs": [
+"21a698",
+"21a6f8"
+]
+},
+"P0277": {
+"addr": "24dfc0",
+"room": 15,
+"jp": "楽しめる",
+"group": "mental",
+"refs": [
+"21a69c",
+"21a6fc"
+]
+},
+"P0278": {
+"addr": "24dfd0",
+"room": 15,
+"jp": "恐かった",
+"group": "mental",
+"refs": [
+"21a6a4",
+"21a704"
+]
+},
+"P0279": {
+"addr": "24dfe0",
+"room": 7,
+"jp": "恐い",
+"group": "mental",
+"refs": [
+"21a6a8",
+"21a708"
+]
+},
+"P0280": {
+"addr": "24dfe8",
+"room": 15,
+"jp": "えっちだった",
+"group": "mental",
+"refs": [
+"21a6b0",
+"21a710"
+]
+},
+"P0281": {
+"addr": "24dff8",
+"room": 15,
+"jp": "えっちな",
+"group": "mental",
+"refs": [
+"21a6b4",
+"21a714"
+]
+},
+"P0282": {
+"addr": "24e008",
+"room": 15,
+"jp": "腹がたった",
+"group": "mental",
+"refs": [
+"21a6bc",
+"21a71c"
+]
+},
+"P0283": {
+"addr": "24e018",
+"room": 23,
+"jp": "腹がたつ",
+"group": "mental",
+"refs": [
+"21a6c0",
+"21a720"
+]
+},
+"P0284": {
+"addr": "24e030",
+"room": 23,
+"jp": "あなたの感想は？",
+"group": "table9",
+"refs": [
+"2649d0",
+"2649d8"
+]
+},
+"P0285": {
+"addr": "24e048",
+"room": 15,
+"jp": "作品タイトル",
+"group": "mental",
+"refs": [
+"21a740"
+]
+},
+"P0286": {
+"addr": "24e058",
+"room": 7,
+"jp": "映画",
+"group": "mental",
+"refs": [
+"21a760",
+"21a764"
+]
+},
+"P0287": {
+"addr": "24e060",
+"room": 7,
+"jp": "音楽",
+"group": "mental",
+"refs": [
+"21a76c",
+"21a770"
+]
+},
+"P0288": {
+"addr": "24e068",
+"room": 7,
+"jp": "ゲーム",
+"group": "mental",
+"refs": [
+"21a778",
+"21a77c",
+"21af74"
+]
+},
+"P0289": {
+"addr": "24e070",
+"room": 7,
+"jp": "本",
+"group": "mental",
+"refs": [
+"21a784",
+"21a788"
+]
+},
+"P0290": {
+"addr": "24e078",
+"room": 7,
+"jp": "マンガ",
+"group": "mental",
+"refs": [
+"21a790",
+"21a794"
+]
+},
+"P0291": {
+"addr": "24e080",
+"room": 7,
+"jp": "アニメ",
+"group": "mental",
+"refs": [
+"21a79c",
+"21a7a0"
+]
+},
+"P0292": {
+"addr": "24e088",
+"room": 7,
+"jp": "ＴＶ",
+"group": "mental",
+"refs": [
+"21a7a8"
+]
+},
+"P0293": {
+"addr": "24e090",
+"room": 15,
+"jp": "ＴＶ番組",
+"group": "mental",
+"refs": [
+"21a7ac"
+]
+},
+"P0294": {
+"addr": "24e0a0",
+"room": 15,
+"jp": "コンピューター",
+"group": "mental",
+"refs": [
+"21a7b4",
+"21a7b8"
+]
+},
+"P0295": {
+"addr": "24e0b0",
+"room": 15,
+"jp": "スポーツ",
+"group": "mental",
+"refs": [
+"21a7c0",
+"21a7c4"
+]
+},
+"P0296": {
+"addr": "24e0c0",
+"room": 15,
+"jp": "レジャー",
+"group": "mental",
+"refs": [
+"21a7cc",
+"21a7d0"
+]
+},
+"P0297": {
+"addr": "24e0d0",
+"room": 15,
+"jp": "ブランド",
+"group": "mental",
+"refs": [
+"21a7d8",
+"21a7dc"
+]
+},
+"P0298": {
+"addr": "24e0e0",
+"room": 23,
+"jp": "どんなジャンル？",
+"group": "table9",
+"refs": [
+"2649e8"
+]
+},
+"P0299": {
+"addr": "24e0f8",
+"room": 15,
+"jp": "思い出の地",
+"group": "mental",
+"refs": [
+"21a7f0",
+"21a7f4"
+]
+},
+"P0300": {
+"addr": "24e108",
+"room": 15,
+"jp": "憧れの地",
+"group": "mental",
+"refs": [
+"21a7fc",
+"21a800"
+]
+},
+"P0301": {
+"addr": "24e118",
+"room": 7,
+"jp": "出生地",
+"group": "mental",
+"refs": [
+"21a808",
+"21a80c"
+]
+},
+"P0302": {
+"addr": "24e120",
+"room": 15,
+"jp": "忘れたい場所",
+"group": "mental",
+"refs": [
+"21a814",
+"21a818"
+]
+},
+"P0303": {
+"addr": "24e130",
+"room": 31,
+"jp": "%s2%s0は%sp三尉にとって%s3",
+"group": "mental",
+"refs": [
+"21a824"
+]
+},
+"P0304": {
+"addr": "24e150",
+"room": 31,
+"jp": "あなたにとってそこは何？",
+"group": "table9",
+"refs": [
+"2649f0"
+]
+},
+"P0305": {
+"addr": "24e170",
+"room": 7,
+"jp": "きれい",
+"group": "mental",
+"refs": [
+"21a830"
+]
+},
+"P0306": {
+"addr": "24e178",
+"room": 15,
+"jp": "きれいな",
+"group": "mental",
+"refs": [
+"21a834"
+]
+},
+"P0307": {
+"addr": "24e188",
+"room": 7,
+"jp": "楽しい",
+"group": "mental",
+"refs": [
+"21a848",
+"21a84c"
+]
+},
+"P0308": {
+"addr": "24e190",
+"room": 7,
+"jp": "寂しい",
+"group": "mental",
+"refs": [
+"21a854",
+"21a858"
+]
+},
+"P0309": {
+"addr": "24e198",
+"room": 15,
+"jp": "厳しい自然",
+"group": "mental",
+"refs": [
+"21a860"
+]
+},
+"P0310": {
+"addr": "24e1a8",
+"room": 15,
+"jp": "厳しい自然の",
+"group": "mental",
+"refs": [
+"21a864"
+]
+},
+"P0311": {
+"addr": "24e1b8",
+"room": 15,
+"jp": "どんな所？",
+"group": "table9",
+"refs": [
+"2649f8"
+]
+},
+"P0312": {
+"addr": "24e1c8",
+"room": 15,
+"jp": "毎日ＯＫ",
+"group": "mental",
+"refs": [
+"21a880",
+"21a8c0"
+]
+},
+"P0313": {
+"addr": "24e1d8",
+"room": 15,
+"jp": "毎日ＯＫの",
+"group": "mental",
+"refs": [
+"21a884",
+"21a8c4"
+]
+},
+"P0314": {
+"addr": "24e1e8",
+"room": 15,
+"jp": "たまに飲みたい",
+"group": "mental",
+"refs": [
+"21a88c",
+"21a890"
+]
+},
+"P0315": {
+"addr": "24e1f8",
+"room": 15,
+"jp": "出されたら飲む",
+"group": "mental",
+"refs": [
+"21a898",
+"21a89c"
+]
+},
+"P0316": {
+"addr": "24e208",
+"room": 23,
+"jp": "見たくもない",
+"group": "mental",
+"refs": [
+"21a8a4",
+"21a8a8",
+"21a8e4",
+"21a8e8"
+]
+},
+"P0317": {
+"addr": "24e220",
+"room": 31,
+"jp": "%s0は、%s4%s3%s2",
+"group": "mental",
+"refs": [
+"21a8b4",
+"21a8f4"
+]
+},
+"P0318": {
+"addr": "24e240",
+"room": 23,
+"jp": "どれくらい好き？",
+"group": "table9",
+"refs": [
+"264a00",
+"264a08"
+]
+},
+"P0319": {
+"addr": "24e258",
+"room": 23,
+"jp": "たまに食べたい",
+"group": "mental",
+"refs": [
+"21a8cc",
+"21a8d0"
+]
+},
+"P0320": {
+"addr": "24e270",
+"room": 23,
+"jp": "出されたら食べる",
+"group": "mental",
+"refs": [
+"21a8d8",
+"21a8dc"
+]
+},
+"P0321": {
+"addr": "24e288",
+"room": 7,
+"jp": "海",
+"group": "mental",
+"refs": [
+"21a900"
+]
+},
+"P0322": {
+"addr": "24e290",
+"room": 15,
+"jp": "海で採れる",
+"group": "mental",
+"refs": [
+"21a904"
+]
+},
+"P0323": {
+"addr": "24e2a0",
+"room": 7,
+"jp": "山",
+"group": "mental",
+"refs": [
+"21a90c"
+]
+},
+"P0324": {
+"addr": "24e2a8",
+"room": 15,
+"jp": "山で採れる",
+"group": "mental",
+"refs": [
+"21a910"
+]
+},
+"P0325": {
+"addr": "24e2b8",
+"room": 7,
+"jp": "畑",
+"group": "mental",
+"refs": [
+"21a918"
+]
+},
+"P0326": {
+"addr": "24e2c0",
+"room": 15,
+"jp": "畑で採れる",
+"group": "mental",
+"refs": [
+"21a91c"
+]
+},
+"P0327": {
+"addr": "24e2d0",
+"room": 15,
+"jp": "ナゾ",
+"group": "mental",
+"refs": [
+"21a924"
+]
+},
+"P0328": {
+"addr": "24e2e0",
+"room": 31,
+"jp": "どこで採れるかわからない",
+"group": "mental",
+"refs": [
+"21a928"
+]
+},
+"P0329": {
+"addr": "24e300",
+"room": 23,
+"jp": "どこで採れるの？",
+"group": "table9",
+"refs": [
+"264a10"
+]
+},
+"P0330": {
+"addr": "24e318",
+"room": 7,
+"jp": "和食",
+"group": "mental",
+"refs": [
+"21a940"
+]
+},
+"P0331": {
+"addr": "24e320",
+"room": 7,
+"jp": "和食の",
+"group": "mental",
+"refs": [
+"21a944"
+]
+},
+"P0332": {
+"addr": "24e328",
+"room": 7,
+"jp": "洋食",
+"group": "mental",
+"refs": [
+"21a94c"
+]
+},
+"P0333": {
+"addr": "24e330",
+"room": 7,
+"jp": "洋食の",
+"group": "mental",
+"refs": [
+"21a950"
+]
+},
+"P0334": {
+"addr": "24e338",
+"room": 7,
+"jp": "中華",
+"group": "mental",
+"refs": [
+"21a958"
+]
+},
+"P0335": {
+"addr": "24e340",
+"room": 7,
+"jp": "中華の",
+"group": "mental",
+"refs": [
+"21a95c"
+]
+},
+"P0336": {
+"addr": "24e348",
+"room": 15,
+"jp": "エスニック",
+"group": "mental",
+"refs": [
+"21a964"
+]
+},
+"P0337": {
+"addr": "24e358",
+"room": 15,
+"jp": "エスニックな",
+"group": "mental",
+"refs": [
+"21a968"
+]
+},
+"P0338": {
+"addr": "24e368",
+"room": 15,
+"jp": "ファストフード",
+"group": "mental",
+"refs": [
+"21a970",
+"21a974"
+]
+},
+"P0339": {
+"addr": "24e378",
+"room": 15,
+"jp": "その他定番",
+"group": "mental",
+"refs": [
+"21a97c"
+]
+},
+"P0340": {
+"addr": "24e388",
+"room": 15,
+"jp": "その他の",
+"group": "mental",
+"refs": [
+"21a980"
+]
+},
+"P0341": {
+"addr": "24e398",
+"room": 15,
+"jp": "ジャンルは？",
+"group": "table9",
+"refs": [
+"264a18"
+]
+},
+"P0342": {
+"addr": "24e3a8",
+"room": 7,
+"jp": "果汁系",
+"group": "mental",
+"refs": [
+"21a9a0",
+"21a9a4"
+]
+},
+"P0343": {
+"addr": "24e3b0",
+"room": 7,
+"jp": "炭酸系",
+"group": "mental",
+"refs": [
+"21a9ac",
+"21a9b0"
+]
+},
+"P0344": {
+"addr": "24e3b8",
+"room": 7,
+"jp": "お茶系",
+"group": "mental",
+"refs": [
+"21a9b8",
+"21a9bc"
+]
+},
+"P0345": {
+"addr": "24e3c0",
+"room": 15,
+"jp": "スポーツ飲料",
+"group": "mental",
+"refs": [
+"21a9c4"
+]
+},
+"P0346": {
+"addr": "24e3d0",
+"room": 15,
+"jp": "スポーツ飲料系",
+"group": "mental",
+"refs": [
+"21a9c8"
+]
+},
+"P0347": {
+"addr": "24e3e0",
+"room": 15,
+"jp": "アルコール系",
+"group": "mental",
+"refs": [
+"21a9d0",
+"21a9d4"
+]
+},
+"P0348": {
+"addr": "24e3f0",
+"room": 23,
+"jp": "もっとくわしく？",
+"group": "table9",
+"refs": [
+"264a20"
+]
+},
+"P0349": {
+"addr": "24e408",
+"room": 7,
+"jp": "甘い",
+"group": "mental",
+"refs": [
+"21a9f0",
+"21a9f4",
+"21aa40",
+"21aa44"
+]
+},
+"P0350": {
+"addr": "24e410",
+"room": 15,
+"jp": "しょっぱい",
+"group": "mental",
+"refs": [
+"21a9fc",
+"21aa00",
+"21aa4c",
+"21aa50"
+]
+},
+"P0351": {
+"addr": "24e420",
+"room": 7,
+"jp": "からい",
+"group": "mental",
+"refs": [
+"21aa08",
+"21aa0c",
+"21aa58",
+"21aa5c"
+]
+},
+"P0352": {
+"addr": "24e428",
+"room": 15,
+"jp": "すっぱい",
+"group": "mental",
+"refs": [
+"21aa14",
+"21aa18",
+"21aa64",
+"21aa68"
+]
+},
+"P0353": {
+"addr": "24e438",
+"room": 15,
+"jp": "ほろ苦い",
+"group": "mental",
+"refs": [
+"21aa20",
+"21aa24"
+]
+},
+"P0354": {
+"addr": "24e448",
+"room": 15,
+"jp": "どんな味？",
+"group": "table9",
+"refs": [
+"264a28",
+"264a30"
+]
+},
+"P0355": {
+"addr": "24e458",
+"room": 7,
+"jp": "ふしぎ",
+"group": "mental",
+"refs": [
+"21aa70"
+]
+},
+"P0356": {
+"addr": "24e460",
+"room": 15,
+"jp": "ふしぎな味の",
+"group": "mental",
+"refs": [
+"21aa74"
+]
+},
+"P0357": {
+"addr": "24e470",
+"room": 15,
+"jp": "菓子・デザート",
+"group": "mental",
+"refs": [
+"21aa90",
+"21aa94"
+]
+},
+"P0358": {
+"addr": "24e480",
+"room": 7,
+"jp": "飲み物",
+"group": "mental",
+"refs": [
+"21aa9c",
+"21aaa0"
+]
+},
+"P0359": {
+"addr": "24e488",
+"room": 7,
+"jp": "料理",
+"group": "mental",
+"refs": [
+"21aaa8",
+"21aaac"
+]
+},
+"P0360": {
+"addr": "24e490",
+"room": 7,
+"jp": "食材",
+"group": "mental",
+"refs": [
+"21aab4",
+"21aab8"
+]
+},
+"P0361": {
+"addr": "24e498",
+"room": 7,
+"jp": "調味料",
+"group": "mental",
+"refs": [
+"21aac0",
+"21aac4"
+]
+},
+"P0362": {
+"addr": "24e4a0",
+"room": 15,
+"jp": "どんなもの？",
+"group": "table9",
+"refs": [
+"264a38",
+"264a40"
+]
+},
+"P0363": {
+"addr": "24e4b0",
+"room": 7,
+"jp": "天体",
+"group": "mental",
+"refs": [
+"21aae0",
+"21aae4"
+]
+},
+"P0364": {
+"addr": "24e4b8",
+"room": 7,
+"jp": "物質",
+"group": "mental",
+"refs": [
+"21aaec",
+"21aaf0"
+]
+},
+"P0365": {
+"addr": "24e4c0",
+"room": 7,
+"jp": "地形",
+"group": "mental",
+"refs": [
+"21aaf8",
+"21aafc"
+]
+},
+"P0366": {
+"addr": "24e4c8",
+"room": 15,
+"jp": "自然現象",
+"group": "mental",
+"refs": [
+"21ab04",
+"21ab08"
+]
+},
+"P0367": {
+"addr": "24e4d8",
+"room": 7,
+"jp": "真理",
+"group": "mental",
+"refs": [
+"21ab10",
+"21ab14"
+]
+},
+"P0368": {
+"addr": "24e4e0",
+"room": 23,
+"jp": "%s0は、神が造った%s3",
+"group": "mental",
+"refs": [
+"21ab20"
+]
+},
+"P0369": {
+"addr": "24e4f8",
+"room": 15,
+"jp": "大切な物",
+"group": "mental",
+"refs": [
+"21ab30",
+"21ab34"
+]
+},
+"P0370": {
+"addr": "24e508",
+"room": 15,
+"jp": "いらない物",
+"group": "mental",
+"refs": [
+"21ab3c",
+"21ab40"
+]
+},
+"P0371": {
+"addr": "24e518",
+"room": 15,
+"jp": "やすらぐ物",
+"group": "mental",
+"refs": [
+"21ab48",
+"21ab4c"
+]
+},
+"P0372": {
+"addr": "24e528",
+"room": 15,
+"jp": "嫌いなもの",
+"group": "mental",
+"refs": [
+"21ab54",
+"21ab58"
+]
+},
+"P0373": {
+"addr": "24e538",
+"room": 23,
+"jp": "便利なもの",
+"group": "mental",
+"refs": [
+"21ab60",
+"21ab64"
+]
+},
+"P0374": {
+"addr": "24e550",
+"room": 47,
+"jp": "人が%s3造った%s0は、%sp三尉にとって%s4",
+"group": "mental",
+"refs": [
+"21ab70"
+]
+},
+"P0375": {
+"addr": "24e580",
+"room": 31,
+"jp": "それはあなたにとって何？",
+"group": "table9",
+"refs": [
+"264a48"
+]
+},
+"P0376": {
+"addr": "24e5a0",
+"room": 15,
+"jp": "生きのびるため",
+"group": "mental",
+"refs": [
+"21ab80",
+"21ab84"
+]
+},
+"P0377": {
+"addr": "24e5b0",
+"room": 31,
+"jp": "誰かを喜ばすため",
+"group": "mental",
+"refs": [
+"21ab8c",
+"21ab90"
+]
+},
+"P0378": {
+"addr": "24e5d0",
+"room": 23,
+"jp": "必要にせまられて",
+"group": "mental",
+"refs": [
+"21ab98",
+"21ab9c"
+]
+},
+"P0379": {
+"addr": "24e5e8",
+"room": 23,
+"jp": "ほんの思いつき",
+"group": "mental",
+"refs": [
+"21aba4"
+]
+},
+"P0380": {
+"addr": "24e600",
+"room": 23,
+"jp": "ほんの思いつきで",
+"group": "mental",
+"refs": [
+"21aba8"
+]
+},
+"P0381": {
+"addr": "24e618",
+"room": 15,
+"jp": "なぜ作ったの？",
+"group": "table9",
+"refs": [
+"264a50"
+]
+},
+"P0382": {
+"addr": "24e628",
+"room": 15,
+"jp": "人が造りし物",
+"group": "mental",
+"refs": [
+"21abc0"
+]
+},
+"P0383": {
+"addr": "24e638",
+"room": 15,
+"jp": "神が造りし物",
+"group": "mental",
+"refs": [
+"21abcc"
+]
+},
+"P0384": {
+"addr": "24e648",
+"room": 15,
+"jp": "誰が作ったの？",
+"group": "table9",
+"refs": [
+"264a58"
+]
+},
+"P0385": {
+"addr": "24e658",
+"room": 15,
+"jp": "ふわふわ",
+"group": "mental",
+"refs": [
+"21abf0",
+"21abf4"
+]
+},
+"P0386": {
+"addr": "24e668",
+"room": 15,
+"jp": "ごつごつ",
+"group": "mental",
+"refs": [
+"21abfc",
+"21ac00"
+]
+},
+"P0387": {
+"addr": "24e678",
+"room": 15,
+"jp": "ねとねと",
+"group": "mental",
+"refs": [
+"21ac08",
+"21ac0c"
+]
+},
+"P0388": {
+"addr": "24e688",
+"room": 15,
+"jp": "ぷにぷに",
+"group": "mental",
+"refs": [
+"21ac14",
+"21ac18"
+]
+},
+"P0389": {
+"addr": "24e698",
+"room": 23,
+"jp": "ちくちく",
+"group": "mental",
+"refs": [
+"21ac20",
+"21ac24"
+]
+},
+"P0390": {
+"addr": "24e6b0",
+"room": 31,
+"jp": "%s4%s0は、%s3%s5した%s2",
+"group": "mental",
+"refs": [
+"21ac30"
+]
+},
+"P0391": {
+"addr": "24e6d0",
+"room": 23,
+"jp": "どんな感じなの？",
+"group": "table9",
+"refs": [
+"264a60"
+]
+},
+"P0392": {
+"addr": "24e6e8",
+"room": 15,
+"jp": "かわいい",
+"group": "mental",
+"refs": [
+"21ac40",
+"21ac44"
+]
+},
+"P0393": {
+"addr": "24e6f8",
+"room": 7,
+"jp": "怖い",
+"group": "mental",
+"refs": [
+"21ac4c",
+"21ac50"
+]
+},
+"P0394": {
+"addr": "24e700",
+"room": 7,
+"jp": "ぶきみ",
+"group": "mental",
+"refs": [
+"21ac58"
+]
+},
+"P0395": {
+"addr": "24e708",
+"room": 15,
+"jp": "ぶきみな",
+"group": "mental",
+"refs": [
+"21ac5c"
+]
+},
+"P0396": {
+"addr": "24e718",
+"room": 15,
+"jp": "おいしい",
+"group": "mental",
+"refs": [
+"21ac70",
+"21ac74"
+]
+},
+"P0397": {
+"addr": "24e728",
+"room": 15,
+"jp": "怖くはない？",
+"group": "table9",
+"refs": [
+"264a68"
+]
+},
+"P0398": {
+"addr": "24e738",
+"room": 7,
+"jp": "陸上",
+"group": "mental",
+"refs": [
+"21ac90",
+"21ae0c"
+]
+},
+"P0399": {
+"addr": "24e740",
+"room": 15,
+"jp": "陸の上にいる",
+"group": "mental",
+"refs": [
+"21ac94"
+]
+},
+"P0400": {
+"addr": "24e750",
+"room": 7,
+"jp": "水中",
+"group": "mental",
+"refs": [
+"21ac9c",
+"21ae18"
+]
+},
+"P0401": {
+"addr": "24e758",
+"room": 15,
+"jp": "水の中にいる",
+"group": "mental",
+"refs": [
+"21aca0"
+]
+},
+"P0402": {
+"addr": "24e768",
+"room": 7,
+"jp": "空中",
+"group": "mental",
+"refs": [
+"21aca8"
+]
+},
+"P0403": {
+"addr": "24e770",
+"room": 15,
+"jp": "空を飛んでいる",
+"group": "mental",
+"refs": [
+"21acac"
+]
+},
+"P0404": {
+"addr": "24e780",
+"room": 15,
+"jp": "どこにいるの？",
+"group": "table9",
+"refs": [
+"264a70"
+]
+},
+"P0405": {
+"addr": "24e790",
+"room": 7,
+"jp": "動物",
+"group": "mental",
+"refs": [
+"21acc0",
+"21acc4"
+]
+},
+"P0406": {
+"addr": "24e798",
+"room": 7,
+"jp": "植物",
+"group": "mental",
+"refs": [
+"21accc",
+"21acd0"
+]
+},
+"P0407": {
+"addr": "24e7a0",
+"room": 7,
+"jp": "なにか",
+"group": "mental",
+"refs": [
+"21acdc"
+]
+},
+"P0408": {
+"addr": "24e7a8",
+"room": 7,
+"jp": "動物？",
+"group": "table9",
+"refs": [
+"264a78"
+]
+},
+"P0409": {
+"addr": "24e7b0",
+"room": 7,
+"jp": "が好き",
+"group": "mental",
+"refs": [
+"21acf4"
+]
+},
+"P0410": {
+"addr": "24e7b8",
+"room": 15,
+"jp": "なんとも",
+"group": "mental",
+"refs": [
+"21ad08"
+]
+},
+"P0411": {
+"addr": "24e7c8",
+"room": 15,
+"jp": "には興味がない",
+"group": "mental",
+"refs": [
+"21ad0c"
+]
+},
+"P0412": {
+"addr": "24e7d8",
+"room": 15,
+"jp": "生きる糧",
+"group": "mental",
+"refs": [
+"21ad14"
+]
+},
+"P0413": {
+"addr": "24e7e8",
+"room": 23,
+"jp": "が生きる糧",
+"group": "mental",
+"refs": [
+"21ad18"
+]
+},
+"P0414": {
+"addr": "24e800",
+"room": 31,
+"jp": "%spは、%s5%s4、%s0%s6",
+"group": "mental",
+"refs": [
+"21ad24"
+]
+},
+"P0415": {
+"addr": "24e820",
+"room": 39,
+"jp": "あなたはその人をどう思ってるの？",
+"group": "table9",
+"refs": [
+"264a80"
+]
+},
+"P0416": {
+"addr": "24e848",
+"room": 7,
+"jp": "男",
+"group": "mental",
+"refs": [
+"21ad30",
+"21b040",
+"21b044"
+]
+},
+"P0417": {
+"addr": "24e850",
+"room": 7,
+"jp": "男の",
+"group": "mental",
+"refs": [
+"21ad34"
+]
+},
+"P0418": {
+"addr": "24e858",
+"room": 7,
+"jp": "女",
+"group": "mental",
+"refs": [
+"21ad3c",
+"21b04c",
+"21b050"
+]
+},
+"P0419": {
+"addr": "24e860",
+"room": 15,
+"jp": "女の",
+"group": "mental",
+"refs": [
+"21ad40"
+]
+},
+"P0420": {
+"addr": "24e870",
+"room": 31,
+"jp": "どちらとも言えない",
+"group": "mental",
+"refs": [
+"21ad48"
+]
+},
+"P0421": {
+"addr": "24e890",
+"room": 23,
+"jp": "男でも女でもない",
+"group": "mental",
+"refs": [
+"21ad4c",
+"21b05c"
+]
+},
+"P0422": {
+"addr": "24e8a8",
+"room": 15,
+"jp": "ふたり組み",
+"group": "mental",
+"refs": [
+"21ad54"
+]
+},
+"P0423": {
+"addr": "24e8b8",
+"room": 15,
+"jp": "ふたり組みの",
+"group": "mental",
+"refs": [
+"21ad58"
+]
+},
+"P0424": {
+"addr": "24e8c8",
+"room": 15,
+"jp": "グループ",
+"group": "mental",
+"refs": [
+"21ad60"
+]
+},
+"P0425": {
+"addr": "24e8d8",
+"room": 23,
+"jp": "グループの",
+"group": "mental",
+"refs": [
+"21ad64"
+]
+},
+"P0426": {
+"addr": "24e8f0",
+"room": 23,
+"jp": "その人、男？女？",
+"group": "table9",
+"refs": [
+"264a88"
+]
+},
+"P0427": {
+"addr": "24e908",
+"room": 7,
+"jp": "俳優",
+"group": "mental",
+"refs": [
+"21ad80",
+"21ad84"
+]
+},
+"P0428": {
+"addr": "24e910",
+"room": 7,
+"jp": "歌手",
+"group": "mental",
+"refs": [
+"21ad8c",
+"21ad90"
+]
+},
+"P0429": {
+"addr": "24e918",
+"room": 15,
+"jp": "タレント",
+"group": "mental",
+"refs": [
+"21ad98",
+"21ad9c"
+]
+},
+"P0430": {
+"addr": "24e928",
+"room": 7,
+"jp": "お笑い",
+"group": "mental",
+"refs": [
+"21ada4"
+]
+},
+"P0431": {
+"addr": "24e930",
+"room": 15,
+"jp": "お笑いタレント",
+"group": "mental",
+"refs": [
+"21ada8"
+]
+},
+"P0432": {
+"addr": "24e940",
+"room": 15,
+"jp": "いろいろ",
+"group": "mental",
+"refs": [
+"21adb0"
+]
+},
+"P0433": {
+"addr": "24e950",
+"room": 15,
+"jp": "いろいろ芸能人",
+"group": "mental",
+"refs": [
+"21adb4"
+]
+},
+"P0434": {
+"addr": "24e960",
+"room": 23,
+"jp": "何をしている人？",
+"group": "table9",
+"refs": [
+"264a90"
+]
+},
+"P0435": {
+"addr": "24e978",
+"room": 7,
+"jp": "正統派",
+"group": "mental",
+"refs": [
+"21add0",
+"21add4"
+]
+},
+"P0436": {
+"addr": "24e980",
+"room": 7,
+"jp": "技巧派",
+"group": "mental",
+"refs": [
+"21addc",
+"21ade0"
+]
+},
+"P0437": {
+"addr": "24e988",
+"room": 7,
+"jp": "個性派",
+"group": "mental",
+"refs": [
+"21ade8",
+"21adec"
+]
+},
+"P0438": {
+"addr": "24e990",
+"room": 23,
+"jp": "%s5の%s0は、%s4の選手",
+"group": "mental",
+"refs": [
+"21adf8"
+]
+},
+"P0439": {
+"addr": "24e9a8",
+"room": 15,
+"jp": "どんな選手？",
+"group": "table9",
+"refs": [
+"264a98"
+]
+},
+"P0440": {
+"addr": "24e9b8",
+"room": 7,
+"jp": "格闘技",
+"group": "mental",
+"refs": [
+"21ae28"
+]
+},
+"P0441": {
+"addr": "24e9c0",
+"room": 15,
+"jp": "何のスポーツ？",
+"group": "table9",
+"refs": [
+"264aa0"
+]
+},
+"P0442": {
+"addr": "24e9d0",
+"room": 15,
+"jp": "尊敬している",
+"group": "mental",
+"refs": [
+"21ae40"
+]
+},
+"P0443": {
+"addr": "24e9e0",
+"room": 23,
+"jp": "を、尊敬している",
+"group": "mental",
+"refs": [
+"21ae44"
+]
+},
+"P0444": {
+"addr": "24e9f8",
+"room": 15,
+"jp": "興味がある",
+"group": "mental",
+"refs": [
+"21ae4c"
+]
+},
+"P0445": {
+"addr": "24ea08",
+"room": 23,
+"jp": "に、興味がある",
+"group": "mental",
+"refs": [
+"21ae50"
+]
+},
+"P0446": {
+"addr": "24ea20",
+"room": 23,
+"jp": "など、どうでもいい",
+"group": "mental",
+"refs": [
+"21ae5c"
+]
+},
+"P0447": {
+"addr": "24ea38",
+"room": 15,
+"jp": "憎んでいる",
+"group": "mental",
+"refs": [
+"21ae64"
+]
+},
+"P0448": {
+"addr": "24ea48",
+"room": 23,
+"jp": "を、憎んでいる",
+"group": "mental",
+"refs": [
+"21ae68"
+]
+},
+"P0449": {
+"addr": "24ea60",
+"room": 31,
+"jp": "%sp三尉は%s4で有名な%s0%s5",
+"group": "mental",
+"refs": [
+"21ae74"
+]
+},
+"P0450": {
+"addr": "24ea80",
+"room": 23,
+"jp": "どう思ってるの？",
+"group": "table9",
+"refs": [
+"264aa8"
+]
+},
+"P0451": {
+"addr": "24ea98",
+"room": 15,
+"jp": "発明・発見",
+"group": "mental",
+"refs": [
+"21ae80",
+"21ae84"
+]
+},
+"P0452": {
+"addr": "24eaa8",
+"room": 15,
+"jp": "福祉貢献",
+"group": "mental",
+"refs": [
+"21ae8c",
+"21ae90"
+]
+},
+"P0453": {
+"addr": "24eab8",
+"room": 7,
+"jp": "研究",
+"group": "mental",
+"refs": [
+"21ae98",
+"21ae9c"
+]
+},
+"P0454": {
+"addr": "24eac0",
+"room": 7,
+"jp": "芸術",
+"group": "mental",
+"refs": [
+"21aea4",
+"21aea8"
+]
+},
+"P0455": {
+"addr": "24eac8",
+"room": 7,
+"jp": "悪事",
+"group": "mental",
+"refs": [
+"21aeb0",
+"21aeb4"
+]
+},
+"P0456": {
+"addr": "24ead0",
+"room": 15,
+"jp": "指導力",
+"group": "mental",
+"refs": [
+"21aebc",
+"21aec0"
+]
+},
+"P0457": {
+"addr": "24eae0",
+"room": 23,
+"jp": "どうして有名なの？",
+"group": "table9",
+"refs": [
+"264ab0"
+]
+},
+"P0458": {
+"addr": "24eaf8",
+"room": 15,
+"jp": "政治・文化関係",
+"group": "mental",
+"refs": [
+"21aee0"
+]
+},
+"P0459": {
+"addr": "24eb08",
+"room": 15,
+"jp": "スポーツ選手",
+"group": "mental",
+"refs": [
+"21aeec"
+]
+},
+"P0460": {
+"addr": "24eb18",
+"room": 7,
+"jp": "芸能人",
+"group": "mental",
+"refs": [
+"21aef8"
+]
+},
+"P0461": {
+"addr": "24eb20",
+"room": 15,
+"jp": "どんな有名人？",
+"group": "table9",
+"refs": [
+"264ab8"
+]
+},
+"P0462": {
+"addr": "24eb30",
+"room": 15,
+"jp": "は、まあまあ",
+"group": "mental",
+"refs": [
+"21af20"
+]
+},
+"P0463": {
+"addr": "24eb40",
+"room": 15,
+"jp": "心の支え",
+"group": "mental",
+"refs": [
+"21af34"
+]
+},
+"P0464": {
+"addr": "24eb50",
+"room": 15,
+"jp": "が心の支え",
+"group": "mental",
+"refs": [
+"21af38"
+]
+},
+"P0465": {
+"addr": "24eb60",
+"room": 23,
+"jp": "%sp三尉は%s3の、%s0%s4",
+"group": "mental",
+"refs": [
+"21af44"
+]
+},
+"P0466": {
+"addr": "24eb78",
+"room": 15,
+"jp": "好きなのね？",
+"group": "table9",
+"refs": [
+"264ac0"
+]
+},
+"P0467": {
+"addr": "24eb88",
+"room": 7,
+"jp": "映像",
+"group": "mental",
+"refs": [
+"21af50"
+]
+},
+"P0468": {
+"addr": "24eb90",
+"room": 15,
+"jp": "映像の人気者",
+"group": "mental",
+"refs": [
+"21af54"
+]
+},
+"P0469": {
+"addr": "24eba0",
+"room": 15,
+"jp": "読み物",
+"group": "mental",
+"refs": [
+"21af5c"
+]
+},
+"P0470": {
+"addr": "24ebb0",
+"room": 23,
+"jp": "読み物の登場人物",
+"group": "mental",
+"refs": [
+"21af60"
+]
+},
+"P0471": {
+"addr": "24ebc8",
+"room": 7,
+"jp": "グッズ",
+"group": "mental",
+"refs": [
+"21af68"
+]
+},
+"P0472": {
+"addr": "24ebd0",
+"room": 31,
+"jp": "キャラクターグッズ",
+"group": "mental",
+"refs": [
+"21af6c"
+]
+},
+"P0473": {
+"addr": "24ebf0",
+"room": 23,
+"jp": "ゲームのキャラクター",
+"group": "mental",
+"refs": [
+"21af78"
+]
+},
+"P0474": {
+"addr": "24ec08",
+"room": 15,
+"jp": "何で知ったの？",
+"group": "table9",
+"refs": [
+"264ac8"
+]
+},
+"P0475": {
+"addr": "24ec18",
+"room": 7,
+"jp": "血縁",
+"group": "mental",
+"refs": [
+"21af90"
+]
+},
+"P0476": {
+"addr": "24ec20",
+"room": 15,
+"jp": "血縁関係",
+"group": "mental",
+"refs": [
+"21af94"
+]
+},
+"P0477": {
+"addr": "24ec30",
+"room": 7,
+"jp": "友人",
+"group": "mental",
+"refs": [
+"21af9c"
+]
+},
+"P0478": {
+"addr": "24ec38",
+"room": 15,
+"jp": "友人関係",
+"group": "mental",
+"refs": [
+"21afa0"
+]
+},
+"P0479": {
+"addr": "24ec48",
+"room": 7,
+"jp": "恋人",
+"group": "mental",
+"refs": [
+"21afa8"
+]
+},
+"P0480": {
+"addr": "24ec50",
+"room": 15,
+"jp": "恋人同士",
+"group": "mental",
+"refs": [
+"21afac"
+]
+},
+"P0481": {
+"addr": "24ec60",
+"room": 15,
+"jp": "仕事の付き合い",
+"group": "mental",
+"refs": [
+"21afb4"
+]
+},
+"P0482": {
+"addr": "24ec70",
+"room": 15,
+"jp": "仕事仲間",
+"group": "mental",
+"refs": [
+"21afb8"
+]
+},
+"P0483": {
+"addr": "24ec80",
+"room": 15,
+"jp": "顔見知り程度",
+"group": "mental",
+"refs": [
+"21afc0"
+]
+},
+"P0484": {
+"addr": "24ec90",
+"room": 15,
+"jp": "知り合い",
+"group": "mental",
+"refs": [
+"21afc4",
+"21b070"
+]
+},
+"P0485": {
+"addr": "24eca0",
+"room": 7,
+"jp": "敵",
+"group": "mental",
+"refs": [
+"21afcc"
+]
+},
+"P0486": {
+"addr": "24eca8",
+"room": 23,
+"jp": "敵対関係",
+"group": "mental",
+"refs": [
+"21afd0"
+]
+},
+"P0487": {
+"addr": "24ecc0",
+"room": 47,
+"jp": "%sp三尉は%s3友達の、%s4%s0さんと%s5",
+"group": "mental",
+"refs": [
+"21afdc"
+]
+},
+"P0488": {
+"addr": "24ecf0",
+"room": 31,
+"jp": "あなたとはどんな関係なの？",
+"group": "table9",
+"refs": [
+"264ad0"
+]
+},
+"P0489": {
+"addr": "24ed10",
+"room": 15,
+"jp": "やさしい",
+"group": "mental",
+"refs": [
+"21affc",
+"21b000"
+]
+},
+"P0490": {
+"addr": "24ed20",
+"room": 7,
+"jp": "面白い",
+"group": "mental",
+"refs": [
+"21b008",
+"21b00c"
+]
+},
+"P0491": {
+"addr": "24ed28",
+"room": 15,
+"jp": "いじわる",
+"group": "mental",
+"refs": [
+"21b014"
+]
+},
+"P0492": {
+"addr": "24ed38",
+"room": 15,
+"jp": "いじわるな",
+"group": "mental",
+"refs": [
+"21b018"
+]
+},
+"P0493": {
+"addr": "24ed48",
+"room": 7,
+"jp": "変な人",
+"group": "mental",
+"refs": [
+"21b020"
+]
+},
+"P0494": {
+"addr": "24ed50",
+"room": 7,
+"jp": "変な",
+"group": "mental",
+"refs": [
+"21b024"
+]
+},
+"P0495": {
+"addr": "24ed58",
+"room": 15,
+"jp": "どんな人？",
+"group": "table9",
+"refs": [
+"264ad8"
+]
+},
+"P0496": {
+"addr": "24ed68",
+"room": 23,
+"jp": "どちらでもない",
+"group": "mental",
+"refs": [
+"21b058"
+]
+},
+"P0497": {
+"addr": "24ed80",
+"room": 23,
+"jp": "男の人？女の人？",
+"group": "table9",
+"refs": [
+"264ae0"
+]
+},
+"P0498": {
+"addr": "24ed98",
+"room": 15,
+"jp": "キャラクター",
+"group": "mental",
+"refs": [
+"21b07c"
+]
+},
+"P0499": {
+"addr": "24eda8",
+"room": 7,
+"jp": "有名人",
+"group": "mental",
+"refs": [
+"21b088"
+]
+},
+"P0500": {
+"addr": "24edb0",
+"room": 31,
+"jp": "その人はあなたにとって何？",
+"group": "table9",
+"refs": [
+"264ae8"
+]
+},
+"P0501": {
+"addr": "24edd0",
+"room": 15,
+"jp": "人の名前",
+"group": "mental",
+"refs": [
+"21b0a0"
+]
+},
+"P0502": {
+"addr": "24ede0",
+"room": 7,
+"jp": "生き物",
+"group": "mental",
+"refs": [
+"21b0ac"
+]
+},
+"P0503": {
+"addr": "24ede8",
+"room": 15,
+"jp": "物の名前",
+"group": "mental",
+"refs": [
+"21b0b8"
+]
+},
+"P0504": {
+"addr": "24edf8",
+"room": 7,
+"jp": "食べ物",
+"group": "mental",
+"refs": [
+"21b0c4"
+]
+},
+"P0505": {
+"addr": "24ee00",
+"room": 7,
+"jp": "場所",
+"group": "mental",
+"refs": [
+"21b0d0"
+]
+},
+"P0506": {
+"addr": "24ee08",
+"room": 7,
+"jp": "趣味",
+"group": "mental",
+"refs": [
+"21b0dc"
+]
+},
+"P0507": {
+"addr": "24ee10",
+"room": 7,
+"jp": "心と体",
+"group": "mental",
+"refs": [
+"21b0e8"
+]
+},
+"P0508": {
+"addr": "24ee18",
+"room": 15,
+"jp": "社会生活",
+"group": "mental",
+"refs": [
+"21b0f4"
+]
+},
+"P0509": {
+"addr": "24ee28",
+"room": 15,
+"jp": "って何？・・・",
+"group": "table9",
+"refs": [
+"264af0"
+]
+},
+"P0515": {
+"addr": "24f190",
+"room": 159,
+"jp": "メモリーカード(PS2)をチェックして\nいます。\n\"PlayStation 2\"本体の電源OFFやリセット、メモリーカード(PS2)やコントローラの抜き差しを行わないで下さい。",
+"group": "memcard",
+"refs": [
+"24f998"
+]
+},
+"P0516": {
+"addr": "24f230",
+"room": 127,
+"jp": "MEMORY CARD 差込口1にメモリー\nカード(PS2)が差し込まれていません。メモリーカード(PS2)をMEMORY CARD\n差込口1に差し込んで下さい。",
+"group": "memcard",
+"refs": [
+"24f9a4"
+]
+},
+"P0517": {
+"addr": "24f2b0",
+"room": 223,
+"jp": "MEMORY CARD 差込口1にメモリー\nカード(PS2)が差し込まれていません。新世紀エヴァンゲリオン綾波育成計画withアスカ補完計画のプレイデータを保存するには、メモリーカード(PS2)が必要です。\nこのまま続けてよろしいですか？",
+"group": "memcard",
+"refs": [
+"24f9b0"
+]
+},
+"P0518": {
+"addr": "24f390",
+"room": 175,
+"jp": "MEMORY CARD 差込口1のメモリー\nカード(PS2)は空き容量が不足しています。 \nセーブデータを作成するには６０ＫＢ以上の空き容量が必要です。\nこのまま続けてよろしいですか？",
+"group": "memcard",
+"refs": [
+"24f9bc"
+]
+},
+"P0519": {
+"addr": "24f440",
+"room": 143,
+"jp": "MEMORY CARD 差込口1のメモリー\nカード(PS2)は空き容量が不足しています。 \nセーブデータを作成するには６０ＫＢ以上の空き容量が必要です。\n",
+"group": "memcard",
+"refs": [
+"24f9c8"
+]
+},
+"P0520": {
+"addr": "24f4d0",
+"room": 111,
+"jp": "MEMORY CARD 差込口1のメモリー\nカード(PS2)はフォーマットされていません。\nフォーマットをしてよろしいですか？",
+"group": "memcard",
+"refs": [
+"24f9d4"
+]
+},
+"P0521": {
+"addr": "24f540",
+"room": 175,
+"jp": "MEMORY CARD 差込口1のメモリー\nカード(PS2)をフォーマットしています。\"PlayStation 2\"本体の電源OFFやリセット、メモリーカード(PS2)やコントローラの抜き差しを行わないで下さい。",
+"group": "memcard",
+"refs": [
+"24f9e0"
+]
+},
+"P0522": {
+"addr": "24f5f0",
+"room": 31,
+"jp": "フォーマットに失敗しました。",
+"group": "memcard",
+"refs": [
+"24f9ec"
+]
+},
+"P0523": {
+"addr": "24f610",
+"room": 79,
+"jp": "以前のプレイデータが存在しています。\n上書きしてもよろしいですか？",
+"group": "memcard",
+"refs": [
+"24f9f8"
+]
+},
+"P0524": {
+"addr": "24f660",
+"room": 31,
+"jp": "セーブします。よろしいですか？",
+"group": "memcard",
+"refs": [
+"24fa04"
+]
+},
+"P0525": {
+"addr": "24f680",
+"room": 127,
+"jp": "セーブ中です。\n\"PlayStation 2\"本体の電源OFFやリセット、メモリーカード(PS2)やコントローラの抜き差しを行わないで下さい。",
+"group": "memcard",
+"refs": [
+"24fa10"
+]
+},
+"P0526": {
+"addr": "24f700",
+"room": 31,
+"jp": "セーブが終了しました。",
+"group": "memcard",
+"refs": [
+"24fa1c"
+]
+},
+"P0527": {
+"addr": "24f720",
+"room": 31,
+"jp": "セーブに失敗しました。",
+"group": "memcard",
+"refs": [
+"24fa28"
+]
+},
+"P0528": {
+"addr": "24f740",
+"room": 31,
+"jp": "ロードします。よろしいですか？",
+"group": "memcard",
+"refs": [
+"24fa34"
+]
+},
+"P0529": {
+"addr": "24f760",
+"room": 127,
+"jp": "ロード中です。\"PlayStation 2\"本体の電源OFFやリセット、メモリーカード(PS2)やコントローラの抜き差しを行わないで下さい。",
+"group": "memcard",
+"refs": [
+"24fa40"
+]
+},
+"P0530": {
+"addr": "24f7e0",
+"room": 31,
+"jp": "ロードが終了しました。",
+"group": "memcard",
+"refs": [
+"24fa4c"
+]
+},
+"P0531": {
+"addr": "24f800",
+"room": 31,
+"jp": "ロードに失敗しました。",
+"group": "memcard",
+"refs": [
+"24fa58"
+]
+},
+"P0532": {
+"addr": "24f820",
+"room": 31,
+"jp": "該当するデータではありません。",
+"group": "memcard",
+"refs": [
+"24fa64"
+]
+},
+"P0533": {
+"addr": "24f840",
+"room": 63,
+"jp": "システムファイルをロードします。\nよろしいですか？",
+"group": "memcard",
+"refs": [
+"24fa70"
+]
+},
+"P0534": {
+"addr": "24f880",
+"room": 143,
+"jp": "システムファイルをロード中です。\n\"PlayStation 2\"本体の電源OFFやリセット、メモリーカード(PS2)やコントローラの抜き差しを行わないで下さい。",
+"group": "memcard",
+"refs": [
+"24fa7c"
+]
+},
+"P0535": {
+"addr": "24f910",
+"room": 47,
+"jp": "システムファイルのロードが終了しました。",
+"group": "memcard",
+"refs": [
+"24fa88"
+]
+},
+"P0536": {
+"addr": "24f940",
+"room": 47,
+"jp": "システムファイルのロードに失敗しました。",
+"group": "memcard",
+"refs": [
+"24fa94"
+]
+},
+"P0537": {
+"addr": "24f970",
+"room": 31,
+"jp": "システムファイルがありません。",
+"group": "memcard",
+"refs": [
+"24faa0"
+]
+},
+"P0553": {
+"addr": "2508d8",
+"room": 7,
+"jp": "運動靴",
+"group": "items",
+"refs": [
+"21b444",
+"21b448"
+]
+},
+"P0554": {
+"addr": "2508e0",
+"room": 55,
+"jp": "やわらかい履き心地で\n足首までしっかり守る\n運動靴",
+"group": "items",
+"refs": [
+"21b44c"
+]
+},
+"P0555": {
+"addr": "250918",
+"room": 7,
+"jp": "革靴",
+"group": "items",
+"refs": [
+"21b460",
+"21b464"
+]
+},
+"P0556": {
+"addr": "250920",
+"room": 31,
+"jp": "オーソドックスな\n茶色の革靴",
+"group": "items",
+"refs": [
+"21b468"
+]
+},
+"P0557": {
+"addr": "250940",
+"room": 15,
+"jp": "パンプス",
+"group": "items",
+"refs": [
+"21b47c",
+"21b480"
+]
+},
+"P0558": {
+"addr": "250950",
+"room": 31,
+"jp": "リボンがついた\nかわいいパンプス",
+"group": "items",
+"refs": [
+"21b484"
+]
+},
+"P0559": {
+"addr": "250970",
+"room": 15,
+"jp": "ハイヒール",
+"group": "items",
+"refs": [
+"21b498",
+"21b49c"
+]
+},
+"P0560": {
+"addr": "250980",
+"room": 47,
+"jp": "ヒール高さ10ｃｍ\n黒エナメルの\nハイヒール",
+"group": "items",
+"refs": [
+"21b4a0"
+]
+},
+"P0561": {
+"addr": "2509b0",
+"room": 15,
+"jp": "鉄ゲタ",
+"group": "items",
+"refs": [
+"21b4b4",
+"21b4b8"
+]
+},
+"P0562": {
+"addr": "2509c0",
+"room": 55,
+"jp": "重さに耐えてこそ\n根性がつくといわれる\n伝説の履き物",
+"group": "items",
+"refs": [
+"21b4bc"
+]
+},
+"P0563": {
+"addr": "2509f8",
+"room": 23,
+"jp": "スリッパ",
+"group": "items",
+"refs": [
+"21b4d0",
+"21b4d4"
+]
+},
+"P0564": {
+"addr": "250a10",
+"room": 47,
+"jp": "刺繍がかわいい\n布製スリッパ\n丸洗いできて便利",
+"group": "items",
+"refs": [
+"21b4d8"
+]
+},
+"P0565": {
+"addr": "250a40",
+"room": 15,
+"jp": "参考書",
+"group": "items",
+"refs": [
+"21b4ec"
+]
+},
+"P0566": {
+"addr": "250a50",
+"room": 31,
+"jp": "むりむり解ける\n予想問題１００",
+"group": "items",
+"refs": [
+"21b4f0"
+]
+},
+"P0567": {
+"addr": "250a70",
+"room": 39,
+"jp": "中学２年生の教科書に\n完全対応の参考書",
+"group": "items",
+"refs": [
+"21b4f4"
+]
+},
+"P0568": {
+"addr": "250a98",
+"room": 7,
+"jp": "詩集",
+"group": "items",
+"refs": [
+"21b508",
+"21b50c"
+]
+},
+"P0569": {
+"addr": "250aa0",
+"room": 39,
+"jp": "世界各地の古典と\n絵画を集めた美しい本",
+"group": "items",
+"refs": [
+"21b510"
+]
+},
+"P0570": {
+"addr": "250ac8",
+"room": 7,
+"jp": "小説",
+"group": "items",
+"refs": [
+"21b524"
+]
+},
+"P0571": {
+"addr": "250ad0",
+"room": 31,
+"jp": "蒼きグル\n　怒涛の急転編",
+"group": "items",
+"refs": [
+"21b528"
+]
+},
+"P0572": {
+"addr": "250af0",
+"room": 31,
+"jp": "手軽に読める\n文庫サイズの小説",
+"group": "items",
+"refs": [
+"21b52c"
+]
+},
+"P0573": {
+"addr": "250b10",
+"room": 15,
+"jp": "マナーブック",
+"group": "items",
+"refs": [
+"21b540"
+]
+},
+"P0574": {
+"addr": "250b20",
+"room": 31,
+"jp": "やさしい\nテーブルマナー",
+"group": "items",
+"refs": [
+"21b544"
+]
+},
+"P0575": {
+"addr": "250b40",
+"room": 31,
+"jp": "基本のマナーが\n全て学べる教科書",
+"group": "items",
+"refs": [
+"21b548"
+]
+},
+"P0576": {
+"addr": "250b60",
+"room": 7,
+"jp": "マンガ",
+"group": "items",
+"refs": [
+"21b55c"
+]
+},
+"P0578": {
+"addr": "250b80",
+"room": 31,
+"jp": "少年α連載の\n人気マンガの単行本",
+"group": "items",
+"refs": [
+"21b564"
+]
+},
+"P0579": {
+"addr": "250ba0",
+"room": 15,
+"jp": "情報誌",
+"group": "items",
+"refs": [
+"21b578"
+]
+},
+"P0581": {
+"addr": "250bd0",
+"room": 47,
+"jp": "第三新東京市内の\n映画館情報を満載した\n情報誌",
+"group": "items",
+"refs": [
+"21b580"
+]
+},
+"P0582": {
+"addr": "250c00",
+"room": 15,
+"jp": "クラシックＣＤ",
+"group": "items",
+"refs": [
+"21b594"
+]
+},
+"P0583": {
+"addr": "250c10",
+"room": 31,
+"jp": "静かなる\n音楽の夕べ",
+"group": "items",
+"refs": [
+"21b598"
+]
+},
+"P0584": {
+"addr": "250c30",
+"room": 31,
+"jp": "伝統的な\nクラシック音楽ＣＤ",
+"group": "items",
+"refs": [
+"21b59c"
+]
+},
+"P0585": {
+"addr": "250c50",
+"room": 15,
+"jp": "ポップスＣＤ",
+"group": "items",
+"refs": [
+"21b5b0"
+]
+},
+"P0587": {
+"addr": "250c70",
+"room": 39,
+"jp": "最近ヒットチャート曲を\n集めたＣＤ",
+"group": "items",
+"refs": [
+"21b5b8"
+]
+},
+"P0588": {
+"addr": "250c98",
+"room": 23,
+"jp": "ヘビメタＣＤ",
+"group": "items",
+"refs": [
+"21b5cc"
+]
+},
+"P0590": {
+"addr": "250cd0",
+"room": 47,
+"jp": "人気グループの\nヘビーメタル曲を集めた\nＣＤ",
+"group": "items",
+"refs": [
+"21b5d4"
+]
+},
+"P0591": {
+"addr": "250d00",
+"room": 15,
+"jp": "いやし系ＣＤ",
+"group": "items",
+"refs": [
+"21b5e8"
+]
+},
+"P0592": {
+"addr": "250d10",
+"room": 15,
+"jp": "癒しのα波",
+"group": "items",
+"refs": [
+"21b5ec"
+]
+},
+"P0593": {
+"addr": "250d20",
+"room": 39,
+"jp": "α波でリラックス\nいやし系音楽ＣＤ",
+"group": "items",
+"refs": [
+"21b5f0"
+]
+},
+"P0594": {
+"addr": "250d48",
+"room": 7,
+"jp": "香水",
+"group": "items",
+"refs": [
+"21b604",
+"21b608"
+]
+},
+"P0595": {
+"addr": "250d50",
+"room": 55,
+"jp": "バラとジャスミンの\n甘いフローラルの\nオーデコロン",
+"group": "items",
+"refs": [
+"21b60c"
+]
+},
+"P0596": {
+"addr": "250d88",
+"room": 23,
+"jp": "アクセサリー",
+"group": "items",
+"refs": [
+"21b620",
+"21b624"
+]
+},
+"P0597": {
+"addr": "250da0",
+"room": 39,
+"jp": "大小のグラスビーズを\n使ったネックレス",
+"group": "items",
+"refs": [
+"21b628"
+]
+},
+"P0598": {
+"addr": "250dc8",
+"room": 23,
+"jp": "マグカップ",
+"group": "items",
+"refs": [
+"21b63c",
+"21b640"
+]
+},
+"P0599": {
+"addr": "250de0",
+"room": 55,
+"jp": "飲み物がたっぷり入る\n大きめの普段使いの\nマグカップ",
+"group": "items",
+"refs": [
+"21b644"
+]
+},
+"P0600": {
+"addr": "250e18",
+"room": 23,
+"jp": "ティーカップ",
+"group": "items",
+"refs": [
+"21b658",
+"21b65c"
+]
+},
+"P0601": {
+"addr": "250e30",
+"room": 47,
+"jp": "薄い陶磁器のきれいな\nティーカップ",
+"group": "items",
+"refs": [
+"21b660"
+]
+},
+"P0602": {
+"addr": "250e60",
+"room": 31,
+"jp": "ブレンドコーヒー",
+"group": "items",
+"refs": [
+"21b674",
+"21b678"
+]
+},
+"P0603": {
+"addr": "250e80",
+"room": 55,
+"jp": "良質の豆を一杯づつ\nていねいにドリップした\nコーヒー",
+"group": "items",
+"refs": [
+"21b67c"
+]
+},
+"P0604": {
+"addr": "250eb8",
+"room": 23,
+"jp": "クリームソーダ",
+"group": "items",
+"refs": [
+"21b690"
+]
+},
+"P0605": {
+"addr": "250ed0",
+"room": 31,
+"jp": "メロン\nクリームソーダ",
+"group": "items",
+"refs": [
+"21b694"
+]
+},
+"P0606": {
+"addr": "250ef0",
+"room": 55,
+"jp": "メロンソーダに\n自家製アイスクリームを\nトッピング",
+"group": "items",
+"refs": [
+"21b698"
+]
+},
+"P0607": {
+"addr": "250f28",
+"room": 7,
+"jp": "ケーキ",
+"group": "items",
+"refs": [
+"21b6ac"
+]
+},
+"P0608": {
+"addr": "250f30",
+"room": 31,
+"jp": "マロンクリーム\nシャルロット",
+"group": "items",
+"refs": [
+"21b6b0"
+]
+},
+"P0609": {
+"addr": "250f50",
+"room": 55,
+"jp": "新鮮なクリームが\nいっぱいの甘さを控えた\n自家製ケーキ",
+"group": "items",
+"refs": [
+"21b6b4"
+]
+},
+"P0610": {
+"addr": "250f88",
+"room": 7,
+"jp": "パフェ",
+"group": "items",
+"refs": [
+"21b6c8"
+]
+},
+"P0611": {
+"addr": "250f90",
+"room": 31,
+"jp": "チョコレート\nパフェ",
+"group": "items",
+"refs": [
+"21b6cc"
+]
+},
+"P0612": {
+"addr": "250fb0",
+"room": 55,
+"jp": "チョコレートとイチゴが\nいっぱいの甘い甘い\nパフェ",
+"group": "items",
+"refs": [
+"21b6d0"
+]
+},
+"P0613": {
+"addr": "250fe8",
+"room": 7,
+"jp": "サラダ",
+"group": "items",
+"refs": [
+"21b6e4"
+]
+},
+"P0614": {
+"addr": "250ff0",
+"room": 31,
+"jp": "有機野菜の\nポテトサラダ",
+"group": "items",
+"refs": [
+"21b6e8"
+]
+},
+"P0615": {
+"addr": "251010",
+"room": 47,
+"jp": "無農薬有機栽培の野菜で\n作ったポテトサラダ",
+"group": "items",
+"refs": [
+"21b6ec"
+]
+},
+"P0616": {
+"addr": "251040",
+"room": 15,
+"jp": "フライドポテト",
+"group": "items",
+"refs": [
+"21b700",
+"21b704"
+]
+},
+"P0617": {
+"addr": "251050",
+"room": 39,
+"jp": "カラッと揚げ立ての\nフライドポテト",
+"group": "items",
+"refs": [
+"21b708"
+]
+},
+"P0618": {
+"addr": "251078",
+"room": 23,
+"jp": "オムレツ",
+"group": "items",
+"refs": [
+"21b71c"
+]
+},
+"P0619": {
+"addr": "251090",
+"room": 31,
+"jp": "プレーンオムレツ",
+"group": "items",
+"refs": [
+"21b720"
+]
+},
+"P0620": {
+"addr": "2510b0",
+"room": 39,
+"jp": "新鮮な卵で作った\nプレーンオムレツ",
+"group": "items",
+"refs": [
+"21b724"
+]
+},
+"P0621": {
+"addr": "2510d8",
+"room": 15,
+"jp": "グラタン",
+"group": "items",
+"refs": [
+"21b738"
+]
+},
+"P0622": {
+"addr": "2510e8",
+"room": 23,
+"jp": "ポテトグラタン",
+"group": "items",
+"refs": [
+"21b73c"
+]
+},
+"P0623": {
+"addr": "251100",
+"room": 63,
+"jp": "ポテトとマカロニの\nクリーミーなグラタン\nお子様にも大人気",
+"group": "items",
+"refs": [
+"21b740"
+]
+},
+"P0624": {
+"addr": "251140",
+"room": 15,
+"jp": "豆腐ハンバーグ",
+"group": "items",
+"refs": [
+"21b754",
+"21b758"
+]
+},
+"P0625": {
+"addr": "251150",
+"room": 63,
+"jp": "豆腐メインのあっさり\n仕立て　栄養満点で\nカロリーもひかえめ",
+"group": "items",
+"refs": [
+"21b75c"
+]
+},
+"P0626": {
+"addr": "251190",
+"room": 15,
+"jp": "ピザ",
+"group": "items",
+"refs": [
+"21b770",
+"21b774"
+]
+},
+"P0627": {
+"addr": "2511a0",
+"room": 55,
+"jp": "ボリュームがたっぷりの\nピザ　鮮やかな彩りが\n女性に人気",
+"group": "items",
+"refs": [
+"21b778"
+]
+},
+"P0628": {
+"addr": "2511d8",
+"room": 23,
+"jp": "ラーメン",
+"group": "items",
+"refs": [
+"21b78c"
+]
+},
+"P0629": {
+"addr": "2511f0",
+"room": 31,
+"jp": "チャーシューメン",
+"group": "items",
+"refs": [
+"21b790"
+]
+},
+"P0630": {
+"addr": "251210",
+"room": 39,
+"jp": "チャーシューたっぷり\n醤油ラーメン",
+"group": "items",
+"refs": [
+"21b794"
+]
+},
+"P0631": {
+"addr": "251238",
+"room": 15,
+"jp": "スナック菓子",
+"group": "items",
+"refs": [
+"21b7a8"
+]
+},
+"P0632": {
+"addr": "251248",
+"room": 23,
+"jp": "ボテトチッブ",
+"group": "items",
+"refs": [
+"21b7ac"
+]
+},
+"P0633": {
+"addr": "251260",
+"room": 31,
+"jp": "じゃがいもを揚げた\nスナック菓子",
+"group": "items",
+"refs": [
+"21b7b0"
+]
+},
+"P0634": {
+"addr": "251280",
+"room": 15,
+"jp": "ジュース",
+"group": "items",
+"refs": [
+"21b7c4",
+"21b7c8"
+]
+},
+"P0635": {
+"addr": "251290",
+"room": 31,
+"jp": "冷たい缶入り\n炭酸清涼飲料",
+"group": "items",
+"refs": [
+"21b7cc"
+]
+},
+"P0636": {
+"addr": "2512b0",
+"room": 15,
+"jp": "お茶",
+"group": "items",
+"refs": [
+"21b7e0",
+"21b7e4"
+]
+},
+"P0637": {
+"addr": "2512c0",
+"room": 31,
+"jp": "カロリーゼロの\n冷たいお茶",
+"group": "items",
+"refs": [
+"21b7e8"
+]
+},
+"P0638": {
+"addr": "2512e0",
+"room": 15,
+"jp": "プロテイン",
+"group": "items",
+"refs": [
+"21b7fc"
+]
+},
+"P0640": {
+"addr": "251300",
+"room": 23,
+"jp": "体力増強効果がある粉薬",
+"group": "items",
+"refs": [
+"21b804"
+]
+},
+"P0641": {
+"addr": "251318",
+"room": 23,
+"jp": "総合ビタミン剤",
+"group": "items",
+"refs": [
+"21b818"
+]
+},
+"P0642": {
+"addr": "251330",
+"room": 31,
+"jp": "ビタミンＺ　ＥＸ",
+"group": "items",
+"refs": [
+"21b81c"
+]
+},
+"P0643": {
+"addr": "251350",
+"room": 31,
+"jp": "精神力を高める効果が\nある錠剤",
+"group": "items",
+"refs": [
+"21b820"
+]
+},
+"P0644": {
+"addr": "251370",
+"room": 15,
+"jp": "ビタミンＣ",
+"group": "items",
+"refs": [
+"21b834"
+]
+},
+"P0646": {
+"addr": "2513a0",
+"room": 39,
+"jp": "肌のツヤが良くなる\nコラーゲン配合の錠剤",
+"group": "items",
+"refs": [
+"21b83c"
+]
+},
+"P0647": {
+"addr": "2513c8",
+"room": 7,
+"jp": "栄養剤",
+"group": "items",
+"refs": [
+"21b850"
+]
+},
+"P0649": {
+"addr": "2513e0",
+"room": 31,
+"jp": "疲労回復効果がある\nドリンク剤",
+"group": "items",
+"refs": [
+"21b858"
+]
+},
+"P0650": {
+"addr": "251400",
+"room": 15,
+"jp": "ＤＨＡ",
+"group": "items",
+"refs": [
+"21b86c"
+]
+},
+"P0652": {
+"addr": "251430",
+"room": 31,
+"jp": "記憶力を高める効果の\nドリンク剤",
+"group": "items",
+"refs": [
+"21b874"
+]
+},
+"P0653": {
+"addr": "251450",
+"room": 15,
+"jp": "ハーブティー",
+"group": "items",
+"refs": [
+"21b888"
+]
+},
+"P0654": {
+"addr": "251460",
+"room": 31,
+"jp": "カモミール\nブレンド",
+"group": "items",
+"refs": [
+"21b88c"
+]
+},
+"P0655": {
+"addr": "251480",
+"room": 39,
+"jp": "リラクゼーション効果の\nあるハーブティー",
+"group": "items",
+"refs": [
+"21b890"
+]
+},
+"P0656": {
+"addr": "2514a8",
+"room": 23,
+"jp": "同人誌カタログ",
+"group": "items",
+"refs": [
+"21b8a4",
+"21b8c0"
+]
+},
+"P0657": {
+"addr": "2514c0",
+"room": 31,
+"jp": "コミック\n　マーケット８５",
+"group": "items",
+"refs": [
+"21b8a8"
+]
+},
+"P0658": {
+"addr": "2514e0",
+"room": 47,
+"jp": "コミックマーケット８５\nの専用カタログ",
+"group": "items",
+"refs": [
+"21b8ac"
+]
+},
+"P0659": {
+"addr": "251510",
+"room": 31,
+"jp": "コミック\n　マーケット８６",
+"group": "items",
+"refs": [
+"21b8c4"
+]
+},
+"P0660": {
+"addr": "251530",
+"room": 39,
+"jp": "コミックマーケット８６\nの専用カタログ",
+"group": "items",
+"refs": [
+"21b8c8"
+]
+},
+"P0661": {
+"addr": "251558",
+"room": 23,
+"jp": "ガレージキット",
+"group": "items",
+"refs": [
+"21b8dc"
+]
+},
+"P0662": {
+"addr": "251570",
+"room": 31,
+"jp": "限定\nガレージキット",
+"group": "items",
+"refs": [
+"21b8e0"
+]
+},
+"P0663": {
+"addr": "251590",
+"room": 31,
+"jp": "メイドコマンドー☆\nフィギュア",
+"group": "items",
+"refs": [
+"21b8e4"
+]
+},
+"P0664": {
+"addr": "2515b0",
+"room": 7,
+"jp": "セル画",
+"group": "items",
+"refs": [
+"21b8f8"
+]
+},
+"P0665": {
+"addr": "2515b8",
+"room": 23,
+"jp": "限定セル画",
+"group": "items",
+"refs": [
+"21b8fc"
+]
+},
+"P0666": {
+"addr": "2515d0",
+"room": 47,
+"jp": "チャイニーズエンジェル\n鈴々劇場版使用セル画",
+"group": "items",
+"refs": [
+"21b900"
+]
+},
+"P0667": {
+"addr": "251600",
+"room": 15,
+"jp": "プラモデル",
+"group": "items",
+"refs": [
+"21b914"
+]
+},
+"P0668": {
+"addr": "251610",
+"room": 31,
+"jp": "１／７２ scale\nGitroen",
+"group": "items",
+"refs": [
+"21b918"
+]
+},
+"P0669": {
+"addr": "251630",
+"room": 31,
+"jp": "人気車種の限定生産\nプラモデル",
+"group": "items",
+"refs": [
+"21b91c"
+]
+},
+"P0670": {
+"addr": "251650",
+"room": 15,
+"jp": "着せ替え人形",
+"group": "items",
+"refs": [
+"21b930"
+]
+},
+"P0671": {
+"addr": "251660",
+"room": 31,
+"jp": "Ｍｅｌｍｙ\n限定看護婦キット",
+"group": "items",
+"refs": [
+"21b934"
+]
+},
+"P0672": {
+"addr": "251680",
+"room": 55,
+"jp": "着せ替え人形とドレス\n限定生産の\n看護婦バージョン",
+"group": "items",
+"refs": [
+"21b938"
+]
+},
+"P0674": {
+"addr": "2516d0",
+"room": 31,
+"jp": "アニメイト\nＮＥＷＳ",
+"group": "items",
+"refs": [
+"21b950"
+]
+},
+"P0675": {
+"addr": "2516f0",
+"room": 63,
+"jp": "アニメと限定商品情報を\n掲載したアニメショップ\nのニュースチラシ",
+"group": "items",
+"refs": [
+"21b954"
+]
+},
+"P0676": {
+"addr": "251730",
+"room": 15,
+"jp": "女性向同人誌１",
+"group": "items",
+"refs": [
+"21b968"
+]
+},
+"P0678": {
+"addr": "251760",
+"room": 47,
+"jp": "オリジナル創作のハード系\nやおいサークルの同人誌",
+"group": "items",
+"refs": [
+"21b970"
+]
+},
+"P0679": {
+"addr": "251790",
+"room": 15,
+"jp": "女性向同人誌２",
+"group": "items",
+"refs": [
+"21b984"
+]
+},
+"P0680": {
+"addr": "2517a0",
+"room": 31,
+"jp": "チェリー×\nチェリー",
+"group": "items",
+"refs": [
+"21b988"
+]
+},
+"P0681": {
+"addr": "2517c0",
+"room": 39,
+"jp": "アニメキャラ限定やおい\nサークルの同人誌",
+"group": "items",
+"refs": [
+"21b98c"
+]
+},
+"P0682": {
+"addr": "2517e8",
+"room": 15,
+"jp": "女性向同人誌３",
+"group": "items",
+"refs": [
+"21b9a0"
+]
+},
+"P0683": {
+"addr": "2517f8",
+"room": 23,
+"jp": "うらうら",
+"group": "items",
+"refs": [
+"21b9a4"
+]
+},
+"P0684": {
+"addr": "251810",
+"room": 63,
+"jp": "人気コミックの\nキャラクターを集めた\nやおいサークル同人誌",
+"group": "items",
+"refs": [
+"21b9a8"
+]
+},
+"P0685": {
+"addr": "251850",
+"room": 15,
+"jp": "女性向同人誌４",
+"group": "items",
+"refs": [
+"21b9bc"
+]
+},
+"P0686": {
+"addr": "251860",
+"room": 15,
+"jp": "×○×",
+"group": "items",
+"refs": [
+"21b9c0"
+]
+},
+"P0687": {
+"addr": "251870",
+"room": 63,
+"jp": "ほのぼの系のアニメ\nキャラクターを集めた\nやおいサークル同人誌",
+"group": "items",
+"refs": [
+"21b9c4"
+]
+},
+"P0688": {
+"addr": "2518b0",
+"room": 15,
+"jp": "女性向同人誌５",
+"group": "items",
+"refs": [
+"21b9d8"
+]
+},
+"P0689": {
+"addr": "2518c0",
+"room": 15,
+"jp": "桃栗三年柿八年",
+"group": "items",
+"refs": [
+"21b9dc"
+]
+},
+"P0690": {
+"addr": "2518d0",
+"room": 55,
+"jp": "歴史の実在人物を中心に\n扱ったやおいサークル\n同人誌",
+"group": "items",
+"refs": [
+"21b9e0"
+]
+},
+"P0691": {
+"addr": "251908",
+"room": 15,
+"jp": "男性向同人誌１",
+"group": "items",
+"refs": [
+"21b9f4"
+]
+},
+"P0692": {
+"addr": "251918",
+"room": 23,
+"jp": "みんとミルキィ",
+"group": "items",
+"refs": [
+"21b9f8"
+]
+},
+"P0693": {
+"addr": "251930",
+"room": 63,
+"jp": "カワイイ系キャラクター\nを専門に扱うサークルの\n人気同人誌",
+"group": "items",
+"refs": [
+"21b9fc"
+]
+},
+"P0694": {
+"addr": "251970",
+"room": 15,
+"jp": "男性向同人誌２",
+"group": "items",
+"refs": [
+"21ba10"
+]
+},
+"P0695": {
+"addr": "251980",
+"room": 15,
+"jp": "少女幻想Ⅲ",
+"group": "items",
+"refs": [
+"21ba14"
+]
+},
+"P0696": {
+"addr": "251990",
+"room": 47,
+"jp": "ハードな描写がうりの\n人気サークルの同人誌",
+"group": "items",
+"refs": [
+"21ba18"
+]
+},
+"P0697": {
+"addr": "2519c0",
+"room": 15,
+"jp": "男性向同人誌３",
+"group": "items",
+"refs": [
+"21ba2c"
+]
+},
+"P0699": {
+"addr": "2519e0",
+"room": 63,
+"jp": "毎回長蛇の列が出来る\n人気サークルのカワイイ\n系専門同人誌",
+"group": "items",
+"refs": [
+"21ba34"
+]
+},
+"P0700": {
+"addr": "251a20",
+"room": 15,
+"jp": "男性向同人誌４",
+"group": "items",
+"refs": [
+"21ba48"
+]
+},
+"P0701": {
+"addr": "251a30",
+"room": 15,
+"jp": "メイド地獄",
+"group": "items",
+"refs": [
+"21ba4c"
+]
+},
+"P0702": {
+"addr": "251a40",
+"room": 47,
+"jp": "制服専門サークルの\nメイドさん特集の同人誌",
+"group": "items",
+"refs": [
+"21ba50"
+]
+},
+"P0703": {
+"addr": "251a70",
+"room": 15,
+"jp": "男性向同人誌５",
+"group": "items",
+"refs": [
+"21ba64"
+]
+},
+"P0704": {
+"addr": "251a80",
+"room": 15,
+"jp": "うらなりＸＹＺ",
+"group": "items",
+"refs": [
+"21ba68"
+]
+},
+"P0705": {
+"addr": "251a90",
+"room": 31,
+"jp": "巨乳おねーさま系\nハード同人誌",
+"group": "items",
+"refs": [
+"21ba6c"
+]
+},
+"P0706": {
+"addr": "251ab0",
+"room": 15,
+"jp": "動物同人誌１",
+"group": "items",
+"refs": [
+"21ba80"
+]
+},
+"P0707": {
+"addr": "251ac0",
+"room": 15,
+"jp": "はむ？",
+"group": "items",
+"refs": [
+"21ba84"
+]
+},
+"P0708": {
+"addr": "251ad0",
+"room": 55,
+"jp": "ハムスターや小鳥大好き\nサークルのほのぼの\n同人誌",
+"group": "items",
+"refs": [
+"21ba88"
+]
+},
+"P0709": {
+"addr": "251b08",
+"room": 15,
+"jp": "動物同人誌２",
+"group": "items",
+"refs": [
+"21ba9c"
+]
+},
+"P0710": {
+"addr": "251b18",
+"room": 23,
+"jp": "にょろり",
+"group": "items",
+"refs": [
+"21baa0"
+]
+},
+"P0711": {
+"addr": "251b30",
+"room": 55,
+"jp": "世界の爬虫類が\n収録されているマニア\n必見の同人誌",
+"group": "items",
+"refs": [
+"21baa4"
+]
+},
+"P0712": {
+"addr": "251b68",
+"room": 15,
+"jp": "動物同人誌３",
+"group": "items",
+"refs": [
+"21bab8"
+]
+},
+"P0713": {
+"addr": "251b78",
+"room": 23,
+"jp": "うさこ観察日記",
+"group": "items",
+"refs": [
+"21babc"
+]
+},
+"P0714": {
+"addr": "251b90",
+"room": 63,
+"jp": "観察日記風に作者が兎の\n日常をほのぼのと書いて\nいる人気同人誌",
+"group": "items",
+"refs": [
+"21bac0"
+]
+},
+"P0715": {
+"addr": "251bd0",
+"room": 15,
+"jp": "動物同人誌４",
+"group": "items",
+"refs": [
+"21bad4"
+]
+},
+"P0716": {
+"addr": "251be0",
+"room": 31,
+"jp": "ねこまっしぐら\n６巻",
+"group": "items",
+"refs": [
+"21bad8"
+]
+},
+"P0717": {
+"addr": "251c00",
+"room": 55,
+"jp": "ネコをこよなく愛する人\nに人気のシリーズ６巻目\nの同人誌",
+"group": "items",
+"refs": [
+"21badc"
+]
+},
+"P0718": {
+"addr": "251c38",
+"room": 15,
+"jp": "動物同人誌５",
+"group": "items",
+"refs": [
+"21baf0"
+]
+},
+"P0719": {
+"addr": "251c48",
+"room": 23,
+"jp": "インコはステキ",
+"group": "items",
+"refs": [
+"21baf4"
+]
+},
+"P0720": {
+"addr": "251c60",
+"room": 55,
+"jp": "世界のインコを扱った\n小鳥好きが集まって\n創作した同人誌",
+"group": "items",
+"refs": [
+"21baf8"
+]
+},
+"P0721": {
+"addr": "251c98",
+"room": 23,
+"jp": "シャーペン",
+"group": "items",
+"refs": [
+"21bb0c",
+"21bb10"
+]
+},
+"P0722": {
+"addr": "251cb0",
+"room": 39,
+"jp": "でじこのイラスト入りの\nシャーペン",
+"group": "items",
+"refs": [
+"21bb14"
+]
+},
+"P0723": {
+"addr": "251cd8",
+"room": 7,
+"jp": "ノート",
+"group": "items",
+"refs": [
+"21bb28",
+"21bb2c"
+]
+},
+"P0724": {
+"addr": "251ce0",
+"room": 39,
+"jp": "ぷちこのイラストが\nめじるしのノート",
+"group": "items",
+"refs": [
+"21bb30"
+]
+},
+"P0725": {
+"addr": "251d08",
+"room": 23,
+"jp": "キーホルダー",
+"group": "items",
+"refs": [
+"21bb44",
+"21bb48"
+]
+},
+"P0726": {
+"addr": "251d20",
+"room": 39,
+"jp": "うさだのマスコットが\nついたキーホルダー",
+"group": "items",
+"refs": [
+"21bb4c"
+]
+},
+"P0727": {
+"addr": "251d48",
+"room": 23,
+"jp": "アニメＣＤ",
+"group": "items",
+"refs": [
+"21bb60",
+"21bb64"
+]
+},
+"P0728": {
+"addr": "251d60",
+"room": 31,
+"jp": "人気急上昇中の\nアニメのサントラ",
+"group": "items",
+"refs": [
+"21bb68"
+]
+},
+"P0729": {
+"addr": "251d80",
+"room": 15,
+"jp": "アニメＤＶＤ",
+"group": "items",
+"refs": [
+"21bb7c",
+"21bb80"
+]
+},
+"P0730": {
+"addr": "251d90",
+"room": 39,
+"jp": "『デ・ジ・キャラット』\nのアニメＤＶＤ",
+"group": "items",
+"refs": [
+"21bb84"
+]
+},
+"P0731": {
+"addr": "251db8",
+"room": 7,
+"jp": "トレカ",
+"group": "items",
+"refs": [
+"21bb98"
+]
+},
+"P0732": {
+"addr": "251dc0",
+"room": 31,
+"jp": "トレーディング\nカードゲーム",
+"group": "items",
+"refs": [
+"21bb9c"
+]
+},
+"P0733": {
+"addr": "251de0",
+"room": 63,
+"jp": "トレーディングカード\nゲーム『アクエリアン\nエイジ』１ボックス",
+"group": "items",
+"refs": [
+"21bba0"
+]
+},
+"P0734": {
+"addr": "251e20",
+"room": 31,
+"jp": "フロムゲーマーズ",
+"group": "items",
+"refs": [
+"21bbb4",
+"21bbb8"
+]
+},
+"P0735": {
+"addr": "251e40",
+"room": 55,
+"jp": "ゲーマーズの新作グッズ\nなどが紹介されている\n情報誌",
+"group": "items",
+"refs": [
+"21bbbc"
+]
+},
+"P0736": {
+"addr": "251e78",
+"room": 7,
+"jp": "制服",
+"group": "items",
+"refs": [
+"21bbd0",
+"21bbd4"
+]
+},
+"P0737": {
+"addr": "251e80",
+"room": 31,
+"jp": "第３新東京市立\n第壱中学校の制服",
+"group": "items",
+"refs": [
+"21bbd8"
+]
+},
+"P0738": {
+"addr": "251ea0",
+"room": 15,
+"jp": "フリルのドレス",
+"group": "items",
+"refs": [
+"21bbec",
+"21bbf0"
+]
+},
+"P0739": {
+"addr": "251eb0",
+"room": 55,
+"jp": "リボンとフリルを\nたっぷり使用した\nフリフリのドレス",
+"group": "items",
+"refs": [
+"21bbf4"
+]
+},
+"P0740": {
+"addr": "251ee8",
+"room": 23,
+"jp": "リボンのドレス",
+"group": "items",
+"refs": [
+"21bc08",
+"21bc0c"
+]
+},
+"P0741": {
+"addr": "251f00",
+"room": 47,
+"jp": "ちょっとフォーマルな\nリボン付きのワンピース",
+"group": "items",
+"refs": [
+"21bc10"
+]
+},
+"P0742": {
+"addr": "251f30",
+"room": 15,
+"jp": "キャミソール",
+"group": "items",
+"refs": [
+"21bc24"
+]
+},
+"P0743": {
+"addr": "251f40",
+"room": 31,
+"jp": "キャミソール\nワンピース",
+"group": "items",
+"refs": [
+"21bc28"
+]
+},
+"P0744": {
+"addr": "251f60",
+"room": 55,
+"jp": "レースを使った涼しげな\n色のキャミソール\nワンピース",
+"group": "items",
+"refs": [
+"21bc2c"
+]
+},
+"P0745": {
+"addr": "251f98",
+"room": 23,
+"jp": "サマーセーター",
+"group": "items",
+"refs": [
+"21bc40"
+]
+},
+"P0746": {
+"addr": "251fb0",
+"room": 31,
+"jp": "サマーセーターと\nロングスカート",
+"group": "items",
+"refs": [
+"21bc44"
+]
+},
+"P0747": {
+"addr": "251fd0",
+"room": 55,
+"jp": "サマーセーターと\nロングスカートの\nコーディネイト",
+"group": "items",
+"refs": [
+"21bc48"
+]
+},
+"P0748": {
+"addr": "252008",
+"room": 23,
+"jp": "スパッツ",
+"group": "items",
+"refs": [
+"21bc5c"
+]
+},
+"P0749": {
+"addr": "252020",
+"room": 31,
+"jp": "Ｔシャツと\nスパッツ",
+"group": "items",
+"refs": [
+"21bc60"
+]
+},
+"P0750": {
+"addr": "252040",
+"room": 55,
+"jp": "Ｔシャツとタンクトップ\nとスパッツの\nコーディネイト",
+"group": "items",
+"refs": [
+"21bc64"
+]
+},
+"P0751": {
+"addr": "252078",
+"room": 23,
+"jp": "キャミとパンツ",
+"group": "items",
+"refs": [
+"21bc78"
+]
+},
+"P0752": {
+"addr": "252090",
+"room": 31,
+"jp": "キャミソールと\nパンツ",
+"group": "items",
+"refs": [
+"21bc7c"
+]
+},
+"P0753": {
+"addr": "2520b0",
+"room": 55,
+"jp": "７分丈のパンツと短い\nキャミソールの\nコーディネイト",
+"group": "items",
+"refs": [
+"21bc80"
+]
+},
+"P0754": {
+"addr": "2520e8",
+"room": 23,
+"jp": "ビスチェ",
+"group": "items",
+"refs": [
+"21bc94",
+"21bc98"
+]
+},
+"P0755": {
+"addr": "252100",
+"room": 39,
+"jp": "エナメル地のビスチェと\nミニスカート",
+"group": "items",
+"refs": [
+"21bc9c"
+]
+},
+"P0756": {
+"addr": "252128",
+"room": 23,
+"jp": "ビキニの水着",
+"group": "items",
+"refs": [
+"21bcb0",
+"21bcb4",
+"21bdc8",
+"21bdcc"
+]
+},
+"P0757": {
+"addr": "252140",
+"room": 55,
+"jp": "オレンジ色の\n花柄プリントビキニ\n後ろで結ぶタイプ",
+"group": "items",
+"refs": [
+"21bcb8"
+]
+},
+"P0758": {
+"addr": "252178",
+"room": 23,
+"jp": "天使のチュチュ",
+"group": "items",
+"refs": [
+"21bccc"
+]
+},
+"P0759": {
+"addr": "252190",
+"room": 31,
+"jp": "天使のチュチュと\nスケート靴",
+"group": "items",
+"refs": [
+"21bcd0"
+]
+},
+"P0760": {
+"addr": "2521b0",
+"room": 47,
+"jp": "天使がモチーフの\nフィギュアスケートの\n衣装",
+"group": "items",
+"refs": [
+"21bcd4"
+]
+},
+"P0761": {
+"addr": "2521e0",
+"room": 15,
+"jp": "コンプ学院制服",
+"group": "items",
+"refs": [
+"21bce8"
+]
+},
+"P0762": {
+"addr": "2521f0",
+"room": 31,
+"jp": "聖コンプティーク\n女子学院制服",
+"group": "items",
+"refs": [
+"21bcec"
+]
+},
+"P0763": {
+"addr": "252210",
+"room": 39,
+"jp": "聖コンプティーク女学院\nに登場する制服",
+"group": "items",
+"refs": [
+"21bcf0"
+]
+},
+"P0764": {
+"addr": "252238",
+"room": 23,
+"jp": "ピエロの服",
+"group": "items",
+"refs": [
+"21bd04",
+"21bd08"
+]
+},
+"P0765": {
+"addr": "252250",
+"room": 55,
+"jp": "チャイニーズエンジェル\n鈴々１３話「サーカスの\n罠」衣装",
+"group": "items",
+"refs": [
+"21bd0c"
+]
+},
+"P0766": {
+"addr": "252288",
+"room": 23,
+"jp": "南国ドレス",
+"group": "items",
+"refs": [
+"21bd20",
+"21bd24"
+]
+},
+"P0767": {
+"addr": "2522a0",
+"room": 39,
+"jp": "ドレープたっぷりの\n可憐なワンピース",
+"group": "items",
+"refs": [
+"21bd28"
+]
+},
+"P0768": {
+"addr": "2522c8",
+"room": 7,
+"jp": "猫耳",
+"group": "items",
+"refs": [
+"21bd3c",
+"21bd40"
+]
+},
+"P0769": {
+"addr": "2522d0",
+"room": 39,
+"jp": "猫耳カチューシャと\nしっぽのセット",
+"group": "items",
+"refs": [
+"21bd44"
+]
+},
+"P0770": {
+"addr": "2522f8",
+"room": 23,
+"jp": "チャイナドレス",
+"group": "items",
+"refs": [
+"21bd58",
+"21bd5c"
+]
+},
+"P0771": {
+"addr": "252310",
+"room": 47,
+"jp": "チャイニーズエンジェル\n鈴々コスプレセット",
+"group": "items",
+"refs": [
+"21bd60"
+]
+},
+"P0772": {
+"addr": "252340",
+"room": 15,
+"jp": "バニースーツ",
+"group": "items",
+"refs": [
+"21bd74",
+"21bd78"
+]
+},
+"P0773": {
+"addr": "252350",
+"room": 39,
+"jp": "仮装パーティにも\nぴったりのバニースーツ",
+"group": "items",
+"refs": [
+"21bd7c"
+]
+},
+"P0774": {
+"addr": "252378",
+"room": 23,
+"jp": "コスチューム",
+"group": "items",
+"refs": [
+"21bd90",
+"21bd94"
+]
+},
+"P0775": {
+"addr": "252390",
+"room": 39,
+"jp": "でじこが着ている\nおそろいのコスチューム",
+"group": "items",
+"refs": [
+"21bd98"
+]
+},
+"P0776": {
+"addr": "2523b8",
+"room": 23,
+"jp": "ネコ耳帽子",
+"group": "items",
+"refs": [
+"21bdac",
+"21bdb0"
+]
+},
+"P0777": {
+"addr": "2523d0",
+"room": 31,
+"jp": "でじこ愛用のネコ耳帽子",
+"group": "items",
+"refs": [
+"21bdb4"
+]
+},
+"P0778": {
+"addr": "2523f0",
+"room": 47,
+"jp": "シンプルなデザインが\n魅力のピンク色のビキニ",
+"group": "items",
+"refs": [
+"21bdd0"
+]
+},
+"P0779": {
+"addr": "252420",
+"room": 15,
+"jp": "メイド服",
+"group": "items",
+"refs": [
+"21bde4",
+"21bde8"
+]
+},
+"P0780": {
+"addr": "252430",
+"room": 39,
+"jp": "かわいいメイドさん\n御用達のコスチューム",
+"group": "items",
+"refs": [
+"21bdec"
+]
+},
+"P0781": {
+"addr": "252458",
+"room": 23,
+"jp": "チャイナ服",
+"group": "items",
+"refs": [
+"21be00"
+]
+},
+"P0782": {
+"addr": "252470",
+"room": 31,
+"jp": "チャイナ風\nコスチューム",
+"group": "items",
+"refs": [
+"21be04"
+]
+},
+"P0783": {
+"addr": "252490",
+"room": 39,
+"jp": "ＧＡに登場する蘭花の\nコスチューム",
+"group": "items",
+"refs": [
+"21be08"
+]
+},
+"P0784": {
+"addr": "2524b8",
+"room": 23,
+"jp": "アートポスター",
+"group": "items",
+"refs": [
+"21be1c",
+"21be20"
+]
+},
+"P0785": {
+"addr": "2524d0",
+"room": 23,
+"jp": "美しい自然シリーズ",
+"group": "items",
+"refs": [
+"21be24"
+]
+},
+"P0786": {
+"addr": "2524e8",
+"room": 23,
+"jp": "ぬいぐるみ",
+"group": "items",
+"refs": [
+"21be38",
+"21be3c"
+]
+},
+"P0787": {
+"addr": "252500",
+"room": 31,
+"jp": "抱き心地の良い\nくまのぬいぐるみ",
+"group": "items",
+"refs": [
+"21be40"
+]
+},
+"P0788": {
+"addr": "252520",
+"room": 7,
+"jp": "壁紙１",
+"group": "items",
+"refs": [
+"21be54"
+]
+},
+"P0789": {
+"addr": "252528",
+"room": 23,
+"jp": "花柄の壁紙",
+"group": "items",
+"refs": [
+"21be58"
+]
+},
+"P0790": {
+"addr": "252540",
+"room": 39,
+"jp": "白地に小花が可愛らしい\n壁紙のシート",
+"group": "items",
+"refs": [
+"21be5c"
+]
+},
+"P0791": {
+"addr": "252568",
+"room": 7,
+"jp": "壁紙２",
+"group": "items",
+"refs": [
+"21be70"
+]
+},
+"P0792": {
+"addr": "252570",
+"room": 15,
+"jp": "模様の壁紙",
+"group": "items",
+"refs": [
+"21be74"
+]
+},
+"P0793": {
+"addr": "252580",
+"room": 31,
+"jp": "白地に茶色の模様の\n壁紙シート",
+"group": "items",
+"refs": [
+"21be78"
+]
+},
+"P0794": {
+"addr": "2525a0",
+"room": 7,
+"jp": "壁紙３",
+"group": "items",
+"refs": [
+"21be8c"
+]
+},
+"P0795": {
+"addr": "2525a8",
+"room": 23,
+"jp": "水色の壁紙",
+"group": "items",
+"refs": [
+"21be90"
+]
+},
+"P0796": {
+"addr": "2525c0",
+"room": 39,
+"jp": "シンプルで清潔感\nあふれる壁紙シート",
+"group": "items",
+"refs": [
+"21be94"
+]
+},
+"P0797": {
+"addr": "2525e8",
+"room": 15,
+"jp": "カーテン１",
+"group": "items",
+"refs": [
+"21bea8"
+]
+},
+"P0798": {
+"addr": "2525f8",
+"room": 23,
+"jp": "空色のカーテン",
+"group": "items",
+"refs": [
+"21beac"
+]
+},
+"P0799": {
+"addr": "252610",
+"room": 47,
+"jp": "お部屋に広がりが\n生まれる白色が涼しげな\n模様",
+"group": "items",
+"refs": [
+"21beb0"
+]
+},
+"P0800": {
+"addr": "252640",
+"room": 15,
+"jp": "カーテン２",
+"group": "items",
+"refs": [
+"21bec4"
+]
+},
+"P0801": {
+"addr": "252650",
+"room": 31,
+"jp": "チェックの\nカーテン",
+"group": "items",
+"refs": [
+"21bec8"
+]
+},
+"P0802": {
+"addr": "252670",
+"room": 55,
+"jp": "グリーンにふんわり\nチェック\nお部屋の明るさを演出",
+"group": "items",
+"refs": [
+"21becc"
+]
+},
+"P0803": {
+"addr": "2526a8",
+"room": 15,
+"jp": "カーテン３",
+"group": "items",
+"refs": [
+"21bee0"
+]
+},
+"P0804": {
+"addr": "2526b8",
+"room": 23,
+"jp": "桃色のカーテン",
+"group": "items",
+"refs": [
+"21bee4"
+]
+},
+"P0805": {
+"addr": "2526d0",
+"room": 63,
+"jp": "発色のきれいな春色の\nカーテン　しっとり\nツヤツヤの触り心地",
+"group": "items",
+"refs": [
+"21bee8"
+]
+},
+"P0806": {
+"addr": "252710",
+"room": 15,
+"jp": "シーツ１",
+"group": "items",
+"refs": [
+"21befc"
+]
+},
+"P0807": {
+"addr": "252720",
+"room": 15,
+"jp": "ピンクのシーツ",
+"group": "items",
+"refs": [
+"21bf00"
+]
+},
+"P0808": {
+"addr": "252730",
+"room": 47,
+"jp": "華やかなローズピンクと\nベビーピンクのセット",
+"group": "items",
+"refs": [
+"21bf04"
+]
+},
+"P0809": {
+"addr": "252760",
+"room": 15,
+"jp": "シーツ２",
+"group": "items",
+"refs": [
+"21bf18"
+]
+},
+"P0810": {
+"addr": "252770",
+"room": 15,
+"jp": "若草色のシーツ",
+"group": "items",
+"refs": [
+"21bf1c"
+]
+},
+"P0811": {
+"addr": "252780",
+"room": 55,
+"jp": "心安らぐグリーンと\nイエローのセット\n暖温性もバツグン",
+"group": "items",
+"refs": [
+"21bf20"
+]
+},
+"P0812": {
+"addr": "2527b8",
+"room": 15,
+"jp": "シーツ３",
+"group": "items",
+"refs": [
+"21bf34"
+]
+},
+"P0813": {
+"addr": "2527c8",
+"room": 23,
+"jp": "水色のシーツ",
+"group": "items",
+"refs": [
+"21bf38"
+]
+},
+"P0814": {
+"addr": "2527e0",
+"room": 47,
+"jp": "清潔感あふれるライト\nブルーとホワイトの\nセット",
+"group": "items",
+"refs": [
+"21bf3c"
+]
+},
+"P0815": {
+"addr": "252810",
+"room": 15,
+"jp": "カーペット１",
+"group": "items",
+"refs": [
+"21bf50"
+]
+},
+"P0816": {
+"addr": "252820",
+"room": 31,
+"jp": "ピンクの\nカーペット",
+"group": "items",
+"refs": [
+"21bf54"
+]
+},
+"P0817": {
+"addr": "252840",
+"room": 47,
+"jp": "パイルの長短でハート\n模様を表現してみました",
+"group": "items",
+"refs": [
+"21bf58"
+]
+},
+"P0818": {
+"addr": "252870",
+"room": 15,
+"jp": "カーペット２",
+"group": "items",
+"refs": [
+"21bf6c"
+]
+},
+"P0819": {
+"addr": "252880",
+"room": 31,
+"jp": "フローリング仕様",
+"group": "items",
+"refs": [
+"21bf70"
+]
+},
+"P0820": {
+"addr": "2528a0",
+"room": 63,
+"jp": "敷くだけでフローリング\nにリフォーム　防音効果\nにもバツグン",
+"group": "items",
+"refs": [
+"21bf74"
+]
+},
+"P0821": {
+"addr": "2528e0",
+"room": 15,
+"jp": "カーペット３",
+"group": "items",
+"refs": [
+"21bf88"
+]
+},
+"P0822": {
+"addr": "2528f0",
+"room": 31,
+"jp": "水色のカーペット",
+"group": "items",
+"refs": [
+"21bf8c"
+]
+},
+"P0823": {
+"addr": "252910",
+"room": 47,
+"jp": "クッション性素材で\n防音性アップ\n撥水加工済み",
+"group": "items",
+"refs": [
+"21bf90"
+]
+},
+"P0824": {
+"addr": "252940",
+"room": 15,
+"jp": "観葉植物",
+"group": "items",
+"refs": [
+"21bfa4",
+"21bfa8"
+]
+},
+"P0825": {
+"addr": "252950",
+"room": 31,
+"jp": "つる状に育つ鉢植え\n観葉植物",
+"group": "items",
+"refs": [
+"21bfac"
+]
+},
+"P0826": {
+"addr": "252970",
+"room": 15,
+"jp": "花の植木鉢",
+"group": "items",
+"refs": [
+"21bfc0"
+]
+},
+"P0827": {
+"addr": "252980",
+"room": 15,
+"jp": "花の植木蜂",
+"group": "items",
+"refs": [
+"21bfc4"
+]
+},
+"P0828": {
+"addr": "252990",
+"room": 31,
+"jp": "手入れが簡単な\n菊科植物の鉢植え",
+"group": "items",
+"refs": [
+"21bfc8"
+]
+},
+"P0829": {
+"addr": "2529b0",
+"room": 15,
+"jp": "ワンピース",
+"group": "items",
+"refs": [
+"21bfdc"
+]
+},
+"P0830": {
+"addr": "2529c0",
+"room": 31,
+"jp": "ピンクの\nワンピース",
+"group": "items",
+"refs": [
+"21bfe0"
+]
+},
+"P0831": {
+"addr": "2529e0",
+"room": 55,
+"jp": "ピンクのレースとリボン\nが可愛いシフォンの\nワンピース",
+"group": "items",
+"refs": [
+"21bfe4"
+]
+},
+"P0832": {
+"addr": "252a18",
+"room": 23,
+"jp": "ホットパンツ",
+"group": "items",
+"refs": [
+"21bff8"
+]
+},
+"P0833": {
+"addr": "252a30",
+"room": 31,
+"jp": "キャミソールと\nホットパンツ",
+"group": "items",
+"refs": [
+"21bffc"
+]
+},
+"P0834": {
+"addr": "252a50",
+"room": 47,
+"jp": "ちょっとセクシーな\nキャミソールと\nホットパンツ",
+"group": "items",
+"refs": [
+"21c000"
+]
+},
+"P0835": {
+"addr": "252a80",
+"room": 31,
+"jp": "カジュアルパンツ",
+"group": "items",
+"refs": [
+"21c014"
+]
+},
+"P0836": {
+"addr": "252aa0",
+"room": 31,
+"jp": "チュニックと\nデニム",
+"group": "items",
+"refs": [
+"21c018"
+]
+},
+"P0837": {
+"addr": "252ac0",
+"room": 55,
+"jp": "サッシュベルトのついた\nチュニックと\nデニムパンツ",
+"group": "items",
+"refs": [
+"21c01c"
+]
+},
+"P0838": {
+"addr": "252af8",
+"room": 23,
+"jp": "ミニスカート",
+"group": "items",
+"refs": [
+"21c030"
+]
+},
+"P0839": {
+"addr": "252b10",
+"room": 31,
+"jp": "カットソーと\nミニスカート",
+"group": "items",
+"refs": [
+"21c034"
+]
+},
+"P0840": {
+"addr": "252b30",
+"room": 63,
+"jp": "肩と裾をリボンで絞れる\nカットソーと\nミニスカート",
+"group": "items",
+"refs": [
+"21c038"
+]
+},
+"P0841": {
+"addr": "252b70",
+"room": 31,
+"jp": "黄色いワンピース",
+"group": "items",
+"refs": [
+"21c04c",
+"21c050"
+]
+},
+"P0842": {
+"addr": "252b90",
+"room": 31,
+"jp": "普段着用の\n黄色いワンピース",
+"group": "items",
+"refs": [
+"21c054"
+]
+},
+"P0884": {
+"addr": "255200",
+"room": 31,
+"jp": "三尉、最近%s0さんに会いました？",
+"group": "replies",
+"refs": [
+"21c350"
+]
+},
+"P0885": {
+"addr": "255220",
+"room": 31,
+"jp": "いや、仕事が忙しくて…",
+"group": "replies",
+"refs": [
+"21c354"
+]
+},
+"P0886": {
+"addr": "255240",
+"room": 31,
+"jp": "%s0さんも三尉も、嫌い！",
+"group": "replies",
+"refs": [
+"21c360"
+]
+},
+"P0887": {
+"addr": "255260",
+"room": 31,
+"jp": "そ、そんなこと言わずにね…",
+"group": "replies",
+"refs": [
+"21c364"
+]
+},
+"P0888": {
+"addr": "255280",
+"room": 31,
+"jp": "%s0さんって…誰……？",
+"group": "replies",
+"refs": [
+"21c370"
+]
+},
+"P0889": {
+"addr": "2552a0",
+"room": 31,
+"jp": "だ、大丈夫かい？",
+"group": "replies",
+"refs": [
+"21c374"
+]
+},
+"P0890": {
+"addr": "2552c0",
+"room": 31,
+"jp": "%s0さんより三尉のほうがステキ…",
+"group": "replies",
+"refs": [
+"21c380"
+]
+},
+"P0891": {
+"addr": "2552e0",
+"room": 31,
+"jp": "あ、ありがとう…",
+"group": "replies",
+"refs": [
+"21c384"
+]
+},
+"P0892": {
+"addr": "255300",
+"room": 47,
+"jp": "%s0さんはキャラクター的にダメね！",
+"group": "replies",
+"refs": [
+"21c390"
+]
+},
+"P0893": {
+"addr": "255330",
+"room": 31,
+"jp": "え？どこがダメなんだい？",
+"group": "replies",
+"refs": [
+"21c394"
+]
+},
+"P0894": {
+"addr": "255350",
+"room": 31,
+"jp": "%s0って最近見かけない…",
+"group": "replies",
+"refs": [
+"21c3c0"
+]
+},
+"P0895": {
+"addr": "255370",
+"room": 31,
+"jp": "うん…って知ってるの？",
+"group": "replies",
+"refs": [
+"21c3c4"
+]
+},
+"P0896": {
+"addr": "255390",
+"room": 39,
+"jp": "三尉、あの%s0を処分してください！",
+"group": "replies",
+"refs": [
+"21c3d0"
+]
+},
+"P0897": {
+"addr": "2553b8",
+"room": 23,
+"jp": "ど、どうして？",
+"group": "replies",
+"refs": [
+"21c3d4"
+]
+},
+"P0898": {
+"addr": "2553d0",
+"room": 31,
+"jp": "%s0は%s3…見てみたい…",
+"group": "replies",
+"refs": [
+"21c3e0"
+]
+},
+"P0899": {
+"addr": "2553f0",
+"room": 31,
+"jp": "う～ん、見れると思うんだけど…",
+"group": "replies",
+"refs": [
+"21c3e4"
+]
+},
+"P0900": {
+"addr": "255410",
+"room": 31,
+"jp": "%s0よりも、私を見て欲しい…",
+"group": "replies",
+"refs": [
+"21c3f0"
+]
+},
+"P0901": {
+"addr": "255430",
+"room": 47,
+"jp": "えっと、それはどういうことかな…",
+"group": "replies",
+"refs": [
+"21c3f4"
+]
+},
+"P0902": {
+"addr": "255460",
+"room": 47,
+"jp": "あの%s0を活かしたストーリーを元に…",
+"group": "replies",
+"refs": [
+"21c400"
+]
+},
+"P0903": {
+"addr": "255490",
+"room": 31,
+"jp": "レイ、何を考えてるんだい？",
+"group": "replies",
+"refs": [
+"21c404"
+]
+},
+"P0904": {
+"addr": "2554b0",
+"room": 31,
+"jp": "%s0さんは偉い人…",
+"group": "replies",
+"refs": [
+"21c430"
+]
+},
+"P0905": {
+"addr": "2554d0",
+"room": 31,
+"jp": "ま、まあ、そうなんだけど…",
+"group": "replies",
+"refs": [
+"21c434",
+"21c454",
+"21c474"
+]
+},
+"P0906": {
+"addr": "2554f0",
+"room": 31,
+"jp": "%s0さんは偉い人なの？",
+"group": "replies",
+"refs": [
+"21c440"
+]
+},
+"P0907": {
+"addr": "255510",
+"room": 31,
+"jp": "う、うん。そうかもしれないね",
+"group": "replies",
+"refs": [
+"21c444"
+]
+},
+"P0908": {
+"addr": "255530",
+"room": 31,
+"jp": "%s0さんって偉い人だったんだ……",
+"group": "replies",
+"refs": [
+"21c450"
+]
+},
+"P0909": {
+"addr": "255550",
+"room": 47,
+"jp": "%s0さんが偉い人って本当なんですか？",
+"group": "replies",
+"refs": [
+"21c460"
+]
+},
+"P0910": {
+"addr": "255580",
+"room": 31,
+"jp": "ま、まあ、そうかな…",
+"group": "replies",
+"refs": [
+"21c464"
+]
+},
+"P0911": {
+"addr": "2555a0",
+"room": 31,
+"jp": "%s0は偉い人っと……ふ～ん…",
+"group": "replies",
+"refs": [
+"21c470"
+]
+},
+"P0912": {
+"addr": "2555c0",
+"room": 31,
+"jp": "%s0選手はスポーツで有名な人…",
+"group": "replies",
+"refs": [
+"21c4a0"
+]
+},
+"P0913": {
+"addr": "2555e0",
+"room": 31,
+"jp": "うん、確かに有名な人だね",
+"group": "replies",
+"refs": [
+"21c4a4"
+]
+},
+"P0914": {
+"addr": "255600",
+"room": 47,
+"jp": "%s0選手だっけ？スポーツで有名な人？",
+"group": "replies",
+"refs": [
+"21c4b0"
+]
+},
+"P0915": {
+"addr": "255630",
+"room": 31,
+"jp": "そう、良く知ってるね",
+"group": "replies",
+"refs": [
+"21c4b4"
+]
+},
+"P0916": {
+"addr": "255650",
+"room": 31,
+"jp": "%s0選手はスポーツで有名な人……",
+"group": "replies",
+"refs": [
+"21c4c0"
+]
+},
+"P0917": {
+"addr": "255670",
+"room": 31,
+"jp": "レイも目指してみるかい？",
+"group": "replies",
+"refs": [
+"21c4c4"
+]
+},
+"P0918": {
+"addr": "255690",
+"room": 47,
+"jp": "%s0選手はスポーツで有名な人なのね…いいなぁ…",
+"group": "replies",
+"refs": [
+"21c4d0"
+]
+},
+"P0919": {
+"addr": "2556c0",
+"room": 31,
+"jp": "スポーツ選手ってカッコイイよね",
+"group": "replies",
+"refs": [
+"21c4d4"
+]
+},
+"P0920": {
+"addr": "2556e0",
+"room": 31,
+"jp": "%s0選手ねぇ…ふ～ん…",
+"group": "replies",
+"refs": [
+"21c4e0"
+]
+},
+"P0921": {
+"addr": "255700",
+"room": 31,
+"jp": "なんだか興味がなさそうだけど…",
+"group": "replies",
+"refs": [
+"21c4e4"
+]
+},
+"P0922": {
+"addr": "255720",
+"room": 23,
+"jp": "%s0さんは芸能人…",
+"group": "replies",
+"refs": [
+"21c510"
+]
+},
+"P0923": {
+"addr": "255738",
+"room": 23,
+"jp": "うん、そうだね",
+"group": "replies",
+"refs": [
+"21c514"
+]
+},
+"P0924": {
+"addr": "255750",
+"room": 47,
+"jp": "ねえねえ三尉…%s0さんって芸能人だったんだ？",
+"group": "replies",
+"refs": [
+"21c520"
+]
+},
+"P0925": {
+"addr": "255780",
+"room": 31,
+"jp": "よ、良く知ってるねぇ…",
+"group": "replies",
+"refs": [
+"21c524"
+]
+},
+"P0926": {
+"addr": "2557a0",
+"room": 31,
+"jp": "三尉は…芸能人の%s0さんが……",
+"group": "replies",
+"refs": [
+"21c530"
+]
+},
+"P0927": {
+"addr": "2557c0",
+"room": 47,
+"jp": "それは良いから、早く元気になろうね",
+"group": "replies",
+"refs": [
+"21c534"
+]
+},
+"P0928": {
+"addr": "2557f0",
+"room": 31,
+"jp": "三尉って芸能人の%s0さんが～…",
+"group": "replies",
+"refs": [
+"21c540"
+]
+},
+"P0929": {
+"addr": "255810",
+"room": 47,
+"jp": "そ、それは…個人の自由であって…",
+"group": "replies",
+"refs": [
+"21c544"
+]
+},
+"P0930": {
+"addr": "255840",
+"room": 47,
+"jp": "三尉は…芸能人の%s0さんが…ふむふむ…",
+"group": "replies",
+"refs": [
+"21c550"
+]
+},
+"P0931": {
+"addr": "255870",
+"room": 31,
+"jp": "レ、レイ…何をしてるんだい…",
+"group": "replies",
+"refs": [
+"21c554"
+]
+},
+"P0932": {
+"addr": "255890",
+"room": 15,
+"jp": "%s0…見たい…",
+"group": "replies",
+"refs": [
+"21c580"
+]
+},
+"P0933": {
+"addr": "2558a0",
+"room": 15,
+"jp": "見れるといいね",
+"group": "replies",
+"refs": [
+"21c584",
+"21c664"
+]
+},
+"P0934": {
+"addr": "2558b0",
+"room": 31,
+"jp": "%s0を見て見たいんだけど？",
+"group": "replies",
+"refs": [
+"21c590"
+]
+},
+"P0935": {
+"addr": "2558d0",
+"room": 31,
+"jp": "う、うん。見れるといいね…",
+"group": "replies",
+"refs": [
+"21c594"
+]
+},
+"P0936": {
+"addr": "2558f0",
+"room": 31,
+"jp": "%s0…見てみたい……",
+"group": "replies",
+"refs": [
+"21c5a0",
+"21c680"
+]
+},
+"P0937": {
+"addr": "255910",
+"room": 47,
+"jp": "うん、元気になったらきっと見れるよ",
+"group": "replies",
+"refs": [
+"21c5a4"
+]
+},
+"P0938": {
+"addr": "255940",
+"room": 31,
+"jp": "三尉と一緒に%s0…見たいな…",
+"group": "replies",
+"refs": [
+"21c5b0"
+]
+},
+"P0939": {
+"addr": "255960",
+"room": 47,
+"jp": "そ、そうだね。一緒に見れるといいね",
+"group": "replies",
+"refs": [
+"21c5b4"
+]
+},
+"P0940": {
+"addr": "255990",
+"room": 31,
+"jp": "%s0…気になってしょうがない…",
+"group": "replies",
+"refs": [
+"21c5c0",
+"21c6a0"
+]
+},
+"P0941": {
+"addr": "2559b0",
+"room": 31,
+"jp": "そ、そんなに気になるの？",
+"group": "replies",
+"refs": [
+"21c5c4"
+]
+},
+"P0942": {
+"addr": "2559d0",
+"room": 23,
+"jp": "%s0……どんな物？",
+"group": "replies",
+"refs": [
+"21c5f0"
+]
+},
+"P0943": {
+"addr": "2559e8",
+"room": 23,
+"jp": "いつか見れるよ",
+"group": "replies",
+"refs": [
+"21c5f4"
+]
+},
+"P0944": {
+"addr": "255a00",
+"room": 31,
+"jp": "%s0ってどんな物なのよ！",
+"group": "replies",
+"refs": [
+"21c600"
+]
+},
+"P0945": {
+"addr": "255a20",
+"room": 31,
+"jp": "ど、どんなって言われても…",
+"group": "replies",
+"refs": [
+"21c604"
+]
+},
+"P0946": {
+"addr": "255a40",
+"room": 31,
+"jp": "%s0…ってどんな物なの…",
+"group": "replies",
+"refs": [
+"21c610"
+]
+},
+"P0947": {
+"addr": "255a60",
+"room": 31,
+"jp": "元気になったら、きっと見れるよ",
+"group": "replies",
+"refs": [
+"21c614",
+"21c684"
+]
+},
+"P0948": {
+"addr": "255a80",
+"room": 31,
+"jp": "%s0…どんな物かしら……",
+"group": "replies",
+"refs": [
+"21c620"
+]
+},
+"P0949": {
+"addr": "255aa0",
+"room": 31,
+"jp": "いつか一緒に見ようね",
+"group": "replies",
+"refs": [
+"21c624",
+"21c694"
+]
+},
+"P0950": {
+"addr": "255ac0",
+"room": 31,
+"jp": "%s0…絶対に見るべきね…",
+"group": "replies",
+"refs": [
+"21c630"
+]
+},
+"P0951": {
+"addr": "255ae0",
+"room": 47,
+"jp": "う、うん。いつか見れると思うよ…",
+"group": "replies",
+"refs": [
+"21c634"
+]
+},
+"P0952": {
+"addr": "255b10",
+"room": 31,
+"jp": "%s0……見てみたい…",
+"group": "replies",
+"refs": [
+"21c660"
+]
+},
+"P0953": {
+"addr": "255b30",
+"room": 31,
+"jp": "%s0って見れるの？",
+"group": "replies",
+"refs": [
+"21c670"
+]
+},
+"P0954": {
+"addr": "255b50",
+"room": 31,
+"jp": "う、うん、見れると思うよ…",
+"group": "replies",
+"refs": [
+"21c674"
+]
+},
+"P0955": {
+"addr": "255b70",
+"room": 31,
+"jp": "%s0…見てみたいな…",
+"group": "replies",
+"refs": [
+"21c690"
+]
+},
+"P0956": {
+"addr": "255b90",
+"room": 31,
+"jp": "う、うん。見れると思うよ…",
+"group": "replies",
+"refs": [
+"21c6a4"
+]
+},
+"P0957": {
+"addr": "255bb0",
+"room": 31,
+"jp": "%s0って美味しい？",
+"group": "replies",
+"refs": [
+"21c6d0",
+"21c7b0",
+"21c820"
+]
+},
+"P0958": {
+"addr": "255bd0",
+"room": 31,
+"jp": "今度食べに行こうね",
+"group": "replies",
+"refs": [
+"21c6d4",
+"21c7b4"
+]
+},
+"P0959": {
+"addr": "255bf0",
+"room": 31,
+"jp": "%s0って美味いの？",
+"group": "replies",
+"refs": [
+"21c6e0",
+"21c7c0"
+]
+},
+"P0960": {
+"addr": "255c10",
+"room": 47,
+"jp": "う、うん、僕は美味しいと思うよ…",
+"group": "replies",
+"refs": [
+"21c6e4",
+"21c754",
+"21c7c4"
+]
+},
+"P0961": {
+"addr": "255c40",
+"room": 31,
+"jp": "%s0…美味しいの？",
+"group": "replies",
+"refs": [
+"21c6f0",
+"21c840",
+"21c8b0"
+]
+},
+"P0962": {
+"addr": "255c60",
+"room": 31,
+"jp": "元気になったら、一緒に行こうね",
+"group": "replies",
+"refs": [
+"21c6f4",
+"21c764",
+"21c7d4"
+]
+},
+"P0963": {
+"addr": "255c80",
+"room": 31,
+"jp": "%s0を三尉と一緒に食べたいな…",
+"group": "replies",
+"refs": [
+"21c700",
+"21c7e0"
+]
+},
+"P0964": {
+"addr": "255ca0",
+"room": 31,
+"jp": "うん、いつか一緒に行こうね",
+"group": "replies",
+"refs": [
+"21c704",
+"21c774",
+"21c7e4"
+]
+},
+"P0965": {
+"addr": "255cc0",
+"room": 31,
+"jp": "%s0…気になる食べ物だわ…",
+"group": "replies",
+"refs": [
+"21c710",
+"21c7f0"
+]
+},
+"P0966": {
+"addr": "255ce0",
+"room": 31,
+"jp": "そ、そうかい……",
+"group": "replies",
+"refs": [
+"21c714",
+"21c7f4"
+]
+},
+"P0967": {
+"addr": "255d00",
+"room": 15,
+"jp": "%s0を飲みたい…",
+"group": "replies",
+"refs": [
+"21c740"
+]
+},
+"P0968": {
+"addr": "255d10",
+"room": 31,
+"jp": "今度飲んでみようね",
+"group": "replies",
+"refs": [
+"21c744"
+]
+},
+"P0969": {
+"addr": "255d30",
+"room": 31,
+"jp": "%s0って本当に美味いの？",
+"group": "replies",
+"refs": [
+"21c750"
+]
+},
+"P0970": {
+"addr": "255d50",
+"room": 31,
+"jp": "%s0…飲んでみたい……",
+"group": "replies",
+"refs": [
+"21c760"
+]
+},
+"P0971": {
+"addr": "255d70",
+"room": 31,
+"jp": "%s0を三尉と一緒に飲みたいな…",
+"group": "replies",
+"refs": [
+"21c770"
+]
+},
+"P0972": {
+"addr": "255d90",
+"room": 47,
+"jp": "%s0は、絶対にチェックする飲み物だわ…",
+"group": "replies",
+"refs": [
+"21c780"
+]
+},
+"P0973": {
+"addr": "255dc0",
+"room": 31,
+"jp": "そ、そんなに気になるのかい…",
+"group": "replies",
+"refs": [
+"21c784"
+]
+},
+"P0974": {
+"addr": "255de0",
+"room": 31,
+"jp": "%s0…食べたい……",
+"group": "replies",
+"refs": [
+"21c7d0"
+]
+},
+"P0975": {
+"addr": "255e00",
+"room": 31,
+"jp": "使い方によるかな…",
+"group": "replies",
+"refs": [
+"21c824",
+"21c894"
+]
+},
+"P0976": {
+"addr": "255e20",
+"room": 31,
+"jp": "%s0って料理に必要なんでしょ？",
+"group": "replies",
+"refs": [
+"21c830",
+"21c8a0"
+]
+},
+"P0977": {
+"addr": "255e40",
+"room": 31,
+"jp": "う、うん必要だと思うよ…",
+"group": "replies",
+"refs": [
+"21c834",
+"21c8a4"
+]
+},
+"P0978": {
+"addr": "255e60",
+"room": 31,
+"jp": "元気になったら、一緒に作ろうね",
+"group": "replies",
+"refs": [
+"21c844",
+"21c8b4"
+]
+},
+"P0979": {
+"addr": "255e80",
+"room": 47,
+"jp": "%s0を使って美味しい料理を作りたいな…",
+"group": "replies",
+"refs": [
+"21c850",
+"21c8c0"
+]
+},
+"P0980": {
+"addr": "255eb0",
+"room": 47,
+"jp": "うん、きっと美味しい料理ができるだろうね",
+"group": "replies",
+"refs": [
+"21c854",
+"21c8c4"
+]
+},
+"P0981": {
+"addr": "255ee0",
+"room": 47,
+"jp": "%s0は料理に欠かすことができない…",
+"group": "replies",
+"refs": [
+"21c860",
+"21c8d0"
+]
+},
+"P0982": {
+"addr": "255f10",
+"room": 47,
+"jp": "なんだか、すごいこだわりだねぇ…",
+"group": "replies",
+"refs": [
+"21c864",
+"21c8d4"
+]
+},
+"P0983": {
+"addr": "255f40",
+"room": 31,
+"jp": "%s0って美味しいの？",
+"group": "replies",
+"refs": [
+"21c890"
+]
+},
+"P0984": {
+"addr": "255f60",
+"room": 31,
+"jp": "%s0…行ってみたい…",
+"group": "replies",
+"refs": [
+"21c900"
+]
+},
+"P0985": {
+"addr": "255f80",
+"room": 31,
+"jp": "いつか一緒に行けるといいね",
+"group": "replies",
+"refs": [
+"21c904"
+]
+},
+"P0986": {
+"addr": "255fa0",
+"room": 47,
+"jp": "三尉が言ってた%s0に行ってみたいんだけど？",
+"group": "replies",
+"refs": [
+"21c910"
+]
+},
+"P0987": {
+"addr": "255fd0",
+"room": 31,
+"jp": "う、うん、いつか行ってみよう",
+"group": "replies",
+"refs": [
+"21c914"
+]
+},
+"P0988": {
+"addr": "255ff0",
+"room": 47,
+"jp": "三尉…%s0に行ったら元気になれる？",
+"group": "replies",
+"refs": [
+"21c920"
+]
+},
+"P0989": {
+"addr": "256020",
+"room": 31,
+"jp": "そうだね、きっと元気になるよ",
+"group": "replies",
+"refs": [
+"21c924"
+]
+},
+"P0990": {
+"addr": "256040",
+"room": 31,
+"jp": "三尉…%s0に一緒に行きたいな…",
+"group": "replies",
+"refs": [
+"21c930"
+]
+},
+"P0991": {
+"addr": "256060",
+"room": 31,
+"jp": "そうだね、いつか一緒に行こう",
+"group": "replies",
+"refs": [
+"21c934"
+]
+},
+"P0992": {
+"addr": "256080",
+"room": 47,
+"jp": "気になる…ぜひ%s0に行ってみたい！",
+"group": "replies",
+"refs": [
+"21c940"
+]
+},
+"P0993": {
+"addr": "2560b0",
+"room": 31,
+"jp": "そんなに行ってみたいんだ…",
+"group": "replies",
+"refs": [
+"21c944"
+]
+},
+"P0994": {
+"addr": "2560d0",
+"room": 15,
+"jp": "%s0を観たい…",
+"group": "replies",
+"refs": [
+"21c970"
+]
+},
+"P0995": {
+"addr": "2560e0",
+"room": 47,
+"jp": "うん、観てみるのも良いかもしれないね",
+"group": "replies",
+"refs": [
+"21c974",
+"21cba4",
+"21cc14"
+]
+},
+"P0996": {
+"addr": "256110",
+"room": 47,
+"jp": "三尉が言ってた映画…%s0を観てみたいんだけど？",
+"group": "replies",
+"refs": [
+"21c980"
+]
+},
+"P0997": {
+"addr": "256140",
+"room": 31,
+"jp": "う、うん、そのうちにね…",
+"group": "replies",
+"refs": [
+"21c984",
+"21c9f4",
+"21ca64",
+"21cc24"
+]
+},
+"P0998": {
+"addr": "256160",
+"room": 31,
+"jp": "%s0…観てみたい……",
+"group": "replies",
+"refs": [
+"21c990",
+"21cbc0",
+"21cc30"
+]
+},
+"P0999": {
+"addr": "256180",
+"room": 47,
+"jp": "うん、元気になったら一緒に観ようね",
+"group": "replies",
+"refs": [
+"21c994",
+"21cbc4",
+"21cc34"
+]
+},
+"P1000": {
+"addr": "2561b0",
+"room": 47,
+"jp": "映画館に行って…三尉と一緒に%s0を観たいな…",
+"group": "replies",
+"refs": [
+"21c9a0"
+]
+},
+"P1001": {
+"addr": "2561e0",
+"room": 31,
+"jp": "う、うん、いつか一緒に観ようね",
+"group": "replies",
+"refs": [
+"21c9a4",
+"21cbd4",
+"21cc44"
+]
+},
+"P1002": {
+"addr": "256200",
+"room": 47,
+"jp": "%s0…観なきゃ……上映しているところはどこ？",
+"group": "replies",
+"refs": [
+"21c9b0"
+]
+},
+"P1003": {
+"addr": "256230",
+"room": 31,
+"jp": "何だか、気合が入ってるね…",
+"group": "replies",
+"refs": [
+"21c9b4",
+"21cbe4",
+"21cc54"
+]
+},
+"P1004": {
+"addr": "256250",
+"room": 31,
+"jp": "%s0…聞いてみたい…",
+"group": "replies",
+"refs": [
+"21c9e0"
+]
+},
+"P1005": {
+"addr": "256270",
+"room": 47,
+"jp": "うん、聞いてみるのも良いかもしれないね",
+"group": "replies",
+"refs": [
+"21c9e4"
+]
+},
+"P1006": {
+"addr": "2562a0",
+"room": 31,
+"jp": "%s0を聞いてみたいんだけど？",
+"group": "replies",
+"refs": [
+"21c9f0"
+]
+},
+"P1007": {
+"addr": "2562c0",
+"room": 31,
+"jp": "%s0…聞いてみたい……",
+"group": "replies",
+"refs": [
+"21ca00"
+]
+},
+"P1008": {
+"addr": "2562e0",
+"room": 47,
+"jp": "うん、元気になったら一緒に聞こうね",
+"group": "replies",
+"refs": [
+"21ca04"
+]
+},
+"P1009": {
+"addr": "256310",
+"room": 31,
+"jp": "%s0…三尉と一緒に聞きたいな……",
+"group": "replies",
+"refs": [
+"21ca10"
+]
+},
+"P1010": {
+"addr": "256330",
+"room": 31,
+"jp": "う、うん、いつか一緒に聞こうね",
+"group": "replies",
+"refs": [
+"21ca14"
+]
+},
+"P1011": {
+"addr": "256350",
+"room": 31,
+"jp": "三尉！%s0は聞かなきゃダメよ！",
+"group": "replies",
+"refs": [
+"21ca20"
+]
+},
+"P1012": {
+"addr": "256370",
+"room": 31,
+"jp": "そ、そうなのかい？",
+"group": "replies",
+"refs": [
+"21ca24",
+"21ca94",
+"21ce54"
+]
+},
+"P1013": {
+"addr": "256390",
+"room": 15,
+"jp": "%s0…やりたい…",
+"group": "replies",
+"refs": [
+"21ca50"
+]
+},
+"P1014": {
+"addr": "2563a0",
+"room": 47,
+"jp": "うん、やってみるのも良いかもしれないね",
+"group": "replies",
+"refs": [
+"21ca54",
+"21cdd4"
+]
+},
+"P1015": {
+"addr": "2563d0",
+"room": 31,
+"jp": "%s0をやってみたいんだけど？",
+"group": "replies",
+"refs": [
+"21ca60"
+]
+},
+"P1016": {
+"addr": "2563f0",
+"room": 31,
+"jp": "%s0…やってみたい…",
+"group": "replies",
+"refs": [
+"21ca70",
+"21cd60",
+"21cd80"
+]
+},
+"P1017": {
+"addr": "256410",
+"room": 47,
+"jp": "うん、元気になったら一緒に遊ぼうね",
+"group": "replies",
+"refs": [
+"21ca74"
+]
+},
+"P1018": {
+"addr": "256440",
+"room": 31,
+"jp": "%s0…三尉と一緒に…",
+"group": "replies",
+"refs": [
+"21ca80"
+]
+},
+"P1019": {
+"addr": "256460",
+"room": 47,
+"jp": "そ、そうだね。機会があったら一緒にね",
+"group": "replies",
+"refs": [
+"21ca84"
+]
+},
+"P1020": {
+"addr": "256490",
+"room": 47,
+"jp": "%s0…三尉！なんでやらないんですか！",
+"group": "replies",
+"refs": [
+"21ca90"
+]
+},
+"P1021": {
+"addr": "2564c0",
+"room": 15,
+"jp": "%s0…読みたい…",
+"group": "replies",
+"refs": [
+"21cac0",
+"21cb30"
+]
+},
+"P1022": {
+"addr": "2564d0",
+"room": 47,
+"jp": "うん、読んでみるのも良いかもしれないね",
+"group": "replies",
+"refs": [
+"21cac4",
+"21cb34"
+]
+},
+"P1023": {
+"addr": "256500",
+"room": 47,
+"jp": "%s0って言う本を読みたいんだけど？",
+"group": "replies",
+"refs": [
+"21cad0",
+"21cb40"
+]
+},
+"P1024": {
+"addr": "256530",
+"room": 31,
+"jp": "う、うん。良いんじゃないかな…",
+"group": "replies",
+"refs": [
+"21cad4"
+]
+},
+"P1025": {
+"addr": "256550",
+"room": 31,
+"jp": "%s0…読んでみたい……",
+"group": "replies",
+"refs": [
+"21cae0",
+"21cb50"
+]
+},
+"P1026": {
+"addr": "256570",
+"room": 31,
+"jp": "うん、元気になったら読もうね",
+"group": "replies",
+"refs": [
+"21cae4",
+"21cb54"
+]
+},
+"P1027": {
+"addr": "256590",
+"room": 47,
+"jp": "%s0かぁ…三尉と一緒に読んでみたいな…",
+"group": "replies",
+"refs": [
+"21caf0"
+]
+},
+"P1028": {
+"addr": "2565c0",
+"room": 47,
+"jp": "そうだね。それもも良いかもしれないね",
+"group": "replies",
+"refs": [
+"21caf4"
+]
+},
+"P1029": {
+"addr": "2565f0",
+"room": 47,
+"jp": "%s0…これを見逃すわけに行かないわ！",
+"group": "replies",
+"refs": [
+"21cb00"
+]
+},
+"P1030": {
+"addr": "256620",
+"room": 31,
+"jp": "そ、そんなに読んでみたいの？",
+"group": "replies",
+"refs": [
+"21cb04"
+]
+},
+"P1031": {
+"addr": "256640",
+"room": 31,
+"jp": "う、うん、良いんじゃないかな…",
+"group": "replies",
+"refs": [
+"21cb44",
+"21cc94",
+"21cd04"
+]
+},
+"P1032": {
+"addr": "256660",
+"room": 31,
+"jp": "%s0…やっぱり読んでみたいな…",
+"group": "replies",
+"refs": [
+"21cb60"
+]
+},
+"P1033": {
+"addr": "256680",
+"room": 47,
+"jp": "そうだね。読んでみるのも良いかもしれないね",
+"group": "replies",
+"refs": [
+"21cb64"
+]
+},
+"P1034": {
+"addr": "2566b0",
+"room": 47,
+"jp": "三尉！%s0を読まずしてどうするんですか！",
+"group": "replies",
+"refs": [
+"21cb70"
+]
+},
+"P1035": {
+"addr": "2566e0",
+"room": 47,
+"jp": "そ、そうなのかい？それじゃ今度読んでみるよ…",
+"group": "replies",
+"refs": [
+"21cb74"
+]
+},
+"P1036": {
+"addr": "256710",
+"room": 15,
+"jp": "%s0…観たい…",
+"group": "replies",
+"refs": [
+"21cba0",
+"21cc10"
+]
+},
+"P1037": {
+"addr": "256720",
+"room": 47,
+"jp": "%s0を観てみたいんだけど？いつやってるの？",
+"group": "replies",
+"refs": [
+"21cbb0"
+]
+},
+"P1038": {
+"addr": "256750",
+"room": 47,
+"jp": "う、うん、そのうち観れるんじゃないかな…",
+"group": "replies",
+"refs": [
+"21cbb4"
+]
+},
+"P1039": {
+"addr": "256780",
+"room": 31,
+"jp": "%s0…三尉と一緒に観てみたい…",
+"group": "replies",
+"refs": [
+"21cbd0"
+]
+},
+"P1040": {
+"addr": "2567a0",
+"room": 31,
+"jp": "観なければ…%s0…観るべきよね…",
+"group": "replies",
+"refs": [
+"21cbe0"
+]
+},
+"P1041": {
+"addr": "2567c0",
+"room": 31,
+"jp": "%s0を観てみたいんだけど？",
+"group": "replies",
+"refs": [
+"21cc20"
+]
+},
+"P1042": {
+"addr": "2567e0",
+"room": 31,
+"jp": "%s0…三尉と一緒に観たいな…",
+"group": "replies",
+"refs": [
+"21cc40"
+]
+},
+"P1043": {
+"addr": "256800",
+"room": 31,
+"jp": "観なければ…%s0…見逃せないわ…",
+"group": "replies",
+"refs": [
+"21cc50"
+]
+},
+"P1044": {
+"addr": "256820",
+"room": 15,
+"jp": "%s0…使いたい…",
+"group": "replies",
+"refs": [
+"21cc80",
+"21ccf0"
+]
+},
+"P1045": {
+"addr": "256830",
+"room": 31,
+"jp": "うん、それも良いかもしれないね",
+"group": "replies",
+"refs": [
+"21cc84",
+"21ccf4"
+]
+},
+"P1046": {
+"addr": "256850",
+"room": 31,
+"jp": "%s0を使ってみたいんだけど？",
+"group": "replies",
+"refs": [
+"21cc90",
+"21cd00"
+]
+},
+"P1047": {
+"addr": "256870",
+"room": 31,
+"jp": "%s0…使ってみたい…",
+"group": "replies",
+"refs": [
+"21cca0",
+"21cd10"
+]
+},
+"P1048": {
+"addr": "256890",
+"room": 31,
+"jp": "うん、元気になったらね",
+"group": "replies",
+"refs": [
+"21cca4",
+"21cd14"
+]
+},
+"P1049": {
+"addr": "2568b0",
+"room": 31,
+"jp": "%s0…三尉と一緒に使いたいな…",
+"group": "replies",
+"refs": [
+"21ccb0"
+]
+},
+"P1050": {
+"addr": "2568d0",
+"room": 47,
+"jp": "そうだね。使ってみるのも良いかもしれないね",
+"group": "replies",
+"refs": [
+"21ccb4",
+"21cd24"
+]
+},
+"P1051": {
+"addr": "256900",
+"room": 31,
+"jp": "%s0…どうしても必要なのよね…",
+"group": "replies",
+"refs": [
+"21ccc0",
+"21cd30"
+]
+},
+"P1052": {
+"addr": "256920",
+"room": 31,
+"jp": "え？そんなに必要なのかい？",
+"group": "replies",
+"refs": [
+"21ccc4",
+"21cd34"
+]
+},
+"P1053": {
+"addr": "256940",
+"room": 31,
+"jp": "%s0…使ってみたいな…",
+"group": "replies",
+"refs": [
+"21cd20"
+]
+},
+"P1054": {
+"addr": "256960",
+"room": 31,
+"jp": "うん、やってみるのも良いかもね",
+"group": "replies",
+"refs": [
+"21cd64"
+]
+},
+"P1055": {
+"addr": "256980",
+"room": 31,
+"jp": "三尉！正々堂々と%s0で勝負よ！",
+"group": "replies",
+"refs": [
+"21cd70"
+]
+},
+"P1056": {
+"addr": "2569a0",
+"room": 31,
+"jp": "え？勝負？なに？",
+"group": "replies",
+"refs": [
+"21cd74"
+]
+},
+"P1057": {
+"addr": "2569c0",
+"room": 47,
+"jp": "うん、元気になったら一緒にやろう",
+"group": "replies",
+"refs": [
+"21cd84"
+]
+},
+"P1058": {
+"addr": "2569f0",
+"room": 31,
+"jp": "%s0…三尉と一緒にやりたいな…",
+"group": "replies",
+"refs": [
+"21cd90"
+]
+},
+"P1059": {
+"addr": "256a10",
+"room": 31,
+"jp": "そ、そうだね。今度一緒にね",
+"group": "replies",
+"refs": [
+"21cd94"
+]
+},
+"P1060": {
+"addr": "256a30",
+"room": 31,
+"jp": "%s0…最近気になるのよね…",
+"group": "replies",
+"refs": [
+"21cda0"
+]
+},
+"P1061": {
+"addr": "256a50",
+"room": 31,
+"jp": "気になるなら、やってみようよ",
+"group": "replies",
+"refs": [
+"21cda4"
+]
+},
+"P1062": {
+"addr": "256a70",
+"room": 15,
+"jp": "%s0…したい…",
+"group": "replies",
+"refs": [
+"21cdd0"
+]
+},
+"P1063": {
+"addr": "256a80",
+"room": 47,
+"jp": "%s0って言うのをしてみたいんだけど？",
+"group": "replies",
+"refs": [
+"21cde0"
+]
+},
+"P1064": {
+"addr": "256ab0",
+"room": 47,
+"jp": "う、うん。それも良いかもしれないね",
+"group": "replies",
+"refs": [
+"21cde4"
+]
+},
+"P1065": {
+"addr": "256ae0",
+"room": 31,
+"jp": "%s0…してみたい……",
+"group": "replies",
+"refs": [
+"21cdf0"
+]
+},
+"P1066": {
+"addr": "256b00",
+"room": 31,
+"jp": "そうだね。元気になったらね",
+"group": "replies",
+"refs": [
+"21cdf4"
+]
+},
+"P1067": {
+"addr": "256b20",
+"room": 31,
+"jp": "%s0を三尉と一緒に…",
+"group": "replies",
+"refs": [
+"21ce00"
+]
+},
+"P1068": {
+"addr": "256b40",
+"room": 31,
+"jp": "そ、そうだね。機会があったらね",
+"group": "replies",
+"refs": [
+"21ce04"
+]
+},
+"P1069": {
+"addr": "256b60",
+"room": 47,
+"jp": "たまには%s0も良いかもしれないわね",
+"group": "replies",
+"refs": [
+"21ce10"
+]
+},
+"P1070": {
+"addr": "256b90",
+"room": 31,
+"jp": "そうだね。気分転換にもなるし",
+"group": "replies",
+"refs": [
+"21ce14"
+]
+},
+"P1071": {
+"addr": "256bb0",
+"room": 31,
+"jp": "%s0…ブランドなのね…",
+"group": "replies",
+"refs": [
+"21ce40"
+]
+},
+"P1072": {
+"addr": "256bd0",
+"room": 31,
+"jp": "う～ん、そうかもしれないね",
+"group": "replies",
+"refs": [
+"21ce44"
+]
+},
+"P1073": {
+"addr": "256bf0",
+"room": 47,
+"jp": "最近、%s0ってブランドが気になるのよね…",
+"group": "replies",
+"refs": [
+"21ce50"
+]
+},
+"P1074": {
+"addr": "256c20",
+"room": 31,
+"jp": "%s0…ブランド…見てみたい…",
+"group": "replies",
+"refs": [
+"21ce60"
+]
+},
+"P1075": {
+"addr": "256c40",
+"room": 31,
+"jp": "元気になったら、見に行こうね",
+"group": "replies",
+"refs": [
+"21ce64"
+]
+},
+"P1076": {
+"addr": "256c60",
+"room": 31,
+"jp": "ブランドの%s0…良いかも…",
+"group": "replies",
+"refs": [
+"21ce70"
+]
+},
+"P1077": {
+"addr": "256c80",
+"room": 31,
+"jp": "それが気になるのかい？",
+"group": "replies",
+"refs": [
+"21ce74"
+]
+},
+"P1078": {
+"addr": "256ca0",
+"room": 47,
+"jp": "%s0…ブランドかぁ…それも良いんだけど…う～ん…",
+"group": "replies",
+"refs": [
+"21ce80"
+]
+},
+"P1079": {
+"addr": "256cd0",
+"room": 47,
+"jp": "何か、考えごとかい？深刻そうだけど…",
+"group": "replies",
+"refs": [
+"21ce84"
+]
+},
+"P1080": {
+"addr": "256d00",
+"room": 15,
+"jp": "%s0…体にある…",
+"group": "replies",
+"refs": [
+"21ceb0"
+]
+},
+"P1081": {
+"addr": "256d10",
+"room": 31,
+"jp": "う～ん、それが普通だと思うよ",
+"group": "replies",
+"refs": [
+"21ceb4",
+"21cf24"
+]
+},
+"P1082": {
+"addr": "256d30",
+"room": 47,
+"jp": "%s0って体に…って当たり前でしょ！",
+"group": "replies",
+"refs": [
+"21cec0"
+]
+},
+"P1083": {
+"addr": "256d60",
+"room": 47,
+"jp": "そ、そうだね。それが当たり前だよね…",
+"group": "replies",
+"refs": [
+"21cec4",
+"21cef4",
+"21cf34",
+"21cf64"
+]
+},
+"P1084": {
+"addr": "256d90",
+"room": 31,
+"jp": "%s0…体にあるのね…",
+"group": "replies",
+"refs": [
+"21ced0"
+]
+},
+"P1085": {
+"addr": "256db0",
+"room": 31,
+"jp": "うん、それが普通だと思うよ",
+"group": "replies",
+"refs": [
+"21ced4",
+"21cf44"
+]
+},
+"P1086": {
+"addr": "256dd0",
+"room": 31,
+"jp": "%s0は体にある…ふふっ…",
+"group": "replies",
+"refs": [
+"21cee0"
+]
+},
+"P1087": {
+"addr": "256df0",
+"room": 31,
+"jp": "う、うん。それが普通だよ…",
+"group": "replies",
+"refs": [
+"21cee4",
+"21cf54"
+]
+},
+"P1088": {
+"addr": "256e10",
+"room": 31,
+"jp": "%s0は体にあるのは当たり前よ",
+"group": "replies",
+"refs": [
+"21cef0"
+]
+},
+"P1089": {
+"addr": "256e30",
+"room": 31,
+"jp": "%s0は…生理現象…",
+"group": "replies",
+"refs": [
+"21cf20"
+]
+},
+"P1090": {
+"addr": "256e50",
+"room": 47,
+"jp": "%s0は生理現象…って当たり前でしょ！",
+"group": "replies",
+"refs": [
+"21cf30"
+]
+},
+"P1091": {
+"addr": "256e80",
+"room": 31,
+"jp": "%s0は…生理現象なのね…",
+"group": "replies",
+"refs": [
+"21cf40"
+]
+},
+"P1092": {
+"addr": "256ea0",
+"room": 31,
+"jp": "%s0は生理現象…ふふっ…",
+"group": "replies",
+"refs": [
+"21cf50"
+]
+},
+"P1093": {
+"addr": "256ec0",
+"room": 31,
+"jp": "%s0が生理現象なのは当たり前よ",
+"group": "replies",
+"refs": [
+"21cf60"
+]
+},
+"P1094": {
+"addr": "256ee0",
+"room": 31,
+"jp": "%s0さんは容姿端麗…",
+"group": "replies",
+"refs": [
+"21cf90"
+]
+},
+"P1095": {
+"addr": "256f00",
+"room": 31,
+"jp": "う～ん、そうなんだよね",
+"group": "replies",
+"refs": [
+"21cf94"
+]
+},
+"P1096": {
+"addr": "256f20",
+"room": 47,
+"jp": "三尉、容姿端麗な%s0さんって言ってたわよね？",
+"group": "replies",
+"refs": [
+"21cfa0"
+]
+},
+"P1097": {
+"addr": "256f50",
+"room": 31,
+"jp": "そ、そうだけど…",
+"group": "replies",
+"refs": [
+"21cfa4",
+"21d014"
+]
+},
+"P1098": {
+"addr": "256f70",
+"room": 47,
+"jp": "三尉は…容姿端麗な…%s0さんが……",
+"group": "replies",
+"refs": [
+"21cfb0"
+]
+},
+"P1099": {
+"addr": "256fa0",
+"room": 47,
+"jp": "そ、そんなことは良いから、早く元気になろうね…",
+"group": "replies",
+"refs": [
+"21cfb4"
+]
+},
+"P1100": {
+"addr": "256fd0",
+"room": 47,
+"jp": "三尉は容姿端麗な%s0さんが…ふふっ…",
+"group": "replies",
+"refs": [
+"21cfc0"
+]
+},
+"P1101": {
+"addr": "257000",
+"room": 31,
+"jp": "そ、そんなこともあったね…",
+"group": "replies",
+"refs": [
+"21cfc4"
+]
+},
+"P1102": {
+"addr": "257020",
+"room": 47,
+"jp": "三尉は容姿端麗な%s0さんと…うんうん…",
+"group": "replies",
+"refs": [
+"21cfd0"
+]
+},
+"P1103": {
+"addr": "257050",
+"room": 31,
+"jp": "な、何をしてるのかなぁ……",
+"group": "replies",
+"refs": [
+"21cfd4",
+"21d044"
+]
+},
+"P1104": {
+"addr": "257070",
+"room": 15,
+"jp": "%s0は病気…",
+"group": "replies",
+"refs": [
+"21d000"
+]
+},
+"P1105": {
+"addr": "257080",
+"room": 31,
+"jp": "そうだね、気をつけないと",
+"group": "replies",
+"refs": [
+"21d004"
+]
+},
+"P1106": {
+"addr": "2570a0",
+"room": 31,
+"jp": "%s0は病気なのよね？",
+"group": "replies",
+"refs": [
+"21d010"
+]
+},
+"P1107": {
+"addr": "2570c0",
+"room": 15,
+"jp": "私…%s0かな……",
+"group": "replies",
+"refs": [
+"21d020"
+]
+},
+"P1108": {
+"addr": "2570d0",
+"room": 47,
+"jp": "気持ちをしっかりもって、早く元気になろうね…",
+"group": "replies",
+"refs": [
+"21d024"
+]
+},
+"P1109": {
+"addr": "257100",
+"room": 47,
+"jp": "%s0は病気なんだ…三尉に看病してもらお…",
+"group": "replies",
+"refs": [
+"21d030"
+]
+},
+"P1110": {
+"addr": "257130",
+"room": 47,
+"jp": "看病はいいんだけど、気をつけようね…",
+"group": "replies",
+"refs": [
+"21d034"
+]
+},
+"P1111": {
+"addr": "257160",
+"room": 47,
+"jp": "%s0は病気で…気をつけないとイベントに…",
+"group": "replies",
+"refs": [
+"21d040"
+]
+},
+"P1112": {
+"addr": "257190",
+"room": 15,
+"jp": "%s0はあいさつ…",
+"group": "replies",
+"refs": [
+"21d070"
+]
+},
+"P1113": {
+"addr": "2571a0",
+"room": 31,
+"jp": "そうだね、誰かに会ったら必ずね",
+"group": "replies",
+"refs": [
+"21d074"
+]
+},
+"P1114": {
+"addr": "2571c0",
+"room": 31,
+"jp": "%s0はあいさつの基本よ！",
+"group": "replies",
+"refs": [
+"21d080"
+]
+},
+"P1115": {
+"addr": "2571e0",
+"room": 31,
+"jp": "う、うん。その通り…かな…",
+"group": "replies",
+"refs": [
+"21d084"
+]
+},
+"P1116": {
+"addr": "257200",
+"room": 31,
+"jp": "%s0のあいさつは…必ず……",
+"group": "replies",
+"refs": [
+"21d090"
+]
+},
+"P1117": {
+"addr": "257220",
+"room": 63,
+"jp": "あいさつも良いんだけど、自分の体を大切にしようね…",
+"group": "replies",
+"refs": [
+"21d094"
+]
+},
+"P1118": {
+"addr": "257260",
+"room": 47,
+"jp": "%s0は…三尉だけにする特別なあいさつ…",
+"group": "replies",
+"refs": [
+"21d0a0"
+]
+},
+"P1119": {
+"addr": "257290",
+"room": 31,
+"jp": "いや、僕だけじゃないんだけど…",
+"group": "replies",
+"refs": [
+"21d0a4"
+]
+},
+"P1120": {
+"addr": "2572b0",
+"room": 31,
+"jp": "%s0はあいさつ…基本は大切ね…",
+"group": "replies",
+"refs": [
+"21d0b0"
+]
+},
+"P1121": {
+"addr": "2572d0",
+"room": 23,
+"jp": "そう！その通りだよ！",
+"group": "replies",
+"refs": [
+"21d0b4"
+]
+},
+"P1122": {
+"addr": "2572e8",
+"room": 23,
+"jp": "%s0は仕事…",
+"group": "replies",
+"refs": [
+"21d0e0"
+]
+},
+"P1123": {
+"addr": "257300",
+"room": 31,
+"jp": "そうだね、そうかもしれない…",
+"group": "replies",
+"refs": [
+"21d0e4"
+]
+},
+"P1124": {
+"addr": "257320",
+"room": 47,
+"jp": "%s0は仕事…でも他にも沢山あるのね…",
+"group": "replies",
+"refs": [
+"21d0f0"
+]
+},
+"P1125": {
+"addr": "257350",
+"room": 63,
+"jp": "う、うん。自分が思った仕事が一番良いんじゃないかな…",
+"group": "replies",
+"refs": [
+"21d0f4"
+]
+},
+"P1126": {
+"addr": "257390",
+"room": 31,
+"jp": "%s0は…仕事なのね……",
+"group": "replies",
+"refs": [
+"21d100"
+]
+},
+"P1127": {
+"addr": "2573b0",
+"room": 47,
+"jp": "それも良いんだけど、自分の体を大切にしようね…",
+"group": "replies",
+"refs": [
+"21d104"
+]
+},
+"P1128": {
+"addr": "2573e0",
+"room": 31,
+"jp": "%s0は…仕事なのね…がんばろっ！",
+"group": "replies",
+"refs": [
+"21d110"
+]
+},
+"P1129": {
+"addr": "257400",
+"room": 31,
+"jp": "そ、そうだね…一緒にがんばろう",
+"group": "replies",
+"refs": [
+"21d114"
+]
+},
+"P1130": {
+"addr": "257420",
+"room": 31,
+"jp": "仕事かぁ…%s0ねぇ…どうしよう…",
+"group": "replies",
+"refs": [
+"21d120"
+]
+},
+"P1131": {
+"addr": "257440",
+"room": 47,
+"jp": "うん、今のうちから考えるのも重要なことだよ",
+"group": "replies",
+"refs": [
+"21d124"
+]
+}
+}

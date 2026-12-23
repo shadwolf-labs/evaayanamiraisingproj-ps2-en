@@ -1,0 +1,1698 @@
+[Cat_800000] Q: P0161 もっとくわしく・・・？
+  - menu: P0158 あいさつ   text: -
+        [Cat_810000] Q: P0157 いつ使うの？
+          - menu: P0153 朝   text: P0153 朝
+                [Cat_811000] Q: P0152 どうつかうの？
+                  - menu: P0148 出会い   text: P0148 出会い
+                  - menu: P0149 わかれ   text: P0149 わかれ
+                  - menu: P0150 再開   text: P0150 再開
+                  - menu: -   text: P0151 %s0は%s3使える、%s4のあいさつ
+          - menu: P0154 夜   text: P0154 夜
+                [Cat_811000] Q: P0152 どうつかうの？
+                  - menu: P0148 出会い   text: P0148 出会い
+                  - menu: P0149 わかれ   text: P0149 わかれ
+                  - menu: P0150 再開   text: P0150 再開
+                  - menu: -   text: P0151 %s0は%s3使える、%s4のあいさつ
+          - menu: P0155 昼   text: P0155 昼
+                [Cat_811000] Q: P0152 どうつかうの？
+                  - menu: P0148 出会い   text: P0148 出会い
+                  - menu: P0149 わかれ   text: P0149 わかれ
+                  - menu: P0150 再開   text: P0150 再開
+                  - menu: -   text: P0151 %s0は%s3使える、%s4のあいさつ
+          - menu: P0156 いつでも   text: P0156 いつでも
+                [Cat_811000] Q: P0152 どうつかうの？
+                  - menu: P0148 出会い   text: P0148 出会い
+                  - menu: P0149 わかれ   text: P0149 わかれ
+                  - menu: P0150 再開   text: P0150 再開
+                  - menu: -   text: P0151 %s0は%s3使える、%s4のあいさつ
+          - menu: -   text: -
+  - menu: P0159 職業   text: -
+        [Cat_820000] Q: P0147 どんな仕事なの？
+          - menu: P0140 お金がもうかる   text: P0140 お金がもうかる
+                [Cat_821000] Q: P0139 なにが必要？
+                  - menu: P0126 魅力が一番   text: P0127 魅力が一番の
+                  - menu: P0128 芸術性必須   text: P0129 芸術性必須の
+                  - menu: P0130 体力勝負   text: P0131 体力勝負の
+                  - menu: P0132 社交性重要   text: P0133 社交性が重要な
+                  - menu: P0134 資格必須   text: P0135 資格必須の
+                  - menu: P0136 道徳観念重要   text: P0137 道徳観念重要な
+                  - menu: -   text: P0138 %s0は%s4%s3仕事
+          - menu: P0141 かっこいい   text: P0141 かっこいい
+                [Cat_821000] Q: P0139 なにが必要？
+                  - menu: P0126 魅力が一番   text: P0127 魅力が一番の
+                  - menu: P0128 芸術性必須   text: P0129 芸術性必須の
+                  - menu: P0130 体力勝負   text: P0131 体力勝負の
+                  - menu: P0132 社交性重要   text: P0133 社交性が重要な
+                  - menu: P0134 資格必須   text: P0135 資格必須の
+                  - menu: P0136 道徳観念重要   text: P0137 道徳観念重要な
+                  - menu: -   text: P0138 %s0は%s4%s3仕事
+          - menu: P0142 有名になる   text: P0142 有名になる
+                [Cat_821000] Q: P0139 なにが必要？
+                  - menu: P0126 魅力が一番   text: P0127 魅力が一番の
+                  - menu: P0128 芸術性必須   text: P0129 芸術性必須の
+                  - menu: P0130 体力勝負   text: P0131 体力勝負の
+                  - menu: P0132 社交性重要   text: P0133 社交性が重要な
+                  - menu: P0134 資格必須   text: P0135 資格必須の
+                  - menu: P0136 道徳観念重要   text: P0137 道徳観念重要な
+                  - menu: -   text: P0138 %s0は%s4%s3仕事
+          - menu: P0143 危険   text: P0144 危険な
+                [Cat_821000] Q: P0139 なにが必要？
+                  - menu: P0126 魅力が一番   text: P0127 魅力が一番の
+                  - menu: P0128 芸術性必須   text: P0129 芸術性必須の
+                  - menu: P0130 体力勝負   text: P0131 体力勝負の
+                  - menu: P0132 社交性重要   text: P0133 社交性が重要な
+                  - menu: P0134 資格必須   text: P0135 資格必須の
+                  - menu: P0136 道徳観念重要   text: P0137 道徳観念重要な
+                  - menu: -   text: P0138 %s0は%s4%s3仕事
+          - menu: P0145 縁の下の力持ち   text: P0146 縁の下の力持ちな
+                [Cat_821000] Q: P0139 なにが必要？
+                  - menu: P0126 魅力が一番   text: P0127 魅力が一番の
+                  - menu: P0128 芸術性必須   text: P0129 芸術性必須の
+                  - menu: P0130 体力勝負   text: P0131 体力勝負の
+                  - menu: P0132 社交性重要   text: P0133 社交性が重要な
+                  - menu: P0134 資格必須   text: P0135 資格必須の
+                  - menu: P0136 道徳観念重要   text: P0137 道徳観念重要な
+                  - menu: -   text: P0138 %s0は%s4%s3仕事
+          - menu: -   text: -
+  - menu: P0160 家族   text: -
+        [Cat_830000] Q: P0125 もし私たち家族だとしたら、どんな関係？
+          - menu: P0118 親子   text: P0119 そう・・・
+          - menu: P0120 兄妹   text: P0119 そう・・・
+          - menu: P0121 姉弟   text: P0119 そう・・・
+          - menu: P0122 夫婦   text: P0123 うれしい・・・
+          - menu: -   text: ? %s3
+  - menu: -   text: -
+
+[Cat_700000] Q: P0227 もっと詳しく・・・
+  - menu: P0220 体の部位   text: P0221 体
+        [Cat_710000] Q: P0219 私にはいくつあるの？
+          - menu: P0211 ひとつ   text: P0212 ひとつだけある
+          - menu: P0213 ふたつ   text: P0214 ふたつある
+          - menu: P0215 たくさん   text: P0216 たくさんある
+          - menu: P0217 無い   text: P0217 無い
+          - menu: -   text: P0218 私の%s2には、%s0が%s3
+  - menu: P0222 生理現象   text: P0222 生理現象
+        [Cat_720000] Q: P0210 どんなときそうなるの？
+          - menu: P0206 健康なとき   text: P0206 健康なとき
+          - menu: P0207 調子が悪いとき   text: P0207 調子が悪いとき
+          - menu: P0208 興奮したとき   text: P0208 興奮したとき
+          - menu: -   text: P0209 %s0は%s3の%s2
+  - menu: P0223 感情   text: ? 
+        [Cat_730000] Q: P0205 私にはわからない・・・どれがどんな役に立つのか
+          - menu: P0202 いつかわかるよ   text: -
+                [Cat_731000] Q: #20202020
+          - menu: P0203 ぼくが教えるよ   text: -
+                [Cat_732000] Q: -
+          - menu: P0204 知らなくて良し   text: -
+                [Cat_733000] Q: -
+          - menu: -   text: -
+  - menu: P0224 容姿   text: P0225 容姿端麗
+        [Cat_740000] Q: P0179 あなたはそういう人がすきなの？
+          - menu: P0170 大好き   text: P0171 が大好き
+          - menu: P0172 わりと好き   text: P0173 がわりと好き
+          - menu: P0174 嫌い   text: P0175 が嫌い
+          - menu: P0176 どうでもいい   text: P0177 はどうでもいい
+          - menu: -   text: P0178 %sp三尉は%s2な%s0%s3
+  - menu: P0226 病気   text: ? 
+        [Cat_750000] Q: P0169 痛い？
+          - menu: P0162 熱い   text: P0162 熱い
+          - menu: P0163 痛い   text: P0163 痛い
+          - menu: P0164 痒い   text: P0164 痒い
+          - menu: P0165 苦しい   text: P0165 苦しい
+          - menu: P0166 気持ち悪い   text: P0166 気持ち悪い
+          - menu: P0167 寒い   text: P0167 寒い
+          - menu: -   text: P0168 %s0は%s3病気
+  - menu: -   text: -
+
+[Cat_600000] Q: P0298 どんなジャンル？
+  - menu: P0286 映画   text: P0286 映画
+        [Cat_610000] Q: P0241 もっとくわしく・・・
+          - menu: P0285 作品タイトル   text: -
+                [Cat_611000] Q: P0284 あなたの感想は？
+                  - menu: P0272 笑えた   text: P0273 笑える
+                        [Cat_611100] Q: P0233 そういうのが好きなの？
+                          - menu: P0228 好き   text: P0228 好き
+                          - menu: P0174 嫌い   text: P0174 嫌い
+                          - menu: P0229 そうでもない   text: P0230 まあまあ
+                          - menu: P0231 バイブル   text: P0231 バイブル
+                          - menu: -   text: P0263 %sp三尉は、%s4%s2の、%s0が%s5
+                  - menu: P0274 泣けた   text: P0275 泣ける
+                        [Cat_611100] Q: P0233 そういうのが好きなの？
+                          - menu: P0228 好き   text: P0228 好き
+                          - menu: P0174 嫌い   text: P0174 嫌い
+                          - menu: P0229 そうでもない   text: P0230 まあまあ
+                          - menu: P0231 バイブル   text: P0231 バイブル
+                          - menu: -   text: P0263 %sp三尉は、%s4%s2の、%s0が%s5
+                  - menu: P0276 楽しめた   text: P0277 楽しめる
+                        [Cat_611100] Q: P0233 そういうのが好きなの？
+                          - menu: P0228 好き   text: P0228 好き
+                          - menu: P0174 嫌い   text: P0174 嫌い
+                          - menu: P0229 そうでもない   text: P0230 まあまあ
+                          - menu: P0231 バイブル   text: P0231 バイブル
+                          - menu: -   text: P0263 %sp三尉は、%s4%s2の、%s0が%s5
+                  - menu: P0278 恐かった   text: P0279 恐い
+                        [Cat_611100] Q: P0233 そういうのが好きなの？
+                          - menu: P0228 好き   text: P0228 好き
+                          - menu: P0174 嫌い   text: P0174 嫌い
+                          - menu: P0229 そうでもない   text: P0230 まあまあ
+                          - menu: P0231 バイブル   text: P0231 バイブル
+                          - menu: -   text: P0263 %sp三尉は、%s4%s2の、%s0が%s5
+                  - menu: P0280 えっちだった   text: P0281 えっちな
+                        [Cat_611100] Q: P0233 そういうのが好きなの？
+                          - menu: P0228 好き   text: P0228 好き
+                          - menu: P0174 嫌い   text: P0174 嫌い
+                          - menu: P0229 そうでもない   text: P0230 まあまあ
+                          - menu: P0231 バイブル   text: P0231 バイブル
+                          - menu: -   text: P0263 %sp三尉は、%s4%s2の、%s0が%s5
+                  - menu: P0282 腹がたった   text: P0283 腹がたつ
+                        [Cat_611100] Q: P0233 そういうのが好きなの？
+                          - menu: P0228 好き   text: P0228 好き
+                          - menu: P0174 嫌い   text: P0174 嫌い
+                          - menu: P0229 そうでもない   text: P0230 まあまあ
+                          - menu: P0231 バイブル   text: P0231 バイブル
+                          - menu: -   text: P0263 %sp三尉は、%s4%s2の、%s0が%s5
+                  - menu: -   text: -
+          - menu: -   text: -
+  - menu: P0287 音楽   text: P0287 音楽
+        [Cat_620000] Q: P0284 あなたの感想は？
+          - menu: P0272 笑えた   text: P0273 笑える
+                [Cat_621000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0242 %sp三尉は、%s3%s2の、%s0が%s4
+          - menu: P0274 泣けた   text: P0275 泣ける
+                [Cat_621000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0242 %sp三尉は、%s3%s2の、%s0が%s4
+          - menu: P0276 楽しめた   text: P0277 楽しめる
+                [Cat_621000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0242 %sp三尉は、%s3%s2の、%s0が%s4
+          - menu: P0278 恐かった   text: P0279 恐い
+                [Cat_621000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0242 %sp三尉は、%s3%s2の、%s0が%s4
+          - menu: P0280 えっちだった   text: P0281 えっちな
+                [Cat_621000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0242 %sp三尉は、%s3%s2の、%s0が%s4
+          - menu: P0282 腹がたった   text: P0283 腹がたつ
+                [Cat_621000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0242 %sp三尉は、%s3%s2の、%s0が%s4
+          - menu: -   text: -
+  - menu: P0288 ゲーム   text: P0288 ゲーム
+        [Cat_620000] Q: P0284 あなたの感想は？
+          - menu: P0272 笑えた   text: P0273 笑える
+                [Cat_621000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0242 %sp三尉は、%s3%s2の、%s0が%s4
+          - menu: P0274 泣けた   text: P0275 泣ける
+                [Cat_621000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0242 %sp三尉は、%s3%s2の、%s0が%s4
+          - menu: P0276 楽しめた   text: P0277 楽しめる
+                [Cat_621000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0242 %sp三尉は、%s3%s2の、%s0が%s4
+          - menu: P0278 恐かった   text: P0279 恐い
+                [Cat_621000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0242 %sp三尉は、%s3%s2の、%s0が%s4
+          - menu: P0280 えっちだった   text: P0281 えっちな
+                [Cat_621000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0242 %sp三尉は、%s3%s2の、%s0が%s4
+          - menu: P0282 腹がたった   text: P0283 腹がたつ
+                [Cat_621000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0242 %sp三尉は、%s3%s2の、%s0が%s4
+          - menu: -   text: -
+  - menu: P0289 本   text: P0289 本
+        [Cat_620000] Q: P0284 あなたの感想は？
+          - menu: P0272 笑えた   text: P0273 笑える
+                [Cat_621000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0242 %sp三尉は、%s3%s2の、%s0が%s4
+          - menu: P0274 泣けた   text: P0275 泣ける
+                [Cat_621000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0242 %sp三尉は、%s3%s2の、%s0が%s4
+          - menu: P0276 楽しめた   text: P0277 楽しめる
+                [Cat_621000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0242 %sp三尉は、%s3%s2の、%s0が%s4
+          - menu: P0278 恐かった   text: P0279 恐い
+                [Cat_621000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0242 %sp三尉は、%s3%s2の、%s0が%s4
+          - menu: P0280 えっちだった   text: P0281 えっちな
+                [Cat_621000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0242 %sp三尉は、%s3%s2の、%s0が%s4
+          - menu: P0282 腹がたった   text: P0283 腹がたつ
+                [Cat_621000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0242 %sp三尉は、%s3%s2の、%s0が%s4
+          - menu: -   text: -
+  - menu: P0290 マンガ   text: P0290 マンガ
+        [Cat_620000] Q: P0284 あなたの感想は？
+          - menu: P0272 笑えた   text: P0273 笑える
+                [Cat_621000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0242 %sp三尉は、%s3%s2の、%s0が%s4
+          - menu: P0274 泣けた   text: P0275 泣ける
+                [Cat_621000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0242 %sp三尉は、%s3%s2の、%s0が%s4
+          - menu: P0276 楽しめた   text: P0277 楽しめる
+                [Cat_621000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0242 %sp三尉は、%s3%s2の、%s0が%s4
+          - menu: P0278 恐かった   text: P0279 恐い
+                [Cat_621000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0242 %sp三尉は、%s3%s2の、%s0が%s4
+          - menu: P0280 えっちだった   text: P0281 えっちな
+                [Cat_621000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0242 %sp三尉は、%s3%s2の、%s0が%s4
+          - menu: P0282 腹がたった   text: P0283 腹がたつ
+                [Cat_621000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0242 %sp三尉は、%s3%s2の、%s0が%s4
+          - menu: -   text: -
+  - menu: P0291 アニメ   text: P0291 アニメ
+        [Cat_620000] Q: P0284 あなたの感想は？
+          - menu: P0272 笑えた   text: P0273 笑える
+                [Cat_621000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0242 %sp三尉は、%s3%s2の、%s0が%s4
+          - menu: P0274 泣けた   text: P0275 泣ける
+                [Cat_621000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0242 %sp三尉は、%s3%s2の、%s0が%s4
+          - menu: P0276 楽しめた   text: P0277 楽しめる
+                [Cat_621000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0242 %sp三尉は、%s3%s2の、%s0が%s4
+          - menu: P0278 恐かった   text: P0279 恐い
+                [Cat_621000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0242 %sp三尉は、%s3%s2の、%s0が%s4
+          - menu: P0280 えっちだった   text: P0281 えっちな
+                [Cat_621000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0242 %sp三尉は、%s3%s2の、%s0が%s4
+          - menu: P0282 腹がたった   text: P0283 腹がたつ
+                [Cat_621000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0242 %sp三尉は、%s3%s2の、%s0が%s4
+          - menu: -   text: -
+  - menu: P0292 ＴＶ   text: P0293 ＴＶ番組
+        [Cat_620000] Q: P0284 あなたの感想は？
+          - menu: P0272 笑えた   text: P0273 笑える
+                [Cat_621000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0242 %sp三尉は、%s3%s2の、%s0が%s4
+          - menu: P0274 泣けた   text: P0275 泣ける
+                [Cat_621000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0242 %sp三尉は、%s3%s2の、%s0が%s4
+          - menu: P0276 楽しめた   text: P0277 楽しめる
+                [Cat_621000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0242 %sp三尉は、%s3%s2の、%s0が%s4
+          - menu: P0278 恐かった   text: P0279 恐い
+                [Cat_621000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0242 %sp三尉は、%s3%s2の、%s0が%s4
+          - menu: P0280 えっちだった   text: P0281 えっちな
+                [Cat_621000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0242 %sp三尉は、%s3%s2の、%s0が%s4
+          - menu: P0282 腹がたった   text: P0283 腹がたつ
+                [Cat_621000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0242 %sp三尉は、%s3%s2の、%s0が%s4
+          - menu: -   text: -
+  - menu: P0294 コンピューター   text: P0294 コンピューター
+        [Cat_680000] Q: P0241 もっとくわしく・・・
+          - menu: P0271 道具   text: -
+                [Cat_681000] Q: P0270 あなたはよく使うの？
+                  - menu: P0264 毎日   text: P0265 毎日ＯＫな
+                        [Cat_611100] Q: P0233 そういうのが好きなの？
+                          - menu: P0228 好き   text: P0228 好き
+                          - menu: P0174 嫌い   text: P0174 嫌い
+                          - menu: P0229 そうでもない   text: P0230 まあまあ
+                          - menu: P0231 バイブル   text: P0231 バイブル
+                          - menu: -   text: P0263 %sp三尉は、%s4%s2の、%s0が%s5
+                  - menu: P0266 たまに   text: P0267 たまに使う
+                        [Cat_611100] Q: P0233 そういうのが好きなの？
+                          - menu: P0228 好き   text: P0228 好き
+                          - menu: P0174 嫌い   text: P0174 嫌い
+                          - menu: P0229 そうでもない   text: P0230 まあまあ
+                          - menu: P0231 バイブル   text: P0231 バイブル
+                          - menu: -   text: P0263 %sp三尉は、%s4%s2の、%s0が%s5
+                  - menu: P0268 ぜんぜん   text: P0269 使わない
+                        [Cat_611100] Q: P0233 そういうのが好きなの？
+                          - menu: P0228 好き   text: P0228 好き
+                          - menu: P0174 嫌い   text: P0174 嫌い
+                          - menu: P0229 そうでもない   text: P0230 まあまあ
+                          - menu: P0231 バイブル   text: P0231 バイブル
+                          - menu: -   text: P0263 %sp三尉は、%s4%s2の、%s0が%s5
+                  - menu: -   text: -
+          - menu: P0240 その他   text: -
+                [Cat_682000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0262 %sp三尉は、%s2の、%s0が%s4
+          - menu: -   text: -
+  - menu: P0295 スポーツ   text: P0295 スポーツ
+        [Cat_690000] Q: P0261 どんなスポーツ？
+          - menu: P0257 球技   text: P0257 球技
+                [Cat_691000] Q: P0256 何が大切？
+                  - menu: P0250 速さ   text: P0250 速さ
+                  - menu: P0251 力強さ   text: P0251 力強さ
+                  - menu: P0252 美しさ   text: P0252 美しさ
+                  - menu: P0253 団結力   text: P0253 団結力
+                  - menu: P0254 正確さ   text: P0254 正確さ
+                  - menu: -   text: P0255 %s0は%s4が大事な%s3
+          - menu: P0258 陸上競技   text: P0258 陸上競技
+                [Cat_691000] Q: P0256 何が大切？
+                  - menu: P0250 速さ   text: P0250 速さ
+                  - menu: P0251 力強さ   text: P0251 力強さ
+                  - menu: P0252 美しさ   text: P0252 美しさ
+                  - menu: P0253 団結力   text: P0253 団結力
+                  - menu: P0254 正確さ   text: P0254 正確さ
+                  - menu: -   text: P0255 %s0は%s4が大事な%s3
+          - menu: P0259 水中競技   text: P0259 水中競技
+                [Cat_691000] Q: P0256 何が大切？
+                  - menu: P0250 速さ   text: P0250 速さ
+                  - menu: P0251 力強さ   text: P0251 力強さ
+                  - menu: P0252 美しさ   text: P0252 美しさ
+                  - menu: P0253 団結力   text: P0253 団結力
+                  - menu: P0254 正確さ   text: P0254 正確さ
+                  - menu: -   text: P0255 %s0は%s4が大事な%s3
+          - menu: P0260 格闘   text: P0260 格闘
+                [Cat_691000] Q: P0256 何が大切？
+                  - menu: P0250 速さ   text: P0250 速さ
+                  - menu: P0251 力強さ   text: P0251 力強さ
+                  - menu: P0252 美しさ   text: P0252 美しさ
+                  - menu: P0253 団結力   text: P0253 団結力
+                  - menu: P0254 正確さ   text: P0254 正確さ
+                  - menu: -   text: P0255 %s0は%s4が大事な%s3
+          - menu: -   text: -
+  - menu: P0296 レジャー   text: P0296 レジャー
+        [Cat_6A0000] Q: P0249 どこでやるの？
+          - menu: P0243 屋内   text: P0244 屋内の
+                [Cat_621000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0242 %sp三尉は、%s3%s2の、%s0が%s4
+          - menu: P0245 屋外   text: P0246 屋外の
+                [Cat_621000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0242 %sp三尉は、%s3%s2の、%s0が%s4
+          - menu: P0247 どこでも   text: P0248 どこでもＯＫの
+                [Cat_621000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0242 %sp三尉は、%s3%s2の、%s0が%s4
+          - menu: -   text: -
+  - menu: P0297 ブランド   text: P0297 ブランド
+        [Cat_6B0000] Q: P0241 もっとくわしく・・・
+          - menu: P0234 着るもの   text: P0235 を着るのが
+                [Cat_6B1000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0232 %sp三尉は、%s2の%s0%s3%s4
+          - menu: P0236 食べるもの   text: P0237 を食べるのが
+                [Cat_6B1000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0232 %sp三尉は、%s2の%s0%s3%s4
+          - menu: P0238 使うもの   text: P0239 を使うのが
+                [Cat_6B1000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0232 %sp三尉は、%s2の%s0%s3%s4
+          - menu: P0240 その他   text: ? 
+                [Cat_6B1000] Q: P0233 そういうのが好きなの？
+                  - menu: P0228 好き   text: P0228 好き
+                  - menu: P0174 嫌い   text: P0174 嫌い
+                  - menu: P0229 そうでもない   text: P0230 まあまあ
+                  - menu: P0231 バイブル   text: P0231 バイブル
+                  - menu: -   text: P0232 %sp三尉は、%s2の%s0%s3%s4
+          - menu: -   text: -
+  - menu: -   text: -
+
+[Cat_500000] Q: P0311 どんな所？
+  - menu: P0305 きれい   text: P0306 きれいな
+        [Cat_510000] Q: P0304 あなたにとってそこは何？
+          - menu: P0299 思い出の地   text: P0299 思い出の地
+          - menu: P0300 憧れの地   text: P0300 憧れの地
+          - menu: P0301 出生地   text: P0301 出生地
+          - menu: P0302 忘れたい場所   text: P0302 忘れたい場所
+          - menu: -   text: P0303 %s2%s0は%sp三尉にとって%s3
+  - menu: P0143 危険   text: P0144 危険な
+        [Cat_510000] Q: P0304 あなたにとってそこは何？
+          - menu: P0299 思い出の地   text: P0299 思い出の地
+          - menu: P0300 憧れの地   text: P0300 憧れの地
+          - menu: P0301 出生地   text: P0301 出生地
+          - menu: P0302 忘れたい場所   text: P0302 忘れたい場所
+          - menu: -   text: P0303 %s2%s0は%sp三尉にとって%s3
+  - menu: P0307 楽しい   text: P0307 楽しい
+        [Cat_510000] Q: P0304 あなたにとってそこは何？
+          - menu: P0299 思い出の地   text: P0299 思い出の地
+          - menu: P0300 憧れの地   text: P0300 憧れの地
+          - menu: P0301 出生地   text: P0301 出生地
+          - menu: P0302 忘れたい場所   text: P0302 忘れたい場所
+          - menu: -   text: P0303 %s2%s0は%sp三尉にとって%s3
+  - menu: P0308 寂しい   text: P0308 寂しい
+        [Cat_510000] Q: P0304 あなたにとってそこは何？
+          - menu: P0299 思い出の地   text: P0299 思い出の地
+          - menu: P0300 憧れの地   text: P0300 憧れの地
+          - menu: P0301 出生地   text: P0301 出生地
+          - menu: P0302 忘れたい場所   text: P0302 忘れたい場所
+          - menu: -   text: P0303 %s2%s0は%sp三尉にとって%s3
+  - menu: P0309 厳しい自然   text: P0310 厳しい自然の
+        [Cat_510000] Q: P0304 あなたにとってそこは何？
+          - menu: P0299 思い出の地   text: P0299 思い出の地
+          - menu: P0300 憧れの地   text: P0300 憧れの地
+          - menu: P0301 出生地   text: P0301 出生地
+          - menu: P0302 忘れたい場所   text: P0302 忘れたい場所
+          - menu: -   text: P0303 %s2%s0は%sp三尉にとって%s3
+  - menu: -   text: -
+
+[Cat_400000] Q: P0362 どんなもの？
+  - menu: P0357 菓子・デザート   text: P0357 菓子・デザート
+        [Cat_410000] Q: P0354 どんな味？
+          - menu: P0349 甘い   text: P0349 甘い
+                [Cat_441000] Q: P0318 どれくらい好き？
+                  - menu: P0312 毎日ＯＫ   text: P0313 毎日ＯＫの
+                  - menu: P0319 たまに食べたい   text: P0319 たまに食べたい
+                  - menu: P0320 出されたら食べる   text: P0320 出されたら食べる
+                  - menu: P0316 見たくもない   text: P0316 見たくもない
+                  - menu: -   text: P0317 %s0は、%s4%s3%s2
+          - menu: P0350 しょっぱい   text: P0350 しょっぱい
+                [Cat_441000] Q: P0318 どれくらい好き？
+                  - menu: P0312 毎日ＯＫ   text: P0313 毎日ＯＫの
+                  - menu: P0319 たまに食べたい   text: P0319 たまに食べたい
+                  - menu: P0320 出されたら食べる   text: P0320 出されたら食べる
+                  - menu: P0316 見たくもない   text: P0316 見たくもない
+                  - menu: -   text: P0317 %s0は、%s4%s3%s2
+          - menu: P0351 からい   text: P0351 からい
+                [Cat_441000] Q: P0318 どれくらい好き？
+                  - menu: P0312 毎日ＯＫ   text: P0313 毎日ＯＫの
+                  - menu: P0319 たまに食べたい   text: P0319 たまに食べたい
+                  - menu: P0320 出されたら食べる   text: P0320 出されたら食べる
+                  - menu: P0316 見たくもない   text: P0316 見たくもない
+                  - menu: -   text: P0317 %s0は、%s4%s3%s2
+          - menu: P0352 すっぱい   text: P0352 すっぱい
+                [Cat_441000] Q: P0318 どれくらい好き？
+                  - menu: P0312 毎日ＯＫ   text: P0313 毎日ＯＫの
+                  - menu: P0319 たまに食べたい   text: P0319 たまに食べたい
+                  - menu: P0320 出されたら食べる   text: P0320 出されたら食べる
+                  - menu: P0316 見たくもない   text: P0316 見たくもない
+                  - menu: -   text: P0317 %s0は、%s4%s3%s2
+          - menu: P0353 ほろ苦い   text: P0353 ほろ苦い
+                [Cat_441000] Q: P0318 どれくらい好き？
+                  - menu: P0312 毎日ＯＫ   text: P0313 毎日ＯＫの
+                  - menu: P0319 たまに食べたい   text: P0319 たまに食べたい
+                  - menu: P0320 出されたら食べる   text: P0320 出されたら食べる
+                  - menu: P0316 見たくもない   text: P0316 見たくもない
+                  - menu: -   text: P0317 %s0は、%s4%s3%s2
+          - menu: -   text: -
+  - menu: P0358 飲み物   text: P0358 飲み物
+        [Cat_420000] Q: P0348 もっとくわしく？
+          - menu: P0342 果汁系   text: P0342 果汁系
+                [Cat_421000] Q: P0318 どれくらい好き？
+                  - menu: P0312 毎日ＯＫ   text: P0313 毎日ＯＫの
+                  - menu: P0314 たまに飲みたい   text: P0314 たまに飲みたい
+                  - menu: P0315 出されたら飲む   text: P0315 出されたら飲む
+                  - menu: P0316 見たくもない   text: P0316 見たくもない
+                  - menu: -   text: P0317 %s0は、%s4%s3%s2
+          - menu: P0343 炭酸系   text: P0343 炭酸系
+                [Cat_421000] Q: P0318 どれくらい好き？
+                  - menu: P0312 毎日ＯＫ   text: P0313 毎日ＯＫの
+                  - menu: P0314 たまに飲みたい   text: P0314 たまに飲みたい
+                  - menu: P0315 出されたら飲む   text: P0315 出されたら飲む
+                  - menu: P0316 見たくもない   text: P0316 見たくもない
+                  - menu: -   text: P0317 %s0は、%s4%s3%s2
+          - menu: P0344 お茶系   text: P0344 お茶系
+                [Cat_421000] Q: P0318 どれくらい好き？
+                  - menu: P0312 毎日ＯＫ   text: P0313 毎日ＯＫの
+                  - menu: P0314 たまに飲みたい   text: P0314 たまに飲みたい
+                  - menu: P0315 出されたら飲む   text: P0315 出されたら飲む
+                  - menu: P0316 見たくもない   text: P0316 見たくもない
+                  - menu: -   text: P0317 %s0は、%s4%s3%s2
+          - menu: P0345 スポーツ飲料   text: P0346 スポーツ飲料系
+                [Cat_421000] Q: P0318 どれくらい好き？
+                  - menu: P0312 毎日ＯＫ   text: P0313 毎日ＯＫの
+                  - menu: P0314 たまに飲みたい   text: P0314 たまに飲みたい
+                  - menu: P0315 出されたら飲む   text: P0315 出されたら飲む
+                  - menu: P0316 見たくもない   text: P0316 見たくもない
+                  - menu: -   text: P0317 %s0は、%s4%s3%s2
+          - menu: P0347 アルコール系   text: P0347 アルコール系
+                [Cat_421000] Q: P0318 どれくらい好き？
+                  - menu: P0312 毎日ＯＫ   text: P0313 毎日ＯＫの
+                  - menu: P0314 たまに飲みたい   text: P0314 たまに飲みたい
+                  - menu: P0315 出されたら飲む   text: P0315 出されたら飲む
+                  - menu: P0316 見たくもない   text: P0316 見たくもない
+                  - menu: -   text: P0317 %s0は、%s4%s3%s2
+          - menu: -   text: -
+  - menu: P0359 料理   text: P0359 料理
+        [Cat_430000] Q: P0341 ジャンルは？
+          - menu: P0330 和食   text: P0331 和食の
+                [Cat_441000] Q: P0318 どれくらい好き？
+                  - menu: P0312 毎日ＯＫ   text: P0313 毎日ＯＫの
+                  - menu: P0319 たまに食べたい   text: P0319 たまに食べたい
+                  - menu: P0320 出されたら食べる   text: P0320 出されたら食べる
+                  - menu: P0316 見たくもない   text: P0316 見たくもない
+                  - menu: -   text: P0317 %s0は、%s4%s3%s2
+          - menu: P0332 洋食   text: P0333 洋食の
+                [Cat_441000] Q: P0318 どれくらい好き？
+                  - menu: P0312 毎日ＯＫ   text: P0313 毎日ＯＫの
+                  - menu: P0319 たまに食べたい   text: P0319 たまに食べたい
+                  - menu: P0320 出されたら食べる   text: P0320 出されたら食べる
+                  - menu: P0316 見たくもない   text: P0316 見たくもない
+                  - menu: -   text: P0317 %s0は、%s4%s3%s2
+          - menu: P0334 中華   text: P0335 中華の
+                [Cat_441000] Q: P0318 どれくらい好き？
+                  - menu: P0312 毎日ＯＫ   text: P0313 毎日ＯＫの
+                  - menu: P0319 たまに食べたい   text: P0319 たまに食べたい
+                  - menu: P0320 出されたら食べる   text: P0320 出されたら食べる
+                  - menu: P0316 見たくもない   text: P0316 見たくもない
+                  - menu: -   text: P0317 %s0は、%s4%s3%s2
+          - menu: P0336 エスニック   text: P0337 エスニックな
+                [Cat_441000] Q: P0318 どれくらい好き？
+                  - menu: P0312 毎日ＯＫ   text: P0313 毎日ＯＫの
+                  - menu: P0319 たまに食べたい   text: P0319 たまに食べたい
+                  - menu: P0320 出されたら食べる   text: P0320 出されたら食べる
+                  - menu: P0316 見たくもない   text: P0316 見たくもない
+                  - menu: -   text: P0317 %s0は、%s4%s3%s2
+          - menu: P0338 ファストフード   text: P0338 ファストフード
+                [Cat_441000] Q: P0318 どれくらい好き？
+                  - menu: P0312 毎日ＯＫ   text: P0313 毎日ＯＫの
+                  - menu: P0319 たまに食べたい   text: P0319 たまに食べたい
+                  - menu: P0320 出されたら食べる   text: P0320 出されたら食べる
+                  - menu: P0316 見たくもない   text: P0316 見たくもない
+                  - menu: -   text: P0317 %s0は、%s4%s3%s2
+          - menu: P0339 その他定番   text: P0340 その他の
+                [Cat_441000] Q: P0318 どれくらい好き？
+                  - menu: P0312 毎日ＯＫ   text: P0313 毎日ＯＫの
+                  - menu: P0319 たまに食べたい   text: P0319 たまに食べたい
+                  - menu: P0320 出されたら食べる   text: P0320 出されたら食べる
+                  - menu: P0316 見たくもない   text: P0316 見たくもない
+                  - menu: -   text: P0317 %s0は、%s4%s3%s2
+          - menu: -   text: -
+  - menu: P0360 食材   text: P0360 食材
+        [Cat_440000] Q: P0329 どこで採れるの？
+          - menu: P0321 海   text: P0322 海で採れる
+                [Cat_441000] Q: P0318 どれくらい好き？
+                  - menu: P0312 毎日ＯＫ   text: P0313 毎日ＯＫの
+                  - menu: P0319 たまに食べたい   text: P0319 たまに食べたい
+                  - menu: P0320 出されたら食べる   text: P0320 出されたら食べる
+                  - menu: P0316 見たくもない   text: P0316 見たくもない
+                  - menu: -   text: P0317 %s0は、%s4%s3%s2
+          - menu: P0323 山   text: P0324 山で採れる
+                [Cat_441000] Q: P0318 どれくらい好き？
+                  - menu: P0312 毎日ＯＫ   text: P0313 毎日ＯＫの
+                  - menu: P0319 たまに食べたい   text: P0319 たまに食べたい
+                  - menu: P0320 出されたら食べる   text: P0320 出されたら食べる
+                  - menu: P0316 見たくもない   text: P0316 見たくもない
+                  - menu: -   text: P0317 %s0は、%s4%s3%s2
+          - menu: P0325 畑   text: P0326 畑で採れる
+                [Cat_441000] Q: P0318 どれくらい好き？
+                  - menu: P0312 毎日ＯＫ   text: P0313 毎日ＯＫの
+                  - menu: P0319 たまに食べたい   text: P0319 たまに食べたい
+                  - menu: P0320 出されたら食べる   text: P0320 出されたら食べる
+                  - menu: P0316 見たくもない   text: P0316 見たくもない
+                  - menu: -   text: P0317 %s0は、%s4%s3%s2
+          - menu: P0327 ナゾ   text: P0328 どこで採れるかわからない
+                [Cat_441000] Q: P0318 どれくらい好き？
+                  - menu: P0312 毎日ＯＫ   text: P0313 毎日ＯＫの
+                  - menu: P0319 たまに食べたい   text: P0319 たまに食べたい
+                  - menu: P0320 出されたら食べる   text: P0320 出されたら食べる
+                  - menu: P0316 見たくもない   text: P0316 見たくもない
+                  - menu: -   text: P0317 %s0は、%s4%s3%s2
+          - menu: -   text: -
+  - menu: P0361 調味料   text: P0361 調味料
+        [Cat_450000] Q: P0354 どんな味？
+          - menu: P0349 甘い   text: P0349 甘い
+                [Cat_441000] Q: P0318 どれくらい好き？
+                  - menu: P0312 毎日ＯＫ   text: P0313 毎日ＯＫの
+                  - menu: P0319 たまに食べたい   text: P0319 たまに食べたい
+                  - menu: P0320 出されたら食べる   text: P0320 出されたら食べる
+                  - menu: P0316 見たくもない   text: P0316 見たくもない
+                  - menu: -   text: P0317 %s0は、%s4%s3%s2
+          - menu: P0350 しょっぱい   text: P0350 しょっぱい
+                [Cat_441000] Q: P0318 どれくらい好き？
+                  - menu: P0312 毎日ＯＫ   text: P0313 毎日ＯＫの
+                  - menu: P0319 たまに食べたい   text: P0319 たまに食べたい
+                  - menu: P0320 出されたら食べる   text: P0320 出されたら食べる
+                  - menu: P0316 見たくもない   text: P0316 見たくもない
+                  - menu: -   text: P0317 %s0は、%s4%s3%s2
+          - menu: P0351 からい   text: P0351 からい
+                [Cat_441000] Q: P0318 どれくらい好き？
+                  - menu: P0312 毎日ＯＫ   text: P0313 毎日ＯＫの
+                  - menu: P0319 たまに食べたい   text: P0319 たまに食べたい
+                  - menu: P0320 出されたら食べる   text: P0320 出されたら食べる
+                  - menu: P0316 見たくもない   text: P0316 見たくもない
+                  - menu: -   text: P0317 %s0は、%s4%s3%s2
+          - menu: P0352 すっぱい   text: P0352 すっぱい
+                [Cat_441000] Q: P0318 どれくらい好き？
+                  - menu: P0312 毎日ＯＫ   text: P0313 毎日ＯＫの
+                  - menu: P0319 たまに食べたい   text: P0319 たまに食べたい
+                  - menu: P0320 出されたら食べる   text: P0320 出されたら食べる
+                  - menu: P0316 見たくもない   text: P0316 見たくもない
+                  - menu: -   text: P0317 %s0は、%s4%s3%s2
+          - menu: P0355 ふしぎ   text: P0356 ふしぎな味の
+                [Cat_441000] Q: P0318 どれくらい好き？
+                  - menu: P0312 毎日ＯＫ   text: P0313 毎日ＯＫの
+                  - menu: P0319 たまに食べたい   text: P0319 たまに食べたい
+                  - menu: P0320 出されたら食べる   text: P0320 出されたら食べる
+                  - menu: P0316 見たくもない   text: P0316 見たくもない
+                  - menu: -   text: P0317 %s0は、%s4%s3%s2
+          - menu: -   text: -
+  - menu: -   text: -
+
+[Cat_300000] Q: P0384 誰が作ったの？
+  - menu: P0382 人が造りし物   text: -
+        [Cat_310000] Q: P0381 なぜ作ったの？
+          - menu: P0376 生きのびるため   text: P0376 生きのびるため
+                [Cat_311000] Q: P0375 それはあなたにとって何？
+                  - menu: P0369 大切な物   text: P0369 大切な物
+                  - menu: P0370 いらない物   text: P0370 いらない物
+                  - menu: P0371 やすらぐ物   text: P0371 やすらぐ物
+                  - menu: P0372 嫌いなもの   text: P0372 嫌いなもの
+                  - menu: P0373 便利なもの   text: P0373 便利なもの
+                  - menu: -   text: P0374 人が%s3造った%s0は、%sp三尉にとって%s4
+          - menu: P0377 誰かを喜ばすため   text: P0377 誰かを喜ばすため
+                [Cat_311000] Q: P0375 それはあなたにとって何？
+                  - menu: P0369 大切な物   text: P0369 大切な物
+                  - menu: P0370 いらない物   text: P0370 いらない物
+                  - menu: P0371 やすらぐ物   text: P0371 やすらぐ物
+                  - menu: P0372 嫌いなもの   text: P0372 嫌いなもの
+                  - menu: P0373 便利なもの   text: P0373 便利なもの
+                  - menu: -   text: P0374 人が%s3造った%s0は、%sp三尉にとって%s4
+          - menu: P0378 必要にせまられて   text: P0378 必要にせまられて
+                [Cat_311000] Q: P0375 それはあなたにとって何？
+                  - menu: P0369 大切な物   text: P0369 大切な物
+                  - menu: P0370 いらない物   text: P0370 いらない物
+                  - menu: P0371 やすらぐ物   text: P0371 やすらぐ物
+                  - menu: P0372 嫌いなもの   text: P0372 嫌いなもの
+                  - menu: P0373 便利なもの   text: P0373 便利なもの
+                  - menu: -   text: P0374 人が%s3造った%s0は、%sp三尉にとって%s4
+          - menu: P0379 ほんの思いつき   text: P0380 ほんの思いつきで
+                [Cat_311000] Q: P0375 それはあなたにとって何？
+                  - menu: P0369 大切な物   text: P0369 大切な物
+                  - menu: P0370 いらない物   text: P0370 いらない物
+                  - menu: P0371 やすらぐ物   text: P0371 やすらぐ物
+                  - menu: P0372 嫌いなもの   text: P0372 嫌いなもの
+                  - menu: P0373 便利なもの   text: P0373 便利なもの
+                  - menu: -   text: P0374 人が%s3造った%s0は、%sp三尉にとって%s4
+          - menu: -   text: -
+  - menu: P0383 神が造りし物   text: -
+        [Cat_320000] Q: P0362 どんなもの？
+          - menu: P0363 天体   text: P0363 天体
+          - menu: P0364 物質   text: P0364 物質
+          - menu: P0365 地形   text: P0365 地形
+          - menu: P0366 自然現象   text: P0366 自然現象
+          - menu: P0367 真理   text: P0367 真理
+          - menu: -   text: P0368 %s0は、神が造った%s3
+  - menu: -   text: -
+
+[Cat_200000] Q: P0408 動物？
+  - menu: P0405 動物   text: P0405 動物
+        [Cat_210000] Q: P0404 どこにいるの？
+          - menu: P0398 陸上   text: P0399 陸の上にいる
+                [Cat_211000] Q: P0397 怖くはない？
+                  - menu: P0392 かわいい   text: P0392 かわいい
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: P0393 怖い   text: P0393 怖い
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: P0394 ぶきみ   text: P0395 ぶきみな
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: P0141 かっこいい   text: P0141 かっこいい
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: P0396 おいしい   text: P0396 おいしい
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: -   text: -
+          - menu: P0400 水中   text: P0401 水の中にいる
+                [Cat_211000] Q: P0397 怖くはない？
+                  - menu: P0392 かわいい   text: P0392 かわいい
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: P0393 怖い   text: P0393 怖い
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: P0394 ぶきみ   text: P0395 ぶきみな
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: P0141 かっこいい   text: P0141 かっこいい
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: P0396 おいしい   text: P0396 おいしい
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: -   text: -
+          - menu: P0402 空中   text: P0403 空を飛んでいる
+                [Cat_211000] Q: P0397 怖くはない？
+                  - menu: P0392 かわいい   text: P0392 かわいい
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: P0393 怖い   text: P0393 怖い
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: P0394 ぶきみ   text: P0395 ぶきみな
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: P0141 かっこいい   text: P0141 かっこいい
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: P0396 おいしい   text: P0396 おいしい
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: -   text: -
+          - menu: -   text: -
+  - menu: P0406 植物   text: P0406 植物
+        [Cat_210000] Q: P0404 どこにいるの？
+          - menu: P0398 陸上   text: P0399 陸の上にいる
+                [Cat_211000] Q: P0397 怖くはない？
+                  - menu: P0392 かわいい   text: P0392 かわいい
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: P0393 怖い   text: P0393 怖い
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: P0394 ぶきみ   text: P0395 ぶきみな
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: P0141 かっこいい   text: P0141 かっこいい
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: P0396 おいしい   text: P0396 おいしい
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: -   text: -
+          - menu: P0400 水中   text: P0401 水の中にいる
+                [Cat_211000] Q: P0397 怖くはない？
+                  - menu: P0392 かわいい   text: P0392 かわいい
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: P0393 怖い   text: P0393 怖い
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: P0394 ぶきみ   text: P0395 ぶきみな
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: P0141 かっこいい   text: P0141 かっこいい
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: P0396 おいしい   text: P0396 おいしい
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: -   text: -
+          - menu: P0402 空中   text: P0403 空を飛んでいる
+                [Cat_211000] Q: P0397 怖くはない？
+                  - menu: P0392 かわいい   text: P0392 かわいい
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: P0393 怖い   text: P0393 怖い
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: P0394 ぶきみ   text: P0395 ぶきみな
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: P0141 かっこいい   text: P0141 かっこいい
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: P0396 おいしい   text: P0396 おいしい
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: -   text: -
+          - menu: -   text: -
+  - menu: P0240 その他   text: P0407 なにか
+        [Cat_210000] Q: P0404 どこにいるの？
+          - menu: P0398 陸上   text: P0399 陸の上にいる
+                [Cat_211000] Q: P0397 怖くはない？
+                  - menu: P0392 かわいい   text: P0392 かわいい
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: P0393 怖い   text: P0393 怖い
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: P0394 ぶきみ   text: P0395 ぶきみな
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: P0141 かっこいい   text: P0141 かっこいい
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: P0396 おいしい   text: P0396 おいしい
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: -   text: -
+          - menu: P0400 水中   text: P0401 水の中にいる
+                [Cat_211000] Q: P0397 怖くはない？
+                  - menu: P0392 かわいい   text: P0392 かわいい
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: P0393 怖い   text: P0393 怖い
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: P0394 ぶきみ   text: P0395 ぶきみな
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: P0141 かっこいい   text: P0141 かっこいい
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: P0396 おいしい   text: P0396 おいしい
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: -   text: -
+          - menu: P0402 空中   text: P0403 空を飛んでいる
+                [Cat_211000] Q: P0397 怖くはない？
+                  - menu: P0392 かわいい   text: P0392 かわいい
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: P0393 怖い   text: P0393 怖い
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: P0394 ぶきみ   text: P0395 ぶきみな
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: P0141 かっこいい   text: P0141 かっこいい
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: P0396 おいしい   text: P0396 おいしい
+                        [Cat_211100] Q: P0391 どんな感じなの？
+                          - menu: P0385 ふわふわ   text: P0385 ふわふわ
+                          - menu: P0386 ごつごつ   text: P0386 ごつごつ
+                          - menu: P0387 ねとねと   text: P0387 ねとねと
+                          - menu: P0388 ぷにぷに   text: P0388 ぷにぷに
+                          - menu: P0389 ちくちく   text: P0389 ちくちく
+                          - menu: -   text: P0390 %s4%s0は、%s3%s5した%s2
+                  - menu: -   text: -
+          - menu: -   text: -
+  - menu: -   text: -
+
+[Cat_100000] Q: P0500 その人はあなたにとって何？
+  - menu: P0484 知り合い   text: -
+        [Cat_110000] Q: P0497 男の人？女の人？
+          - menu: P0416 男   text: P0416 男
+                [Cat_111000] Q: P0495 どんな人？
+                  - menu: P0143 危険   text: P0144 危険な
+                        [Cat_111100] Q: P0488 あなたとはどんな関係なの？
+                          - menu: P0475 血縁   text: P0476 血縁関係
+                          - menu: P0477 友人   text: P0478 友人関係
+                          - menu: P0479 恋人   text: P0480 恋人同士
+                          - menu: P0481 仕事の付き合い   text: P0482 仕事仲間
+                          - menu: P0483 顔見知り程度   text: P0484 知り合い
+                          - menu: P0485 敵   text: P0486 敵対関係
+                          - menu: -   text: P0487 %sp三尉は%s3友達の、%s4%s0さんと%s5
+                  - menu: P0489 やさしい   text: P0489 やさしい
+                        [Cat_111100] Q: P0488 あなたとはどんな関係なの？
+                          - menu: P0475 血縁   text: P0476 血縁関係
+                          - menu: P0477 友人   text: P0478 友人関係
+                          - menu: P0479 恋人   text: P0480 恋人同士
+                          - menu: P0481 仕事の付き合い   text: P0482 仕事仲間
+                          - menu: P0483 顔見知り程度   text: P0484 知り合い
+                          - menu: P0485 敵   text: P0486 敵対関係
+                          - menu: -   text: P0487 %sp三尉は%s3友達の、%s4%s0さんと%s5
+                  - menu: P0490 面白い   text: P0490 面白い
+                        [Cat_111100] Q: P0488 あなたとはどんな関係なの？
+                          - menu: P0475 血縁   text: P0476 血縁関係
+                          - menu: P0477 友人   text: P0478 友人関係
+                          - menu: P0479 恋人   text: P0480 恋人同士
+                          - menu: P0481 仕事の付き合い   text: P0482 仕事仲間
+                          - menu: P0483 顔見知り程度   text: P0484 知り合い
+                          - menu: P0485 敵   text: P0486 敵対関係
+                          - menu: -   text: P0487 %sp三尉は%s3友達の、%s4%s0さんと%s5
+                  - menu: P0491 いじわる   text: P0492 いじわるな
+                        [Cat_111100] Q: P0488 あなたとはどんな関係なの？
+                          - menu: P0475 血縁   text: P0476 血縁関係
+                          - menu: P0477 友人   text: P0478 友人関係
+                          - menu: P0479 恋人   text: P0480 恋人同士
+                          - menu: P0481 仕事の付き合い   text: P0482 仕事仲間
+                          - menu: P0483 顔見知り程度   text: P0484 知り合い
+                          - menu: P0485 敵   text: P0486 敵対関係
+                          - menu: -   text: P0487 %sp三尉は%s3友達の、%s4%s0さんと%s5
+                  - menu: P0493 変な人   text: P0494 変な
+                        [Cat_111100] Q: P0488 あなたとはどんな関係なの？
+                          - menu: P0475 血縁   text: P0476 血縁関係
+                          - menu: P0477 友人   text: P0478 友人関係
+                          - menu: P0479 恋人   text: P0480 恋人同士
+                          - menu: P0481 仕事の付き合い   text: P0482 仕事仲間
+                          - menu: P0483 顔見知り程度   text: P0484 知り合い
+                          - menu: P0485 敵   text: P0486 敵対関係
+                          - menu: -   text: P0487 %sp三尉は%s3友達の、%s4%s0さんと%s5
+                  - menu: -   text: -
+          - menu: P0418 女   text: P0418 女
+                [Cat_111000] Q: P0495 どんな人？
+                  - menu: P0143 危険   text: P0144 危険な
+                        [Cat_111100] Q: P0488 あなたとはどんな関係なの？
+                          - menu: P0475 血縁   text: P0476 血縁関係
+                          - menu: P0477 友人   text: P0478 友人関係
+                          - menu: P0479 恋人   text: P0480 恋人同士
+                          - menu: P0481 仕事の付き合い   text: P0482 仕事仲間
+                          - menu: P0483 顔見知り程度   text: P0484 知り合い
+                          - menu: P0485 敵   text: P0486 敵対関係
+                          - menu: -   text: P0487 %sp三尉は%s3友達の、%s4%s0さんと%s5
+                  - menu: P0489 やさしい   text: P0489 やさしい
+                        [Cat_111100] Q: P0488 あなたとはどんな関係なの？
+                          - menu: P0475 血縁   text: P0476 血縁関係
+                          - menu: P0477 友人   text: P0478 友人関係
+                          - menu: P0479 恋人   text: P0480 恋人同士
+                          - menu: P0481 仕事の付き合い   text: P0482 仕事仲間
+                          - menu: P0483 顔見知り程度   text: P0484 知り合い
+                          - menu: P0485 敵   text: P0486 敵対関係
+                          - menu: -   text: P0487 %sp三尉は%s3友達の、%s4%s0さんと%s5
+                  - menu: P0490 面白い   text: P0490 面白い
+                        [Cat_111100] Q: P0488 あなたとはどんな関係なの？
+                          - menu: P0475 血縁   text: P0476 血縁関係
+                          - menu: P0477 友人   text: P0478 友人関係
+                          - menu: P0479 恋人   text: P0480 恋人同士
+                          - menu: P0481 仕事の付き合い   text: P0482 仕事仲間
+                          - menu: P0483 顔見知り程度   text: P0484 知り合い
+                          - menu: P0485 敵   text: P0486 敵対関係
+                          - menu: -   text: P0487 %sp三尉は%s3友達の、%s4%s0さんと%s5
+                  - menu: P0491 いじわる   text: P0492 いじわるな
+                        [Cat_111100] Q: P0488 あなたとはどんな関係なの？
+                          - menu: P0475 血縁   text: P0476 血縁関係
+                          - menu: P0477 友人   text: P0478 友人関係
+                          - menu: P0479 恋人   text: P0480 恋人同士
+                          - menu: P0481 仕事の付き合い   text: P0482 仕事仲間
+                          - menu: P0483 顔見知り程度   text: P0484 知り合い
+                          - menu: P0485 敵   text: P0486 敵対関係
+                          - menu: -   text: P0487 %sp三尉は%s3友達の、%s4%s0さんと%s5
+                  - menu: P0493 変な人   text: P0494 変な
+                        [Cat_111100] Q: P0488 あなたとはどんな関係なの？
+                          - menu: P0475 血縁   text: P0476 血縁関係
+                          - menu: P0477 友人   text: P0478 友人関係
+                          - menu: P0479 恋人   text: P0480 恋人同士
+                          - menu: P0481 仕事の付き合い   text: P0482 仕事仲間
+                          - menu: P0483 顔見知り程度   text: P0484 知り合い
+                          - menu: P0485 敵   text: P0486 敵対関係
+                          - menu: -   text: P0487 %sp三尉は%s3友達の、%s4%s0さんと%s5
+                  - menu: -   text: -
+          - menu: P0496 どちらでもない   text: P0421 男でも女でもない
+                [Cat_111000] Q: P0495 どんな人？
+                  - menu: P0143 危険   text: P0144 危険な
+                        [Cat_111100] Q: P0488 あなたとはどんな関係なの？
+                          - menu: P0475 血縁   text: P0476 血縁関係
+                          - menu: P0477 友人   text: P0478 友人関係
+                          - menu: P0479 恋人   text: P0480 恋人同士
+                          - menu: P0481 仕事の付き合い   text: P0482 仕事仲間
+                          - menu: P0483 顔見知り程度   text: P0484 知り合い
+                          - menu: P0485 敵   text: P0486 敵対関係
+                          - menu: -   text: P0487 %sp三尉は%s3友達の、%s4%s0さんと%s5
+                  - menu: P0489 やさしい   text: P0489 やさしい
+                        [Cat_111100] Q: P0488 あなたとはどんな関係なの？
+                          - menu: P0475 血縁   text: P0476 血縁関係
+                          - menu: P0477 友人   text: P0478 友人関係
+                          - menu: P0479 恋人   text: P0480 恋人同士
+                          - menu: P0481 仕事の付き合い   text: P0482 仕事仲間
+                          - menu: P0483 顔見知り程度   text: P0484 知り合い
+                          - menu: P0485 敵   text: P0486 敵対関係
+                          - menu: -   text: P0487 %sp三尉は%s3友達の、%s4%s0さんと%s5
+                  - menu: P0490 面白い   text: P0490 面白い
+                        [Cat_111100] Q: P0488 あなたとはどんな関係なの？
+                          - menu: P0475 血縁   text: P0476 血縁関係
+                          - menu: P0477 友人   text: P0478 友人関係
+                          - menu: P0479 恋人   text: P0480 恋人同士
+                          - menu: P0481 仕事の付き合い   text: P0482 仕事仲間
+                          - menu: P0483 顔見知り程度   text: P0484 知り合い
+                          - menu: P0485 敵   text: P0486 敵対関係
+                          - menu: -   text: P0487 %sp三尉は%s3友達の、%s4%s0さんと%s5
+                  - menu: P0491 いじわる   text: P0492 いじわるな
+                        [Cat_111100] Q: P0488 あなたとはどんな関係なの？
+                          - menu: P0475 血縁   text: P0476 血縁関係
+                          - menu: P0477 友人   text: P0478 友人関係
+                          - menu: P0479 恋人   text: P0480 恋人同士
+                          - menu: P0481 仕事の付き合い   text: P0482 仕事仲間
+                          - menu: P0483 顔見知り程度   text: P0484 知り合い
+                          - menu: P0485 敵   text: P0486 敵対関係
+                          - menu: -   text: P0487 %sp三尉は%s3友達の、%s4%s0さんと%s5
+                  - menu: P0493 変な人   text: P0494 変な
+                        [Cat_111100] Q: P0488 あなたとはどんな関係なの？
+                          - menu: P0475 血縁   text: P0476 血縁関係
+                          - menu: P0477 友人   text: P0478 友人関係
+                          - menu: P0479 恋人   text: P0480 恋人同士
+                          - menu: P0481 仕事の付き合い   text: P0482 仕事仲間
+                          - menu: P0483 顔見知り程度   text: P0484 知り合い
+                          - menu: P0485 敵   text: P0486 敵対関係
+                          - menu: -   text: P0487 %sp三尉は%s3友達の、%s4%s0さんと%s5
+                  - menu: -   text: -
+          - menu: -   text: -
+  - menu: P0498 キャラクター   text: -
+        [Cat_120000] Q: P0474 何で知ったの？
+          - menu: P0467 映像   text: P0468 映像の人気者
+                [Cat_121000] Q: P0466 好きなのね？
+                  - menu: P0228 好き   text: P0171 が大好き
+                  - menu: P0229 そうでもない   text: P0462 は、まあまあ
+                  - menu: P0174 嫌い   text: P0175 が嫌い
+                  - menu: P0463 心の支え   text: P0464 が心の支え
+                  - menu: -   text: P0465 %sp三尉は%s3の、%s0%s4
+          - menu: P0469 読み物   text: P0470 読み物の登場人物
+                [Cat_121000] Q: P0466 好きなのね？
+                  - menu: P0228 好き   text: P0171 が大好き
+                  - menu: P0229 そうでもない   text: P0462 は、まあまあ
+                  - menu: P0174 嫌い   text: P0175 が嫌い
+                  - menu: P0463 心の支え   text: P0464 が心の支え
+                  - menu: -   text: P0465 %sp三尉は%s3の、%s0%s4
+          - menu: P0471 グッズ   text: P0472 キャラクターグッズ
+                [Cat_121000] Q: P0466 好きなのね？
+                  - menu: P0228 好き   text: P0171 が大好き
+                  - menu: P0229 そうでもない   text: P0462 は、まあまあ
+                  - menu: P0174 嫌い   text: P0175 が嫌い
+                  - menu: P0463 心の支え   text: P0464 が心の支え
+                  - menu: -   text: P0465 %sp三尉は%s3の、%s0%s4
+          - menu: P0288 ゲーム   text: P0473 ゲームのキャラクター
+                [Cat_121000] Q: P0466 好きなのね？
+                  - menu: P0228 好き   text: P0171 が大好き
+                  - menu: P0229 そうでもない   text: P0462 は、まあまあ
+                  - menu: P0174 嫌い   text: P0175 が嫌い
+                  - menu: P0463 心の支え   text: P0464 が心の支え
+                  - menu: -   text: P0465 %sp三尉は%s3の、%s0%s4
+          - menu: -   text: -
+  - menu: P0499 有名人   text: -
+        [Cat_130000] Q: P0461 どんな有名人？
+          - menu: P0458 政治・文化関係   text: -
+                [Cat_131000] Q: P0457 どうして有名なの？
+                  - menu: P0451 発明・発見   text: P0451 発明・発見
+                        [Cat_131100] Q: P0450 どう思ってるの？
+                          - menu: P0442 尊敬している   text: P0443 を、尊敬している
+                          - menu: P0444 興味がある   text: P0445 に、興味がある
+                          - menu: P0176 どうでもいい   text: P0446 など、どうでもいい
+                          - menu: P0447 憎んでいる   text: P0448 を、憎んでいる
+                          - menu: -   text: P0449 %sp三尉は%s4で有名な%s0%s5
+                  - menu: P0452 福祉貢献   text: P0452 福祉貢献
+                        [Cat_131100] Q: P0450 どう思ってるの？
+                          - menu: P0442 尊敬している   text: P0443 を、尊敬している
+                          - menu: P0444 興味がある   text: P0445 に、興味がある
+                          - menu: P0176 どうでもいい   text: P0446 など、どうでもいい
+                          - menu: P0447 憎んでいる   text: P0448 を、憎んでいる
+                          - menu: -   text: P0449 %sp三尉は%s4で有名な%s0%s5
+                  - menu: P0453 研究   text: P0453 研究
+                        [Cat_131100] Q: P0450 どう思ってるの？
+                          - menu: P0442 尊敬している   text: P0443 を、尊敬している
+                          - menu: P0444 興味がある   text: P0445 に、興味がある
+                          - menu: P0176 どうでもいい   text: P0446 など、どうでもいい
+                          - menu: P0447 憎んでいる   text: P0448 を、憎んでいる
+                          - menu: -   text: P0449 %sp三尉は%s4で有名な%s0%s5
+                  - menu: P0454 芸術   text: P0454 芸術
+                        [Cat_131100] Q: P0450 どう思ってるの？
+                          - menu: P0442 尊敬している   text: P0443 を、尊敬している
+                          - menu: P0444 興味がある   text: P0445 に、興味がある
+                          - menu: P0176 どうでもいい   text: P0446 など、どうでもいい
+                          - menu: P0447 憎んでいる   text: P0448 を、憎んでいる
+                          - menu: -   text: P0449 %sp三尉は%s4で有名な%s0%s5
+                  - menu: P0455 悪事   text: P0455 悪事
+                        [Cat_131100] Q: P0450 どう思ってるの？
+                          - menu: P0442 尊敬している   text: P0443 を、尊敬している
+                          - menu: P0444 興味がある   text: P0445 に、興味がある
+                          - menu: P0176 どうでもいい   text: P0446 など、どうでもいい
+                          - menu: P0447 憎んでいる   text: P0448 を、憎んでいる
+                          - menu: -   text: P0449 %sp三尉は%s4で有名な%s0%s5
+                  - menu: P0456 指導力   text: P0456 指導力
+                        [Cat_131100] Q: P0450 どう思ってるの？
+                          - menu: P0442 尊敬している   text: P0443 を、尊敬している
+                          - menu: P0444 興味がある   text: P0445 に、興味がある
+                          - menu: P0176 どうでもいい   text: P0446 など、どうでもいい
+                          - menu: P0447 憎んでいる   text: P0448 を、憎んでいる
+                          - menu: -   text: P0449 %sp三尉は%s4で有名な%s0%s5
+                  - menu: -   text: -
+          - menu: P0459 スポーツ選手   text: -
+                [Cat_132000] Q: P0441 何のスポーツ？
+                  - menu: P0257 球技   text: P0257 球技
+                        [Cat_132100] Q: P0439 どんな選手？
+                          - menu: P0435 正統派   text: P0435 正統派
+                          - menu: P0436 技巧派   text: P0436 技巧派
+                          - menu: P0437 個性派   text: P0437 個性派
+                          - menu: -   text: P0438 %s5の%s0は、%s4の選手
+                  - menu: P0398 陸上   text: P0258 陸上競技
+                        [Cat_132100] Q: P0439 どんな選手？
+                          - menu: P0435 正統派   text: P0435 正統派
+                          - menu: P0436 技巧派   text: P0436 技巧派
+                          - menu: P0437 個性派   text: P0437 個性派
+                          - menu: -   text: P0438 %s5の%s0は、%s4の選手
+                  - menu: P0400 水中   text: P0259 水中競技
+                        [Cat_132100] Q: P0439 どんな選手？
+                          - menu: P0435 正統派   text: P0435 正統派
+                          - menu: P0436 技巧派   text: P0436 技巧派
+                          - menu: P0437 個性派   text: P0437 個性派
+                          - menu: -   text: P0438 %s5の%s0は、%s4の選手
+                  - menu: P0260 格闘   text: P0440 格闘技
+                        [Cat_132100] Q: P0439 どんな選手？
+                          - menu: P0435 正統派   text: P0435 正統派
+                          - menu: P0436 技巧派   text: P0436 技巧派
+                          - menu: P0437 個性派   text: P0437 個性派
+                          - menu: -   text: P0438 %s5の%s0は、%s4の選手
+                  - menu: -   text: -
+          - menu: P0460 芸能人   text: -
+                [Cat_133000] Q: P0434 何をしている人？
+                  - menu: P0427 俳優   text: P0427 俳優
+                        [Cat_133100] Q: P0426 その人、男？女？
+                          - menu: P0416 男   text: P0417 男の
+                                [Cat_133110] Q: P0415 あなたはその人をどう思ってるの？
+                                  - menu: P0228 好き   text: P0409 が好き
+                                  - menu: P0174 嫌い   text: P0175 が嫌い
+                                  - menu: P0410 なんとも   text: P0411 には興味がない
+                                  - menu: P0412 生きる糧   text: P0413 が生きる糧
+                                  - menu: -   text: P0414 %spは、%s5%s4、%s0%s6
+                          - menu: P0418 女   text: P0419 女の
+                                [Cat_133110] Q: P0415 あなたはその人をどう思ってるの？
+                                  - menu: P0228 好き   text: P0409 が好き
+                                  - menu: P0174 嫌い   text: P0175 が嫌い
+                                  - menu: P0410 なんとも   text: P0411 には興味がない
+                                  - menu: P0412 生きる糧   text: P0413 が生きる糧
+                                  - menu: -   text: P0414 %spは、%s5%s4、%s0%s6
+                          - menu: P0420 どちらとも言えない   text: P0421 男でも女でもない
+                                [Cat_133110] Q: P0415 あなたはその人をどう思ってるの？
+                                  - menu: P0228 好き   text: P0409 が好き
+                                  - menu: P0174 嫌い   text: P0175 が嫌い
+                                  - menu: P0410 なんとも   text: P0411 には興味がない
+                                  - menu: P0412 生きる糧   text: P0413 が生きる糧
+                                  - menu: -   text: P0414 %spは、%s5%s4、%s0%s6
+                          - menu: P0422 ふたり組み   text: P0423 ふたり組みの
+                                [Cat_133110] Q: P0415 あなたはその人をどう思ってるの？
+                                  - menu: P0228 好き   text: P0409 が好き
+                                  - menu: P0174 嫌い   text: P0175 が嫌い
+                                  - menu: P0410 なんとも   text: P0411 には興味がない
+                                  - menu: P0412 生きる糧   text: P0413 が生きる糧
+                                  - menu: -   text: P0414 %spは、%s5%s4、%s0%s6
+                          - menu: P0424 グループ   text: P0425 グループの
+                                [Cat_133110] Q: P0415 あなたはその人をどう思ってるの？
+                                  - menu: P0228 好き   text: P0409 が好き
+                                  - menu: P0174 嫌い   text: P0175 が嫌い
+                                  - menu: P0410 なんとも   text: P0411 には興味がない
+                                  - menu: P0412 生きる糧   text: P0413 が生きる糧
+                                  - menu: -   text: P0414 %spは、%s5%s4、%s0%s6
+                          - menu: -   text: -
+                  - menu: P0428 歌手   text: P0428 歌手
+                        [Cat_133100] Q: P0426 その人、男？女？
+                          - menu: P0416 男   text: P0417 男の
+                                [Cat_133110] Q: P0415 あなたはその人をどう思ってるの？
+                                  - menu: P0228 好き   text: P0409 が好き
+                                  - menu: P0174 嫌い   text: P0175 が嫌い
+                                  - menu: P0410 なんとも   text: P0411 には興味がない
+                                  - menu: P0412 生きる糧   text: P0413 が生きる糧
+                                  - menu: -   text: P0414 %spは、%s5%s4、%s0%s6
+                          - menu: P0418 女   text: P0419 女の
+                                [Cat_133110] Q: P0415 あなたはその人をどう思ってるの？
+                                  - menu: P0228 好き   text: P0409 が好き
+                                  - menu: P0174 嫌い   text: P0175 が嫌い
+                                  - menu: P0410 なんとも   text: P0411 には興味がない
+                                  - menu: P0412 生きる糧   text: P0413 が生きる糧
+                                  - menu: -   text: P0414 %spは、%s5%s4、%s0%s6
+                          - menu: P0420 どちらとも言えない   text: P0421 男でも女でもない
+                                [Cat_133110] Q: P0415 あなたはその人をどう思ってるの？
+                                  - menu: P0228 好き   text: P0409 が好き
+                                  - menu: P0174 嫌い   text: P0175 が嫌い
+                                  - menu: P0410 なんとも   text: P0411 には興味がない
+                                  - menu: P0412 生きる糧   text: P0413 が生きる糧
+                                  - menu: -   text: P0414 %spは、%s5%s4、%s0%s6
+                          - menu: P0422 ふたり組み   text: P0423 ふたり組みの
+                                [Cat_133110] Q: P0415 あなたはその人をどう思ってるの？
+                                  - menu: P0228 好き   text: P0409 が好き
+                                  - menu: P0174 嫌い   text: P0175 が嫌い
+                                  - menu: P0410 なんとも   text: P0411 には興味がない
+                                  - menu: P0412 生きる糧   text: P0413 が生きる糧
+                                  - menu: -   text: P0414 %spは、%s5%s4、%s0%s6
+                          - menu: P0424 グループ   text: P0425 グループの
+                                [Cat_133110] Q: P0415 あなたはその人をどう思ってるの？
+                                  - menu: P0228 好き   text: P0409 が好き
+                                  - menu: P0174 嫌い   text: P0175 が嫌い
+                                  - menu: P0410 なんとも   text: P0411 には興味がない
+                                  - menu: P0412 生きる糧   text: P0413 が生きる糧
+                                  - menu: -   text: P0414 %spは、%s5%s4、%s0%s6
+                          - menu: -   text: -
+                  - menu: P0429 タレント   text: P0429 タレント
+                        [Cat_133100] Q: P0426 その人、男？女？
+                          - menu: P0416 男   text: P0417 男の
+                                [Cat_133110] Q: P0415 あなたはその人をどう思ってるの？
+                                  - menu: P0228 好き   text: P0409 が好き
+                                  - menu: P0174 嫌い   text: P0175 が嫌い
+                                  - menu: P0410 なんとも   text: P0411 には興味がない
+                                  - menu: P0412 生きる糧   text: P0413 が生きる糧
+                                  - menu: -   text: P0414 %spは、%s5%s4、%s0%s6
+                          - menu: P0418 女   text: P0419 女の
+                                [Cat_133110] Q: P0415 あなたはその人をどう思ってるの？
+                                  - menu: P0228 好き   text: P0409 が好き
+                                  - menu: P0174 嫌い   text: P0175 が嫌い
+                                  - menu: P0410 なんとも   text: P0411 には興味がない
+                                  - menu: P0412 生きる糧   text: P0413 が生きる糧
+                                  - menu: -   text: P0414 %spは、%s5%s4、%s0%s6
+                          - menu: P0420 どちらとも言えない   text: P0421 男でも女でもない
+                                [Cat_133110] Q: P0415 あなたはその人をどう思ってるの？
+                                  - menu: P0228 好き   text: P0409 が好き
+                                  - menu: P0174 嫌い   text: P0175 が嫌い
+                                  - menu: P0410 なんとも   text: P0411 には興味がない
+                                  - menu: P0412 生きる糧   text: P0413 が生きる糧
+                                  - menu: -   text: P0414 %spは、%s5%s4、%s0%s6
+                          - menu: P0422 ふたり組み   text: P0423 ふたり組みの
+                                [Cat_133110] Q: P0415 あなたはその人をどう思ってるの？
+                                  - menu: P0228 好き   text: P0409 が好き
+                                  - menu: P0174 嫌い   text: P0175 が嫌い
+                                  - menu: P0410 なんとも   text: P0411 には興味がない
+                                  - menu: P0412 生きる糧   text: P0413 が生きる糧
+                                  - menu: -   text: P0414 %spは、%s5%s4、%s0%s6
+                          - menu: P0424 グループ   text: P0425 グループの
+                                [Cat_133110] Q: P0415 あなたはその人をどう思ってるの？
+                                  - menu: P0228 好き   text: P0409 が好き
+                                  - menu: P0174 嫌い   text: P0175 が嫌い
+                                  - menu: P0410 なんとも   text: P0411 には興味がない
+                                  - menu: P0412 生きる糧   text: P0413 が生きる糧
+                                  - menu: -   text: P0414 %spは、%s5%s4、%s0%s6
+                          - menu: -   text: -
+                  - menu: P0430 お笑い   text: P0431 お笑いタレント
+                        [Cat_133100] Q: P0426 その人、男？女？
+                          - menu: P0416 男   text: P0417 男の
+                                [Cat_133110] Q: P0415 あなたはその人をどう思ってるの？
+                                  - menu: P0228 好き   text: P0409 が好き
+                                  - menu: P0174 嫌い   text: P0175 が嫌い
+                                  - menu: P0410 なんとも   text: P0411 には興味がない
+                                  - menu: P0412 生きる糧   text: P0413 が生きる糧
+                                  - menu: -   text: P0414 %spは、%s5%s4、%s0%s6
+                          - menu: P0418 女   text: P0419 女の
+                                [Cat_133110] Q: P0415 あなたはその人をどう思ってるの？
+                                  - menu: P0228 好き   text: P0409 が好き
+                                  - menu: P0174 嫌い   text: P0175 が嫌い
+                                  - menu: P0410 なんとも   text: P0411 には興味がない
+                                  - menu: P0412 生きる糧   text: P0413 が生きる糧
+                                  - menu: -   text: P0414 %spは、%s5%s4、%s0%s6
+                          - menu: P0420 どちらとも言えない   text: P0421 男でも女でもない
+                                [Cat_133110] Q: P0415 あなたはその人をどう思ってるの？
+                                  - menu: P0228 好き   text: P0409 が好き
+                                  - menu: P0174 嫌い   text: P0175 が嫌い
+                                  - menu: P0410 なんとも   text: P0411 には興味がない
+                                  - menu: P0412 生きる糧   text: P0413 が生きる糧
+                                  - menu: -   text: P0414 %spは、%s5%s4、%s0%s6
+                          - menu: P0422 ふたり組み   text: P0423 ふたり組みの
+                                [Cat_133110] Q: P0415 あなたはその人をどう思ってるの？
+                                  - menu: P0228 好き   text: P0409 が好き
+                                  - menu: P0174 嫌い   text: P0175 が嫌い
+                                  - menu: P0410 なんとも   text: P0411 には興味がない
+                                  - menu: P0412 生きる糧   text: P0413 が生きる糧
+                                  - menu: -   text: P0414 %spは、%s5%s4、%s0%s6
+                          - menu: P0424 グループ   text: P0425 グループの
+                                [Cat_133110] Q: P0415 あなたはその人をどう思ってるの？
+                                  - menu: P0228 好き   text: P0409 が好き
+                                  - menu: P0174 嫌い   text: P0175 が嫌い
+                                  - menu: P0410 なんとも   text: P0411 には興味がない
+                                  - menu: P0412 生きる糧   text: P0413 が生きる糧
+                                  - menu: -   text: P0414 %spは、%s5%s4、%s0%s6
+                          - menu: -   text: -
+                  - menu: P0432 いろいろ   text: P0433 いろいろ芸能人
+                        [Cat_133100] Q: P0426 その人、男？女？
+                          - menu: P0416 男   text: P0417 男の
+                                [Cat_133110] Q: P0415 あなたはその人をどう思ってるの？
+                                  - menu: P0228 好き   text: P0409 が好き
+                                  - menu: P0174 嫌い   text: P0175 が嫌い
+                                  - menu: P0410 なんとも   text: P0411 には興味がない
+                                  - menu: P0412 生きる糧   text: P0413 が生きる糧
+                                  - menu: -   text: P0414 %spは、%s5%s4、%s0%s6
+                          - menu: P0418 女   text: P0419 女の
+                                [Cat_133110] Q: P0415 あなたはその人をどう思ってるの？
+                                  - menu: P0228 好き   text: P0409 が好き
+                                  - menu: P0174 嫌い   text: P0175 が嫌い
+                                  - menu: P0410 なんとも   text: P0411 には興味がない
+                                  - menu: P0412 生きる糧   text: P0413 が生きる糧
+                                  - menu: -   text: P0414 %spは、%s5%s4、%s0%s6
+                          - menu: P0420 どちらとも言えない   text: P0421 男でも女でもない
+                                [Cat_133110] Q: P0415 あなたはその人をどう思ってるの？
+                                  - menu: P0228 好き   text: P0409 が好き
+                                  - menu: P0174 嫌い   text: P0175 が嫌い
+                                  - menu: P0410 なんとも   text: P0411 には興味がない
+                                  - menu: P0412 生きる糧   text: P0413 が生きる糧
+                                  - menu: -   text: P0414 %spは、%s5%s4、%s0%s6
+                          - menu: P0422 ふたり組み   text: P0423 ふたり組みの
+                                [Cat_133110] Q: P0415 あなたはその人をどう思ってるの？
+                                  - menu: P0228 好き   text: P0409 が好き
+                                  - menu: P0174 嫌い   text: P0175 が嫌い
+                                  - menu: P0410 なんとも   text: P0411 には興味がない
+                                  - menu: P0412 生きる糧   text: P0413 が生きる糧
+                                  - menu: -   text: P0414 %spは、%s5%s4、%s0%s6
+                          - menu: P0424 グループ   text: P0425 グループの
+                                [Cat_133110] Q: P0415 あなたはその人をどう思ってるの？
+                                  - menu: P0228 好き   text: P0409 が好き
+                                  - menu: P0174 嫌い   text: P0175 が嫌い
+                                  - menu: P0410 なんとも   text: P0411 には興味がない
+                                  - menu: P0412 生きる糧   text: P0413 が生きる糧
+                                  - menu: -   text: P0414 %spは、%s5%s4、%s0%s6
+                          - menu: -   text: -
+                  - menu: -   text: -
+          - menu: -   text: -
+  - menu: -   text: -
+
+[Cat_831000sp] special replies: P0116 その言葉は嫌い・・・ / P0117 私に家族はいない・・・私はひとりぼっち・・・
+[Cat_730000sp] special replies: 

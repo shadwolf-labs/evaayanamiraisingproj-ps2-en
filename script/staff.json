@@ -1,0 +1,872 @@
+{
+ "_": "English staff roll per page: one entry per line that tools/staffroll.py finds: [role, name]; '' = nothing there, null = keep the Japanese/logo as it is; {\"c\": text} = centred on the old line; pages with \"manual\" list their boxes by hand. Readings marked (?) in docs/staff.md.",
+ "00": [
+  {
+   "c": "Cast"
+  }
+ ],
+ "01": [
+  [
+   "Rei Ayanami",
+   "Megumi Hayashibara"
+  ],
+  [
+   "Asuka Langley Soryu",
+   "Yuko Miyamura"
+  ],
+  [
+   "Shinji Ikari",
+   "Megumi Ogata"
+  ]
+ ],
+ "02": [
+  [
+   "Misato Katsuragi",
+   "Kotono Mitsuishi"
+  ],
+  [
+   "Ritsuko Akagi",
+   "Yuriko Yamaguchi"
+  ],
+  [
+   "Toji Suzuhara",
+   "Tomokazu Seki"
+  ],
+  [
+   "Kensuke Aida",
+   "Tetsuya Iwanaga"
+  ],
+  [
+   "Hikari Horaki",
+   "Junko Iwao"
+  ],
+  [
+   "Gendo Ikari",
+   "Fumihiko Tachiki"
+  ],
+  [
+   "Kozo Fuyutsuki",
+   "Motomu Kiyokawa"
+  ],
+  [
+   "Ryoji Kaji",
+   "Koichi Yamadera"
+  ],
+  [
+   "Maya Ibuki",
+   "Miki Nagasawa"
+  ]
+ ],
+ "03": [
+  [
+   "Shigeru Aoba",
+   "Takehito Koyasu"
+  ],
+  [
+   "Makoto Hyuga",
+   "Hiro Yuki"
+  ],
+  [
+   "Kaworu Nagisa",
+   "Akira Ishida"
+  ],
+  [
+   "",
+   "Eiji Maruyama"
+  ],
+  [
+   "",
+   "Tomomichi Nishimura"
+  ],
+  [
+   "",
+   "Jin Yamanoi"
+  ],
+  [
+   "",
+   "Kumi Sakuma"
+  ],
+  [
+   "Di Gi Charat",
+   "Asami Sanada"
+  ]
+ ],
+ "04": [
+  {
+   "c": "PC Version Staff"
+  }
+ ],
+ "05": [
+  {
+   "r": "Key Animation",
+   "n": "Shuji Ono",
+   "rbox": [
+    335,
+    48,
+    620,
+    68,
+    "l"
+   ]
+  },
+  [
+   "",
+   "Ikuo Kuwana"
+  ],
+  [
+   "",
+   "Shinichi Nishimura"
+  ],
+  [
+   "",
+   "Tatsuro Motoki"
+  ],
+  [
+   "CG",
+   "Emiko Kubota (St/Revo)"
+  ],
+  [
+   "",
+   "Shinichi Nishimura"
+  ],
+  [
+   "",
+   "Tatsuro Motoki"
+  ],
+  [
+   "",
+   "Kohei Eyama"
+  ],
+  [
+   "",
+   "Masahiko Konishi"
+  ],
+  [
+   "",
+   "Sesshu Kagawa"
+  ],
+  [
+   "",
+   "Yoshimi Sato"
+  ],
+  [
+   "",
+   "Shinichi Hamaya"
+  ]
+ ],
+ "06": [
+  [
+   "Scenario",
+   "Miho Sakai"
+  ],
+  [
+   "",
+   "Jun Tamaya"
+  ],
+  [
+   "Script",
+   "Nobuhiko Kobayashi"
+  ],
+  [
+   "",
+   "Nobutaka Takeda"
+  ],
+  [
+   "",
+   "Daisuke Hirose"
+  ]
+ ],
+ "07": [
+  [
+   "Sound Production",
+   null
+  ],
+  [
+   "",
+   "Hiroshi Horiguchi (TWOFIVE)"
+  ],
+  [
+   "Sound Director",
+   "Hideyuki Tanaka (Audio Tanaka)"
+  ],
+  [
+   "",
+   "Hitomi Matsumoto (TWOFIVE)"
+  ],
+  [
+   "Casting",
+   "Nobue Yoshinaga (Arts Vision)"
+  ],
+  [
+   "Recording Studio",
+   "Tavac"
+  ],
+  [
+   "",
+   "TWOFIVE Studio"
+  ],
+  [
+   "Voice & Sound Effects",
+   "Masayuki Naohara"
+  ],
+  [
+   "",
+   "Jun Tsukahara"
+  ],
+  [
+   "",
+   "Ryoichi Sato"
+  ]
+ ],
+ "08": [
+  [
+   "Publishing Design",
+   "Neiji Sugimoto"
+  ],
+  [
+   "Package Art",
+   "Light Artist Kira"
+  ],
+  [
+   "Promotional Art",
+   "Masayuki"
+  ],
+  [
+   "",
+   "Shunji Suzuki"
+  ],
+  [
+   "Internet",
+   "Noriko Kamimura"
+  ],
+  [
+   "",
+   "Yoshiro Manabe"
+  ],
+  [
+   "",
+   "Hideo Seki"
+  ],
+  [
+   "",
+   "Toru Tamagawa"
+  ]
+ ],
+ "09": [
+  [
+   "Publicity",
+   null
+  ],
+  [
+   "Production",
+   "Tomomi Nakamaru"
+  ],
+  [
+   "Production Assistants",
+   "Masakatsu Ono"
+  ],
+  [
+   "",
+   "Kazutaka Soekawa"
+  ],
+  [
+   "Debugging",
+   "Koichi Iwase (Prova Works)"
+  ],
+  [
+   "",
+   "GAINAX Debug Team"
+  ],
+  [
+   "Program",
+   "Tatsuro Hashimoto"
+  ],
+  [
+   "",
+   null
+  ]
+ ],
+ "10": [
+  {
+   "r": "Cooperation",
+   "n": "Animate Ltd.",
+   "rbox": [
+    219,
+    44,
+    480,
+    64,
+    "l"
+   ]
+  },
+  [
+   "",
+   "Culture Convenience Club Co., Ltd."
+  ],
+  [
+   "",
+   "Comiket Inc."
+  ],
+  [
+   "",
+   "Comic Market is a trademark or"
+  ],
+  [
+   "",
+   "registered trademark of Comiket Inc."
+  ],
+  [
+   "",
+   "Tokyu Hands Inc."
+  ],
+  [
+   "",
+   "Big Apple Diner"
+  ],
+  [
+   "",
+   "Matsumotokiyoshi Co., Ltd."
+  ],
+  [
+   "",
+   "(in Japanese syllabary order)"
+  ],
+  [
+   "",
+   "Products shown may differ from"
+  ],
+  [
+   "",
+   "those actually sold."
+  ]
+ ],
+ "11": [
+  [
+   "Supervisors",
+   "Hiroki Sato"
+  ],
+  [
+   "",
+   "Takami Akai (Nine Lives)"
+  ],
+  [
+   "Assistant Game Director",
+   "Miyuki Ito"
+  ],
+  [
+   "Director",
+   "Jun Tamaya"
+  ]
+ ],
+ "12": [
+  {
+   "c": "\"PlayStation 2\" Version Staff"
+  }
+ ],
+ "13": [
+  [
+   "Product Manager",
+   "Ryuichi Nishizawa"
+  ],
+  [
+   "Director",
+   "Shinichi Sakamoto"
+  ],
+  [
+   "Scenario",
+   "Eitei Yamauchi"
+  ],
+  [
+   "",
+   "Shigehisa Hayashi"
+  ],
+  [
+   "Script",
+   "Hiromitsu Fukushima"
+  ],
+  [
+   "",
+   "Tsutomu Uchiyama"
+  ]
+ ],
+ "14": [
+  [
+   "Program",
+   "Tsukasa Namba"
+  ],
+  [
+   "",
+   "Takeyuki Koso"
+  ],
+  [
+   "",
+   "Takanori Kurihara"
+  ],
+  [
+   "Graphics",
+   "Maki Ozora"
+  ],
+  [
+   "",
+   "Kensaku Ozawa"
+  ],
+  [
+   "",
+   "Mina Morioka"
+  ]
+ ],
+ "15": {
+  "manual": [
+   [
+    268,
+    86,
+    372,
+    107,
+    "Key Animation",
+    "r"
+   ],
+   [
+    392,
+    86,
+    620,
+    107,
+    "Yasushi Yamaguchi",
+    "l"
+   ],
+   [
+    268,
+    136,
+    372,
+    157,
+    "CG",
+    "r"
+   ],
+   [
+    392,
+    136,
+    620,
+    157,
+    "Yasushi Yamaguchi",
+    "l"
+   ],
+   [
+    390,
+    161,
+    620,
+    182,
+    "Yutaka Arima",
+    "l"
+   ],
+   [
+    390,
+    236,
+    620,
+    257,
+    "Hikaru Yagami",
+    "l"
+   ],
+   [
+    390,
+    261,
+    620,
+    282,
+    "Shinmi",
+    "l"
+   ],
+   [
+    390,
+    286,
+    620,
+    307,
+    "Eri Nishimura",
+    "l"
+   ],
+   [
+    390,
+    313,
+    620,
+    334,
+    "Tsukiboshigumi Inc.",
+    "l"
+   ],
+   [
+    390,
+    363,
+    620,
+    384,
+    "Matrix Inc.",
+    "l"
+   ],
+   [
+    10,
+    313,
+    190,
+    334,
+    "Package Illustration",
+    "r"
+   ],
+   [
+    196,
+    313,
+    330,
+    334,
+    "Yasushi Yamaguchi",
+    "l"
+   ],
+   [
+    60,
+    363,
+    190,
+    384,
+    "Backgrounds",
+    "r"
+   ],
+   [
+    196,
+    363,
+    330,
+    384,
+    "Taizaburo Abe",
+    "l"
+   ]
+  ],
+  "erase": [
+   [
+    334,
+    85,
+    374,
+    107
+   ],
+   [
+    392,
+    85,
+    475,
+    107
+   ],
+   [
+    342,
+    135,
+    374,
+    157
+   ],
+   [
+    392,
+    135,
+    475,
+    157
+   ],
+   [
+    390,
+    160,
+    475,
+    182
+   ],
+   [
+    391,
+    235,
+    496,
+    257
+   ],
+   [
+    390,
+    260,
+    433,
+    282
+   ],
+   [
+    391,
+    285,
+    475,
+    307
+   ],
+   [
+    390,
+    310,
+    538,
+    335
+   ],
+   [
+    390,
+    360,
+    599,
+    385
+   ],
+   [
+    38,
+    310,
+    288,
+    335
+   ],
+   [
+    140,
+    360,
+    306,
+    385
+   ]
+  ]
+ },
+ "16": {
+  "manual": [
+   [
+    60,
+    257,
+    600,
+    279,
+    "Opening Theme \"A Cruel Angel's Thesis\"",
+    "c"
+   ],
+   [
+    150,
+    284,
+    315,
+    304,
+    "Vocals",
+    "r"
+   ],
+   [
+    324,
+    284,
+    560,
+    304,
+    "Yoko Takahashi",
+    "l"
+   ],
+   [
+    150,
+    309,
+    315,
+    329,
+    "Lyrics",
+    "r"
+   ],
+   [
+    324,
+    309,
+    560,
+    329,
+    "Neko Oikawa",
+    "l"
+   ],
+   [
+    150,
+    333,
+    315,
+    354,
+    "Music",
+    "r"
+   ],
+   [
+    324,
+    333,
+    560,
+    354,
+    "Hidetoshi Sato",
+    "l"
+   ],
+   [
+    150,
+    358,
+    315,
+    379,
+    "Arrangement",
+    "r"
+   ],
+   [
+    324,
+    358,
+    560,
+    379,
+    "Toshiyuki Omori",
+    "l"
+   ]
+  ],
+  "erase": [
+   [
+    113,
+    257,
+    519,
+    279
+   ],
+   [
+    255,
+    284,
+    380,
+    304
+   ],
+   [
+    255,
+    309,
+    380,
+    329
+   ],
+   [
+    255,
+    333,
+    380,
+    354
+   ],
+   [
+    255,
+    358,
+    380,
+    379
+   ]
+  ]
+ },
+ "17": [
+  {
+   "r": "BGM Data",
+   "n": "Shinichiro Sato (T's Music)",
+   "over": true
+  },
+  [
+   "",
+   "Shinichi Sakamoto"
+  ],
+  {
+   "r": "Sound Effects",
+   "n": "Yoshiyuki Kadooka (T's Music)",
+   "over": true
+  },
+  [
+   "",
+   "Shinichi Sakamoto"
+  ],
+  {
+   "r": "Sound Director",
+   "n": "Hideyuki Tanaka (Audio Tanaka)",
+   "over": true
+  },
+  {
+   "r": "Sound Production",
+   "n": "Naofumi Jimbo (Audio Tanaka)",
+   "over": true
+  },
+  [
+   "Recording Studio",
+   "DOA Studio"
+  ]
+ ],
+ "18": [
+  [
+   "Debugging",
+   "Takuro Matsuda"
+  ],
+  [
+   "",
+   "Tsukasa Tadokoro"
+  ],
+  [
+   "",
+   "Dreams Inc."
+  ],
+  [
+   "Publicity",
+   "Tomohiro Nakata"
+  ],
+  [
+   "Special Thanks",
+   "Yasuhiro Kamimura (GAINAX)"
+  ],
+  [
+   "",
+   "Atsushi Moriyama (King Records)"
+  ],
+  [
+   "",
+   "M2 Co., Ltd."
+  ]
+ ],
+ "19": [
+  [
+   "Di Gi Charat Design",
+   "Koge-Donbo"
+  ]
+ ],
+ "20": [
+  [
+   "Producer",
+   "Hiroyuki Otaka"
+  ],
+  [
+   "Executive Producer",
+   "Takaaki Kidani"
+  ]
+ ],
+ "21": {
+  "manual": [
+   [
+    20,
+    186,
+    288,
+    208,
+    "Planning & Production",
+    "r"
+   ],
+   [
+    20,
+    236,
+    288,
+    258,
+    "Production & Sales",
+    "r"
+   ]
+  ],
+  "erase": [
+   [
+    200,
+    186,
+    289,
+    208
+   ],
+   [
+    200,
+    236,
+    289,
+    258
+   ]
+  ]
+ },
+ "_extra": {
+  "09": [
+   [
+    426,
+    248,
+    515,
+    272
+   ]
+  ],
+  "10": [
+   [
+    150,
+    66,
+    200,
+    92
+   ]
+  ],
+  "17": [
+   [
+    370,
+    92,
+    485,
+    114
+   ],
+   [
+    370,
+    167,
+    465,
+    189
+   ],
+   [
+    370,
+    242,
+    435,
+    264
+   ],
+   [
+    370,
+    292,
+    435,
+    314
+   ]
+  ]
+ }
+}

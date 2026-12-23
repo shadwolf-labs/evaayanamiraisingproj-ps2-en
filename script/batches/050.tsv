@@ -1,0 +1,224 @@
+id	kind	label	speaker	voice	japanese
+S05656	msg	ss_sen2	芸術の講師	1556	自分を磨くためには、他からの影響も必要よ
+S05657	msg	ss_sen2	アスカ	1557	きれい…
+S05658	msg	ss_sen2	芸術の講師	1558	芸術は心を豊かにしてくれる。それを感じ取ることが大切よ
+S05659	msg	ss_str1	アスカ	1500	今日は、体力トレーニングの日よ
+S05660	msg	ss_str1			アスカは体力トレーニング中です。
+S05661	msg	ss_str1	スポーツトレーナー	1509	今日はアスカの能力がどこまで伸びているかを見るため、体力測定をする！
+S05662	msg	ss_str1	スポーツトレーナー	1510	それじゃ、始め！
+S05663	msg	ss_str1			アスカは体力測定を受けています。
+S05664	msg	ss_str1	スポーツトレーナー	1511	はい、そこまで！それじゃ、測定結果は…R1点だ
+S05665	msg	ss_str1	スポーツトレーナー	1512	う～む、ぜんぜんダメだな。何事も基礎が大事だ！初心に返ってもう一度だ！
+S05666	msg	ss_str1	スポーツトレーナー	1513	うむ、なかなかの上達ぶりだ
+S05667	msg	ss_str1	スポーツトレーナー	1514	なかなかの結果だ！鍛えた甲斐があるな！
+S05668	msg	ss_str1	スポーツトレーナー	1515	すばらしい！これならプロのスポーツ選手にも負けないぞ！
+S05669	msg	ss_str1	スポーツトレーナー	1535	基本的な筋力アップは、すべてに通じる。疎かにはできないんだ！
+S05670	msg	ss_str1	アスカ	1536	いっちに、さんしっ…
+S05671	msg	ss_str1	スポーツトレーナー	1537	続けることによって、持久力も上がるぞ！
+S05672	msg	ss_str1	アスカ	1538	いっちに、さんしっ…は、はい
+S05673	msg	ss_str1	スポーツトレーナー	1563	今日はなぜ来ないんだ！？
+S05674	msg	ss_str2	アスカ	1539	ふんっ！！
+S05675	msg	ss_str2	スポーツトレーナー	1540	瞬発力を活かし、玉を芯で捕らえて打ち返すんだ！
+S05676	msg	ss_str2	アスカ	1541	そりゃぁっ！！
+S05677	msg	ss_str2	スポーツトレーナー	1542	そうだ！左右に振って反復運動だ！
+S05678	msg	ss_str2	アスカ	1543	はい！
+S05679	msg	ss_sync	アスカ	1567	今日は、シンクロテストの日よ
+S05680	msg	ss_sync	リツコ	1569	説明の必要はないけど、エヴァを操縦するためには、シンクロ率は重要な要素よ
+S05681	msg	ss_sync	リツコ	1570	普段からシンクロテストを行い、数値を計測する必要があるわ
+S05682	msg	ss_sync	リツコ	1573	さあ、始めましょう。今日はどんな結果が出るのかしら
+S05683	msg	ss_sync			アスカはシンクロテストを受けています。
+S05684	msg	scr_ts_dinr	アスカ	1960	ごちそうさまでした
+S05685	msg	scr_ts_dinr	アスカ	1959	ごちそうさま♪
+S05686	msg	scr_ts_matk	アスカ	1961	うん、なかなかいけるわね
+S05687	msg	scr_ts_matk			ぼくはアスカに\iを飲ませた…。
+S05688	msg	scr_ts_matk	アスカ	1962	う～ん、体に力がみなぎってくるわ
+S05689	msg	scr_ts_matk	アスカ	1963	なんか、気力がみなぎってきたわ
+S05690	msg	scr_ts_matk	アスカ	1964	なんか、肌につやが出てきたみたい
+S05691	msg	scr_ts_matk	アスカ	1965	なんか、元気が出てきた
+S05692	msg	scr_ts_matk	アスカ	1966	なんか、頭がすっきりしたわ
+S05693	msg	scr_ts_matk	アスカ	1967	心が落ち着く感じがするわ
+S05694	msg	scr_ts_park	アスカ	378	\1三尉、あれ！
+S05695	msg	scr_ts_park	\1		ん？あ、ケンスケ君だ。なんかものすごい勢いで走って来るな。ケンスケ君！
+S05696	msg	scr_ts_park	ケンスケ	379	あっ！\1三尉でありますか！本日はこれにて失礼！
+S05697	msg	scr_ts_park	アスカ	380	何をそんなに急いでるのよ？
+S05698	msg	scr_ts_park	ケンスケ	381	惣流、何って、急がないとイベントのカタログが売り切れちゃうんだよっ！
+S05699	msg	scr_ts_park	アスカ	382	イベントぉ？カタログぅ？
+S05700	msg	scr_ts_park	\1		…ああ、そうか
+S05701	msg	scr_ts_park	アスカ	383	三尉、何か知ってるの？
+S05702	msg	scr_ts_park	\1		うん、まあね
+S05703	msg	scr_ts_park	アスカ	384	あいつ、アニメイトの方へ走って行っちゃったけど…
+S05704	msg	scr_ts_park	アスカ	385	\1三尉、あれ見て、あれ！
+S05705	msg	scr_ts_park	\1		ん？あ、ケンスケ君だ。なんかものすごい勢いで走って来る…なんか前にもこんなことがあったな。…ケンスケ君！
+S05706	msg	scr_ts_park	ケンスケ	386	あっ！\1三尉。お疲れ様です！
+S05707	msg	scr_ts_park	アスカ	387	ち、ちょっとあんた、何をそんなに急いでるのよ？
+S05708	msg	scr_ts_park	\1		イベントかい？
+S05709	msg	scr_ts_park	アスカ	389	ああ、えっとカタログだっけ？
+S05710	msg	scr_ts_park	ケンスケ	390	そうそう、売り切れちゃうんだ！では、\1三尉、これにて！
+S05711	msg	scr_ts_park	アスカ	391	なんか、呆れちゃうぐらいスゴイわね…
+S05712	msg	eva01pn1	伊吹	6538	初号機プログレッシブナイフを装備！近接戦闘による攻撃を開始します！
+S05713	msg	eva00pn1	伊吹	6523	零号機プログレッシブナイフを装備！近接戦闘による攻撃を開始します！
+S05714	msg	eva00pn1	伊吹	6525	零号機、プログレッシブナイフでの攻撃！
+S05715	msg	eva02pn1	伊吹	6562	弐号機プログレッシブナイフを装備！近接戦闘による攻撃を開始します！
+S05716	msg	eva02pn1	伊吹	6564	弐号機、プログレッシブナイフでの攻撃！
+B00001	choice	main			もどる
+B00002	choice	main			戦闘テスト　綾波
+B00003	choice	main			戦闘テスト　アスカ
+B00004	choice	main			戦闘テスト　ムービー１
+B00005	choice	main			戦闘テスト　ムービー２
+B00006	choice	main			戦闘テスト（使徒３）
+B00007	choice	main			戦闘テスト（使徒４）
+B00008	choice	main			戦闘テスト（使徒５）
+B00009	choice	main			戦闘テスト（使徒６）
+B00010	choice	main			戦闘テスト（使徒７－１）
+B00011	choice	main			戦闘テスト（使徒７－２）
+B00012	choice	main			戦闘テスト（使徒８）
+B00013	choice	main			戦闘テスト（使徒９）
+B00014	choice	main			戦闘テスト（使徒１０）
+B00015	choice	main			戦闘テスト１１以降へ
+B00016	choice	main			戦闘テスト（使徒１１）
+B00017	choice	main			戦闘テスト（使徒１２）Ｃ
+B00018	choice	main			戦闘テスト（使徒１３）Ｄ
+B00019	choice	main			戦闘テスト（使徒１４）
+B00020	choice	main			戦闘テスト（使徒１５）
+B00021	choice	main			戦闘テスト（使徒１６）
+B00022	choice	main			戦闘テスト（使徒１７）
+B00023	choice	main			戦闘テスト（汎用テスト）
+B00024	choice	main			戦闘テスト（使徒１２－１）
+B00025	choice	main			戦闘テスト（使徒１２－２）
+B00026	choice	main			戦闘テスト（使徒１３）
+B00027	choice	main			戦闘テスト　次ページ
+B00028	choice	main			戦闘テスト（使徒１８－１）
+B00029	choice	main			戦闘テスト（使徒１８－２）
+B00030	choice	main			戦闘テスト（使徒１８－３）
+B00031	msg	scr_ea012		4859	ミサト「そうです。アンビリカル・ケーブルの軸線上に無人の戦艦２隻を自沈させ、罠を張ります。
+B00032	msg	scr_es004a	副官	2540	艦長！弐号機が起動します
+B00033	msg	scr_es011	伊吹	2624	三尉ですか？伊吹です。緊急事態です。アスカを至急本部までお願いします。
+B00034	msg	scr_es024	伊吹	2891	使徒が破裂！活動を停止しました。
+B00035	msg	scr_da22			音楽に合わせ、僕がデザインした衣装に身み、レイはしなやかに舞台の上を歩いて行く。
+B00036	msg	scr_da15	綾波	649	やめちゃおうかな…絵、描くの…
+B00037	msg	scr_da15	\1		ど、どうしてですか。僕、センパイの絵、大好きなのに…
+B00038	msg	scr_da15			僕の説得が効いたのかどうかはわからないが、彼女はいまだに絵を描き続けている。
+B00039	msg	scr_da18	綾波	683	失礼します。気分はどうですか？
+B00040	msg	scr_da18	綾波	685	それは、看護婦として当たり前です。それに担当の患者さんですからね
+B00041	msg	scr_da18	綾波	687	そういえば、入院してからご家族の方が、お見舞いに来たことが無いですね
+B00042	msg	scr_da24	綾波	762	ちょっとはお役に立てたかしら？
+B00043	msg	scr_da30	綾波	831	それでしたら、こちらのメニューはいかがですか？
+B00044	msg	scr_da31	綾波	847	そんなことないわよ！い、一日３回くらい…
+B00045	msg	scr_da31	綾波	848	え～、でも今回のはちょっとした間違いだもん
+B00046	msg	scr_da31	綾波	851	そうよね！私もいつか、ちゃーんと注文を取れる日が来るはずよね！
+B00047	msg	scr_da03	綾波	485	あとは魂を宿らせるだけ。それで完成。今まで（ピー※）扱いしてきた世間も、この素晴らしい研究の価値を認めざるをえないわ！ふふっ
+B00048	msg	scr_da05	綾波	531	先生、そんなこと言わないでくださいよ。　はずかしいです
+B00049	msg	scr_da08			スタンディングオベレーション…。
+B00050	msg	scr_es076	伊吹	4067	弐号機、プログレッシブ・ナイフを装備
+B00051	msg	scr_es076	アスカ	4079	\1三尉、見てて。私にもできることを！うおおぉぉぉりゃぁぁぁああっ！！
+B00052	msg	scr_es076			弐号機は使徒へプログレッシブ・ナイフを突き刺した。
+B00053	msg	scr_es062	シンジ	3712	ミサトさん！よかった無事だったんですね。
+B00054	msg	ss_hosp			\1「大丈夫、僕はどこにも行かないよ。
+B00055	msg	scr_es082	青葉	4333	とどめを刺すつもりか。
+B00056	msg	scr_es079	アスカ	4555	べ、べつに。ちょっとスケジュールについて話てただけよ
+B00057	msg	scr_ds03	アスカ	885	ん？ああ、いいわよ。
+B00058	msg	scr_ds06	\1		へぇ～い…。
+B00059	msg	scr_ds06			\1「あはは、そうかもしれませんね」#
+B00060	msg	scr_ds07	\1		君のようなピアニストは、世界中を探しても出会うことはないだろう。
+B00061	msg	scr_ds07	アスカ	931	まっ、おほめの言葉ですか？光栄ですわ。
+B00062	msg	scr_ds08			月間週刊あわせて５本の連載を抱え、超多忙の毎日を送っていた。
+B00063	msg	scr_ds08	アスカ	942	知らないわよ、そんなこと！ああ、なんか、月曜日は晴れとか言ってたわね。外行かないんだから関係ないわよ。
+B00064	msg	scr_ds08	アスカ	944	あ～、どうりで眠いと思った。
+B00065	msg	scr_ds08	アスカ	945	そんなこと言ってるなら、何か作ってよ。
+B00066	msg	scr_ds08	\1		それじゃ、ご飯作りますんで、原稿お願いしますよ。
+B00067	msg	scr_ds08	アスカ	946	はいはい。よろしく。
+B00068	msg	scr_ds09	綾波	958	もう、ソクゾクしちゃう！
+B00069	msg	scr_ds10	\1		それじゃ。
+B00070	msg	scr_ds11	アスカ	979	ああ、そうか。もうそんな時期なのね。ここ最近、同じような光景を見かけるから
+B00071	msg	scr_ds11	\1		はい。
+B00072	msg	scr_ds11	アスカ	987	そうそう、このお守りなんだけど、ご利益があるわよ
+B00073	msg	scr_ds11	\1		本当ですか？
+B00074	msg	scr_ds11	アスカ	988	あら、巫女がウソついてどうするの？
+B00075	msg	scr_ds11	\1		さっきウソついたじゃないですか……
+B00076	msg	scr_ds11	アスカ	989	あれは、冗談よ、冗談。受験、がんばりなさい。きっと大丈夫よ
+B00077	msg	scr_ds11			僕は巫女さんからもらったお守りを手に受験を受けた。
+B00078	msg	scr_ds11			そして、ご利益がかなったのか、見事第一希望の学校に受かったのだった。
+B00079	msg	scr_ds12	\1		別にいいんじゃない？委員長だって、そう言うこともあるさ
+B00080	msg	scr_ds14	アスカ	1039	エヴァピンク！
+B00081	msg	scr_ds14	\1		ピンク、大丈夫か！！
+B00082	msg	scr_ds14	\1		エヴァピンク、ポジトロンライフルだっ！
+B00083	msg	scr_ds14	\1		エヴァブルー、エヴァイエロー、エヴァブラック！エヴァピンク行くぞ！
+B00084	msg	scr_ds14	\1		やったな、エヴァピンク！
+B00085	msg	scr_ds15	\1		誰だろう？アスカちゃん、今度紹介してよ。
+B00086	msg	scr_es084	伊吹	4446	ＭＡＧＩへのハッキング停止しました。
+B00087	msg	scr_es078			\1「あの日のアスカは、落ち込んでたな。今では考えられないけど…。
+B00088	msg	scr_es078			ん？そうか！あの公園には行ってなかったな！」
+B00089	msg	scr_es081	伊吹	4268	戦闘配置？相手は使徒じゃないに。同じ人間なのに
+B00090	msg	scr_es081	アスカ	4292	うん。今は壊れそうなくらいに、小さいものなんだけど、いつかは…
+T00001	choice	debug_menu			タイトルから
+T00002	choice	debug_menu			アスカを有効にする
+T00003	choice	debug_menu			いきなり綾波
+T00004	choice	debug_menu			いきなりアスカ
+T00005	choice	debug_menu			戦闘テスト
+T00006	choice	debug_menu			ＢＧＭテストその１
+T00007	choice	debug_menu			ＢＧＭテストその２
+T00008	choice	debug_menu			立ちキャラテスト
+T00009	choice	debug_menu			スタッフロール
+T00010	choice	staff_test			ｂｇｍ０１
+T00011	choice	staff_test			ｂｇｍ０２
+T00012	choice	staff_test			ｂｇｍ０３
+T00013	choice	staff_test			ｂｇｍ０４
+T00014	choice	staff_test			ｂｇｍ０５
+T00015	choice	staff_test			ｂｇｍ０６
+T00016	choice	staff_test			Ｍ００１
+T00017	choice	staff_test			Ｍ００２
+T00018	choice	staff_test			Ｍ００２Ｅ
+T00019	choice	staff_test			Ｍ００３
+T00020	choice	staff_test			Ｍ００４
+T00021	choice	staff_test			Ｍ００５
+T00022	choice	staff_test			Ｍ００６
+T00023	choice	staff_test			Ｍ００７
+T00024	choice	staff_test			Ｍ００８
+T00025	choice	staff_test			Ｍ００９
+T00026	choice	char_test			綾波キャラテスト１
+T00027	choice	char_test			綾波キャラテスト２
+T00028	choice	char_test			綾波キャラテスト３
+T00029	choice	char_test			アスカキャラテスト１
+T00030	choice	char_test			アスカキャラテスト２
+T00031	choice	char_test			アスカキャラテスト３
+T00032	choice	char_test			制服
+T00033	choice	char_test			プラグスーツ
+T00034	choice	char_test			スクール水着
+T00035	choice	char_test			白い水着
+T00036	choice	char_test			ビキニの水着
+T00037	choice	char_test			ジャージ
+T00038	choice	char_test			体操着
+T00039	choice	char_test			パジャマ
+T00040	choice	char_test			胴着
+T00041	choice	char_test			レオタード
+T00042	choice	char_test			ミニドレス
+T00043	choice	char_test			晴れ着
+T00044	choice	char_test			文化祭衣装１
+T00045	choice	char_test			文化祭衣装２
+T00046	choice	char_test			文化祭衣装３
+T00047	choice	char_test			浴衣
+T00048	choice	char_test			フリルのドレス
+T00049	choice	char_test			リボンのドレス
+T00050	choice	char_test			キャミソールワンピース
+T00051	choice	char_test			サマーセーター
+T00052	choice	char_test			スパッツ
+T00053	choice	char_test			キャミソールとパンツ
+T00054	choice	char_test			ビスチェ
+T00055	choice	char_test			チャイナドレス
+T00056	choice	char_test			猫耳
+T00057	choice	char_test			バニースーツ
+T00058	choice	char_test			南国ドレス
+T00059	choice	char_test			道化師の服
+T00060	choice	char_test			天使のチュチュ
+T00061	choice	char_test			コンプ学院制服
+T00062	choice	char_test			でじこの服
+T00063	choice	char_test			赤ストライプ水着
+T00064	choice	char_test			ユニゾン用レオタード
+T00065	choice	char_test			バスタオル
+T00066	choice	char_test			黄色のワンピース
+T00067	choice	char_test			ホットパンツ
+T00068	choice	char_test			ミニスカート
+T00069	choice	char_test			ワンピース
+T00070	choice	char_test			カジュアルパンツ
+T00071	choice	char_test			メイド服
+T00072	choice	char_test			チャイナ服（蘭花）
