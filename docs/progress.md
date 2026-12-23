@@ -82,7 +82,15 @@
   disc versions (other CRCs), .backup states, state 65 (mid-movie, black), picture previews/sheets,
   __pycache__, scratchpad; ~3.3 GB freed. Kept: both ISOs, work/ (needed to build), out/, current states.
 - Review window closed by itself twice (log: clean shutdown, no error, no hotkey); cause not found.
-- Next: both routes played through. Remaining: the user's review (REVIEW_LOG.md, two scenes per viewing),
+- v1.0 RELEASED (user, 2026-12-22): github.com/shadwolf-labs/evaayanamiraisingproj-ps2-en, release v1.0 =
+  Evangelion.Ayanami.Raising.Project.English.v1.0.xdelta (10.1 MB) + README.txt. tools/release.py and
+  vcdiff.py (from Oh My Goddess) make the patch and check it; the real Delta Patcher
+  (tools/deltapatcher_test.ps1) reproduces test_j.iso exactly (MD5 5decd3f61ade22117ad89aea19208828); the
+  uploaded patch was downloaded back and matches. Personal folder paths replaced by relative ones before the
+  first commit. Clean-up after release: save states, test screenshots, work/build, work/movies removed;
+  work/pics/raw now holds only the 62 picture files the build needs; rebuild gives the same disc.
+- Next: user's real-PS2 check and further review; fixes go into a v1.1.
+- (older) both routes played through. Remaining: the user's review (REVIEW_LOG.md, two scenes per viewing),
   the open decisions below, optional (?) staff readings, then real-PS2 check and release prep.
 
 ## 2026-12-22 (evening) - interface pictures in English
