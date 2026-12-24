@@ -7,6 +7,8 @@ NERV officer in charge of Rei Ayanami, or of Asuka Langley Soryu, for a year. Yo
 lessons, training and rest, talk with her, take her into town, and watch her grow while the Angels attack
 Tokyo-3.
 
+**Also known as:** Ayanami Ikusei Keikaku. **Platform:** PlayStation 2 (PS2).
+
 **Current version: 1.0** (22 December 2026). Download it from [Releases](../../releases/latest).
 
 ## Screenshots
